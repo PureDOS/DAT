@@ -690,13 +690,15 @@
 		<rom name="DOOM2.EXE" size="709905" crc="be91c727" md5="e2382b7dc47ae2433d26b6e6bc312999" sha1="aa0668fae2f743ee5e3e5634ee42d3c8ace7d907"/>
 		<rom name="DOOM2.WAD" size="14604584" crc="ec8725db" md5="25e1459ca71d321525f84628f45ca8cd" sha1="7ec7652fcfce8ddc6e801839291f0e28ef1d5ae7"/>
 	</game>
-	<game name="DragonStrike (1990) (Westwood) (GOG).dosz">
+	<game name="DragonStrike (1990) (Westwood) (GOG, Steam).dosz">
 		<description>DragonStrike</description>
 		<year>1990</year>
 		<developer>Westwood</developer>
-		<variant>GOG</variant>
+		<variant>GOG, Steam</variant>
+		<comment>v1.0 with copy protection patched out</comment>
 		<comment_dosc>Reduces game speed, enables direct mouse, selects VGA and auto-starts</comment_dosc>
 		<link type="store">https://www.gog.com/en/game/dragonstrike</link>
+		<link type="store">https://store.steampowered.com/app/2350520/DragonStrike/</link>
 		<rom name="AND1.CMP" size="485" crc="23f62fe4" md5="b8731c87bb6d394c79d51af80f0093c4" sha1="57f5dea50258900f1dcf001412d0baa5056ca841"/>
 		<rom name="BREATH.CMP" size="6411" crc="0d56a307" md5="204320b5a0e0fabe1f8b13a1d37317af" sha1="1d78c0ac3171a6853b70ca948b5d92cd9fc19114"/>
 		<rom name="BRIEFA.CMP" size="38337" crc="6b4c612e" md5="69b394231571a8ef10f25c7db0944495" sha1="dfa17c0b13d974b1821613d5e241b7630191ae25"/>
