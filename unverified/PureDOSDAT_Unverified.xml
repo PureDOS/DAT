@@ -48034,10 +48034,10 @@
 		<description>NASCAR Racing 2</description>
 		<year>1996</year>
 		<developer>Papyrus Design Group</developer>
-		<comment>Installed from Redump verified CD-ROM matching NASCAR Racing 2 (Rerelease), default install location, minimal install</comment>
-		<comment_dosc>Auto-start, contains configuration and changed all settings from default to on/maxed, cpu_max_year set to 1999 to allow for the max drawn FPS (30FPS) even with all settings maxed</comment_dosc>
+		<comment>Installed from Redump verified CD-ROM matching NASCAR Racing 2 (USA) (Rerelease), default install location, minimal install</comment>
+		<comment_dosc>Auto-start, contains configuration and changed all settings from default to on/maxed, CPU uncapped to allow for the max drawn FPS (30FPS) even with all settings maxed</comment_dosc>
 		<link type="media">https://redump.info/disc/85890</link>
-		<rom name="NASCAR Racing 2 (USA) (Rerelease).chd" size="311659776" crc="32cd3a83" md5="998b9bf8c1e87d645a0b302f4133e82c" sha1="ade7176c161ebc9724e83b6f1f7ed8e537a0e104">
+		<rom name="CD/NASCAR Racing 2 (USA) (Rerelease).chd" size="311659776" crc="32cd3a83" md5="998b9bf8c1e87d645a0b302f4133e82c" sha1="ade7176c161ebc9724e83b6f1f7ed8e537a0e104">
 			<track number="1" type="MODE1_RAW" frames="127277" duration="28:17:02" size="299355504" crc="ff369071" md5="257bf811261a018a2922bd43af6ab0cc" sha1="a25e9dc6938f4d3bb937475ad7d9077fbc125260"/>
 		</rom>
 		<rom name="NASCAR2/AUTOCHAT.MSG" size="125" crc="6ea7c44b" md5="2c005ce8c44236d69092878a9f905000" sha1="edc6f93807e10c630a28e47a148c60f06db178e3" date="1996-11-21 11:12:22"/>
@@ -48106,8 +48106,9 @@
 		<rom name="NASCAR2/HMIDRV.386" size="281934" crc="0bc13ea5" md5="23eb6a303b67306c1492800a58136039" sha1="e0984fe40a951ae7d09e9740d182bb5427b19180" date="1996-08-01 14:48:30"/>
 		<rom name="NASCAR2/LAYOUT/LAYOUT.DAT" size="6081762" crc="f7598bec" md5="9d405ebbb130e0159494f1e5ea188019" sha1="b99e693583bf214c535944d10b1c229b212f9302" date="1997-04-02 12:27:52"/>
 		<rom name="NASCAR2/MAIN.DAT" size="51076" crc="40a54813" md5="6a93b7d1b4f01c1b3f6c01d78946bb90" sha1="f4ca12050823d70a8247d83ac9c604a8bebf2054" date="1996-11-22 15:30:32"/>
-		<rom name="NASCAR2/N2.BAT" size="63" crc="908347b4" md5="c776e7a420fce921f9f1c9ea5b6d30fd" sha1="6ac921a3940e14f7416d4bb4c1b37413d7ecfaaf"/>
-		<rom name="NASCAR2/N2REND.BAT" size="63" crc="4d812678" md5="2926eb4524c4ec3b6ceb23cd415fcd58" sha1="0a809b06541c1eea1423c39b23bad0b30cb0ff2a"/>
+		<rom name="NASCAR2/MODEMS.CFG" size="5853" crc="7bbc08e5" md5="72438d8da2a969a3d2a3aa00d37efca1" sha1="03eaefe3a446fd6b786f2a266c25621bb76b38ba" date="1996-09-20 07:24:34"/>		
+		<rom name="NASCAR2/N2.BAT" size="63" crc="908347b4" md5="c776e7a420fce921f9f1c9ea5b6d30fd" sha1="6ac921a3940e14f7416d4bb4c1b37413d7ecfaaf" data="c21hY2twbHkgRDpcaW50cm8uc21rIC9VMQ0KbmFzY2FyMiAlMSAlMiAlMyAlNCAlNSAlNiAlNyAlOCAlOQ0K"/>
+		<rom name="NASCAR2/N2REND.BAT" size="63" crc="4d812678" md5="2926eb4524c4ec3b6ceb23cd415fcd58" sha1="0a809b06541c1eea1423c39b23bad0b30cb0ff2a" data="c21hY2twbHkgRDpcaW50cm8uc21rIC9VMQ0KbmFzcmVuZCAlMSAlMiAlMyAlNCAlNSAlNiAlNyAlOCAlOQ0K"/>
 		<rom name="NASCAR2/NASCAR2.EXE" size="1386067" crc="b131997c" md5="1522855c9f83c372b0a8944259e69fa3" sha1="1d2db70c138d70dd16f7debf34b8d85e955c4360" date="1997-05-02 12:24:48"/>
 		<rom name="NASCAR2/NASREND.EXE" size="1518027" crc="dd99f820" md5="bd88f37f0f13af7b8d40c511a00d132b" sha1="cf89ee85a4cbc3ed54878eac1b06535e612fad8b" date="1997-05-02 12:25:04"/>
 		<rom name="NASCAR2/OBJS/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
