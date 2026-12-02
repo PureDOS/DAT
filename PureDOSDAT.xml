@@ -16013,6 +16013,37 @@
 		<rom name="S_SIGNS.PIC" size="3982" crc="931588ff" md5="74f7f725609c0f03ef9d6161e48876f8" sha1="c98bec88575c1e5775f74a4517e3596971f5fade" date="1997-05-23 11:17:30"/>
 		<rom name="SYS.COL" size="776" crc="4460aad8" md5="ac30d0a804129c282c2aa58512f1ea57" sha1="909eb9d72eb38ad9235af4679cde4033529b11a8" date="1997-05-23 14:16:50"/>
 	</game>
+	<game name="Inca II - Wiracocha (1993) (Coktel Vision).dosz">
+		<description>Inca II: Wiracocha</description>
+		<year>1993</year>
+		<developer>Coktel Vision</developer>
+		<comment>
+			Installed from US CD-ROM release.
+			CD image converted with CHDtoOGG.
+			DoDAT can build this directly from the disc image.
+		</comment>
+		<comment_dosc>CPU speed limit, auto-start, sound configuration</comment_dosc>
+		<link type="media">https://redump.info/disc/52520</link>
+		<rom name="CD/Inca II - Wiracocha (USA) (Track 1).bin" size="223395312" crc="cc4b3db9" md5="aa79a78da28a4db8738f4ce4b0f6df93" sha1="2fa334bcf5b47206b11f78e6d733fa71f2680b90">
+			<source type="MODE1_RAW" frames="94981" duration="21:06:31"/>
+		</rom>
+		<rom name="CD/Inca II - Wiracocha (USA) (Track 2).ogg" size="40407962" crc="cc4cdb5e" md5="a8aa0dcca1c587ba9bc6e593cc8f367b" sha1="e0d33364615edfde02f9e34743fd7a0d86ad0df6">
+			<source type="AUDIO" frames="123022" omitted_pregap="151" duration="27:20:22" size="289347744" crc="b628f9b9" md5="6b815d9e6d6f797d0bd89db60577a253" sha1="5f559593740137508c0d2273ebb86cdd044b6b4b" in_zeros="1280" out_zeros="373968" quality="8" non_silence_pregap="1"/>
+		</rom>
+		<rom name="CD/Inca II - Wiracocha (USA).cue" size="215" crc="8f75277a" md5="1a9f80135abc16d6202902d5ac7cd84e" sha1="7789c9be351aadf9543ff0c514c9ddb649dd6c45"/>
+		<rom name="COKTEL.CLT" size="768" crc="9a56d39a" md5="d6a746fcd62d0d3034f4c05b8b0ba495" sha1="bbd25cec50c0f995f6fb823f07c90c135ba120d6" date="1993-10-08 15:25:36"/>
+		<rom name="COKTEL.IMS" size="4003" crc="e5140e91" md5="13f33d73777be2d3a1329144d8dd99a3" sha1="51e4165b315c501c05a44301a8ebdd2d5abfd3b3" date="1993-10-08 17:23:38"/>
+		<rom name="EXT.STK" size="6616876" crc="f3266cdb" md5="698d3b7a038dfed61a8af278b9c38153" sha1="235ff7992dc78054d1557b9a54ef1f182afc52ed" date="1994-03-22 11:37:36"/>
+		<rom name="INCA2.EXE" size="702992" crc="ccfed972" md5="2b77c82a131c9c362281f402b7e5dc9b" sha1="72a3e5f097c3c860535dc74bd5f7c45875c8720b" date="1994-03-22 16:55:58"/>
+		<rom name="INCA2.STK" size="404578" crc="5806fb76" md5="cd25998c49abe41076fa9a709dd6e2da" sha1="52d85ecd1d674fbd1964a90b0516770ced8c347f" date="1994-03-11 16:55:04"/>
+		<rom name="INSTALL.ASK" size="16407" crc="e8fa2312" md5="82692cdbf04fbd666c105ab137bc2c9e" sha1="d9412fa35efad3fd1fd6e9d288b24a12108c0e9e" date="1994-03-21 08:47:26"/>
+		<rom name="INTRO.STK" size="804796" crc="b943c70b" md5="46b9ba2c53eb467f63e4da16be57ca3b" sha1="ab375e66b5a1968c24c60c1b192bbb37fb25131d" date="1994-03-22 11:37:52"/>
+		<rom name="LOCO.STK" size="188084" crc="b36ab389" md5="efbc71cedc67e9df49dd2a32dbb717bb" sha1="a99b52971a995c49962a97ad7e62a9d62d85a8c2" date="1994-03-21 12:52:02"/>
+		<rom name="MDO.DEF" size="193" crc="88c93bf8" md5="0afa19426883c19089710a583a0bb015" sha1="f79c15467502e727cbb20cb61b18e0607ffb34d5" date="1994-03-21 10:02:40"/>
+		<rom name="MUSINCA.LIC" size="488" crc="64a44c18" md5="755ce3e6e2062a4ab4b0db112f3cbbfa" sha1="7025f617afcbb4fbd636dce2cb69d86e5b99b089" date="1993-11-15 11:54:36"/>
+		<rom name="OBLI.ITK" size="3636658" crc="eaf4bf8c" md5="327b43c8bcc426f584559364a1e5778f" sha1="b07c13fd717fbc849160658efe67f4b10da0498e" date="1993-11-26 13:18:36"/>
+		<rom name="SETUP.EXE" size="76979" crc="f532df5e" md5="3f02e74954cccb282ebba46d8a553687" sha1="8ad061b7b7bb3d27b36410b85e248d13b30061b1" date="1994-03-18 13:57:30"/>
+	</game>
 	<game name="Island of Dr. Brain, The (1992) (Sierra On-Line).dosz">
 		<description>The Island of Dr. Brain</description>
 		<year>1992</year>
