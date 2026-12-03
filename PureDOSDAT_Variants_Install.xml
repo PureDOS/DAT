@@ -34,6 +34,21 @@
 			<track number="1" type="MODE1_RAW" frames="211570" pregap="0" duration="47:00:70" size="497612640" crc="1f43e218" md5="56fb9e6505863cd2a3d57081ae3997c0" sha1="966005cf074a64f4cad6cf66e20561199c315aac"/>
 		</rom>
 	</game>
+	<game name="Adventures of Willy Beamish, The (1991) (Dynamix) (Installation).dosz">
+		<description>The Adventures of Willy Beamish</description>
+		<year>1991</year>
+		<developer>Dynamix</developer>
+		<variant>Installation</variant>
+		<comment>
+			Redump-verified CD-ROM: Adventures of Willy Beamish, The (USA)
+			Also matches with TDC#23 entry: Adventures of Willy Beamish, The v1.000 (1992)(Sierra On-Line, Inc.) [bin-cue]
+		</comment>
+		<link type="media">https://redump.info/disc/14772</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Adventures+of+Willy+Beamish,+The+v1.000+(1992)(Sierra+On-Line,+Inc.)+%5Bbin-cue%5D</link>
+		<rom name="Adventures of Willy Beamish, The (USA).chd" size="434001024" crc="2a69568d" md5="01f09a3c1aa766d016baac3c1de412c4" sha1="63f7e95f9bd9237742481d9fe2ed586b821d8ecb">
+			<track number="1" type="MODE1_RAW" frames="177244" duration="39:23:19" size="416877888" crc="ad28138b" md5="58d6f39d8968593ee9838b5a099d32f0" sha1="383e84686022a8bac4dab38c0495d4d6b1972cf5"/>
+		</rom>
+	</game>
 	<game name="Alien Breed (1993) (Team 17) (Installation).dosz">
 		<description>Alien Breed</description>
 		<comment>Disk image that matches The Good Old Days ID:708</comment>
@@ -217,6 +232,17 @@
 		<comment>1 5.25" floppy disk matching The Good Old Days ID: 980</comment>
 		<link type="media">https://www.goodolddays.net/en/diskimages/?id=980</link>
 		<rom name="disk1.img" size="368640" crc="18ad8582" md5="070752d8c337b1211f58e29d66d319bd" sha1="6614dd53a7141db8eeb4435a5b021296831fb8d0" date="2001-01-01 10:00:00"/>
+	</game>
+	<game name="Codename - ICEMAN (1989) (Sierra On-Line) (Installation).dosz">
+		<description>Codename: ICEMAN</description>
+		<year>1989</year>
+		<developer>Sierra On-Line</developer>
+		<variant>Installation</variant>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1132</link>
+		<rom name="disk1.img" size="737280" crc="3a3b0f72" md5="19c72826e68b99ba1ddfbf06f476fb5a" sha1="abe1f917865f7db52adfc4e8a50e3890afdb5e80"/>
+		<rom name="disk2.img" size="737280" crc="729eb9df" md5="83ed518f3ba32ab6704ce623f3886115" sha1="45140b1c1e95bfdd8e001464afc4c101d075488b"/>
+		<rom name="disk3.img" size="737280" crc="5eb58439" md5="87d46d6d33f7a766949b3551656fb360" sha1="d2be29f30e6ba061b1345fd8def5559bb27386e4"/>
+		<rom name="disk4.img" size="737280" crc="daa8e34b" md5="b9483134424c132fd6fd92840d1e50d9" sha1="0f66d8114b269369c322b847efd62216c07e5125"/>
 	</game>
 	<game name="Colonel's Bequest, The (1989) (Sierra On-Line) (Installation).dosz">
 		<description>The Colonel's Bequest</description>
@@ -1204,6 +1230,28 @@
 		<variant>Installation</variant>
 		<rom name="INSTALL.EXE" size="295161" crc="a2a13805" md5="49c78250644e06b5335205076b396dc3" sha1="98d918fa5dfed882eb6e6f780cb7a88b0aa6f0e6" date="1992-10-20 02:06:54"/>
 	</game>
+	<game name="Software Toolworks' Star Wars Chess, The (1993) (The Software Toolworks) (Installation).dosz">
+		<description>The Software Toolworks' Star Wars Chess</description>
+		<year>1993</year>
+		<developer>The Software Toolworks</developer>
+		<variant>Installation</variant>
+		<comment>14 3.5" floppy disks matching The Good Old Days ID: 2356</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2356</link>
+		<rom name="disk01.img" size="1474560" crc="9cd83683" md5="f9e318dbfcc0156fc4673b69d0fbd2ab" sha1="4a8ff71bd17ca48f145bfce6f6e093a673666279"/>
+		<rom name="disk02.img" size="1474560" crc="47f78b3b" md5="cb44eb92873f2f0adaf87d38ba5875b0" sha1="ec237da65c3f8ea82779ff0f55bf62dbe81a4920"/>
+		<rom name="disk03.img" size="1474560" crc="b3c6b710" md5="7215aaa297e4edf796a4191397b5aa7e" sha1="d0ff1e36eca824da19d29550c1a025c827fe12d6"/>
+		<rom name="disk04.img" size="1474560" crc="bc58c31c" md5="60f6b6393c898445e187da59e8dccc36" sha1="6dccbddd0499efcb192863704871b19798d495ea"/>
+		<rom name="disk05.img" size="1474560" crc="635e628a" md5="f127667b8ed99000c2a3f3bcd54c7ffb" sha1="ba0c01ffee80477b2a3e2cabac9700fc2f3ed091"/>
+		<rom name="disk06.img" size="1474560" crc="7fae72af" md5="4a34d0380bf6e61f9e180afcadfc6422" sha1="80c31ab3b58f7c389e068f2d49eee10415803925"/>
+		<rom name="disk07.img" size="1474560" crc="039e537a" md5="34a5a88bee9434881b504807c41ab805" sha1="2e0aef8abc926e3b74d8d716db424cb70b19cfa9"/>
+		<rom name="disk08.img" size="1474560" crc="976b95cf" md5="b26ba69d504d28b72dd3e23211221843" sha1="f2ae85cedaddfb484bc36cb8762f7d056bc604f7"/>
+		<rom name="disk09.img" size="1474560" crc="600d5cba" md5="be34ac4ef7ef232ae11c4b67b495f2fa" sha1="d6c058f46cffc434cb50c3cd4b95f1005af0c9f8"/>
+		<rom name="disk10.img" size="1474560" crc="96e5ab67" md5="400c5671ad795327ee978054c3308481" sha1="55af75ae36e16854772c4111819cc89a0dbd195d"/>
+		<rom name="disk11.img" size="1474560" crc="096ed2b0" md5="72a20964cb441f72975ea78978fb8bc7" sha1="d740883f4b3760ffd6c6afa217a394085cf6bec4"/>
+		<rom name="disk12.img" size="1474560" crc="050bfb3b" md5="83162c3feb7aa105269bc2d5282538b7" sha1="62e8475056fa9574832e03f3480d41b3c60a657e"/>
+		<rom name="disk13.img" size="1474560" crc="5d469342" md5="26ae0aa058296fa0aeb45b44fe1c512a" sha1="40c73a7568518397def4d8e757ded8b043aa16b0"/>
+		<rom name="disk14.img" size="1474560" crc="8a109cce" md5="fc76cd5658489d19157858649ff28fd6" sha1="485036a462e50c80206468c628c0b3e587f96d42"/>
+	</game>
 	<game name="Space Quest - Collection Series (1997) (Sierra On-Line) (Installation).dosz">
 		<description>Space Quest: Collection Series</description>
 		<year>1997</year>
@@ -1364,6 +1412,19 @@
 		<link type="media">https://redump.info/disc/6814</link>
 		<rom name="Theme Hospital (Europe) (En,Fr,De,Es,It,Sv).chd" size="254337408" crc="7609602b" md5="55cc827dc13db911f8f347892d959df9" sha1="95b6250c42dc01b461ee51f5ed17f34f4bf773b9">
 			<track number="1" type="MODE1_RAW" frames="103868" duration="23:04:68" size="244297536" crc="6bdd93ed" md5="86dae91db03e09848d334f789aee1687" sha1="6aad521372b08c010645c7e16a9281f1cdcf035c"/>
+		</rom>
+	</game>
+	<game name="Toonstruck (1996) (Burst Studios) (Installation).dosz">
+		<description>Toonstruck</description>
+		<year>1996</year>
+		<developer>Burst Studios</developer>
+		<variant>Installation</variant>
+		<link type="media">https://redump.info/disc/15798, https://redump.info/disc/15799</link>
+		<rom name="Toonstruck (Europe) (Disc 1).chd" size="670614912" crc="fdc4ebf5" md5="b81f0a56734c66ad233b822040f203d7" sha1="cd2aa6534e61b75b601cb3ddaf58924ceb0b1774">
+			<track number="1" type="MODE1_RAW" frames="273880" duration="60:51:55" size="644165760" crc="c6cc9f07" md5="d4189b9f7f1d12046dce2a5a332cf79f" sha1="354e2b10181afd30efa63905562605762165fb7c"/>
+		</rom>
+		<rom name="Toonstruck (Europe) (Disc 2).chd" size="701635968" crc="16b404ed" md5="e51021a0ba149a358edc70244885be06" sha1="d36e3f20800b8b19139cb03ebccde17af7a7e77c">
+			<track number="1" type="MODE1_RAW" frames="286551" duration="63:40:51" size="673967952" crc="78236c95" md5="06984ff648904bb98f5a6310d1db4f3b" sha1="65089432727ecc385ef441b6aaf38012f97e0bd3"/>
 		</rom>
 	</game>
 	<game name="Ultima Collection (1997) (Origin Systems) (Installation).dosz">
