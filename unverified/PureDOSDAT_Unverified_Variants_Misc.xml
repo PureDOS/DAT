@@ -2853,10 +2853,15 @@
 		<description>Shadowcaster</description>
 		<year>1993</year>
 		<developer>Raven Software</developer>
-		<variant>Original release with 2 less levels and no voice acting</variant>
-		<comment>Installed from floppies matching TGOD entry 0022</comment>
-		<comment_dosc>CPU_max_year set to 1993, auto-start, contains the sound config and has some basic control remapping</comment_dosc>
-		<link type="media">https://www.goodolddays.net/en/diskimages/?id=0022</link>
+		<variant>Floppy Version</variant>
+		<comment>
+			Original release with 2 fewer levels and no voice acting. Installed from floppies matching TGOD entry 22.
+			Also matches with TDC#23 entry: ShadowCaster v1.12F (1993)(ORIGIN Systems, Inc.) [Action]
+			DoDAT cannot build this directly from the disk images - it must be installed.
+		</comment>
+		<comment_dosc>CPU_max_year set to 1993, direct mouse enabled, auto-start, contains the sound config and has some basic control remapping, General MIDI option</comment_dosc>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=22</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/ShadowCaster+v1.12F+(1993)(ORIGIN+Systems,+Inc.)+%5BAction%5D</link>
 		<rom name="A32MT32.DLL" size="14336" crc="6e92c2a7" md5="7a19a54a71d65085e454467d79c7c4de" sha1="ff2aa30421a7bf11b910add4008a34056c1d55f0" date="1992-11-29 06:00:00"/>
 		<rom name="A32SBDG.DLL" size="10752" crc="e5da30c6" md5="3d1f56d33375492bb01e406426170d3b" sha1="9d8d63ba7d4d1b16b38fafbdeff5859ca2d80f2e" date="1992-11-29 06:00:00"/>
 		<rom name="A32SBFM.DLL" size="19968" crc="38bb48ff" md5="ea17a8e492349c3a01e46cb3f8492c6d" sha1="88d1ab183584451184b876263fce9f66a684d9d2" date="1992-11-29 06:00:00"/>
