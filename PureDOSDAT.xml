@@ -18701,13 +18701,15 @@
 		<year>1991</year>
 		<developer>MPS Labs</developer>
 		<comment>
-			Installed from the 2 v474.04 3.5" floppy disks matching with TGOD ID: 1439
-			Then replaced CIV.EXE with an officially distributed upgrade, v474.05.
+			Installed English v474.04 from the 2 3.5" 1440k floppy disks.
+			Then replaced CIV.EXE with the official v474.05 patch CIVV05.ZIP.
 			DoDAT can build this directly from the disk images + patch file.
+			Other versions might work as well by applying the previous patches CIVV03.ZIP and CIVV04.ZIP.
 		</comment>
 		<comment_dosc>Patch to disable copy protection, game speed reduced, direct mouse enabled, and auto start. MT-32 option</comment_dosc>
 		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1439</link>
 		<link type="patch">https://forums.civfanatics.com/resources/civdos-patch.30670/</link>
+		<link type="patch">http://cd.textfiles.com/sprintos5/UPDATE/</link>
 		<rom name="ADSCREEN.PIC" size="18930" crc="eddc6b89" md5="a98b3b3c715b5d9304acc9dc3050ec95" sha1="9c15b7dfc0e1612dd7043b42edc102c222abac32" date="1991-11-19 12:45:48"/>
 		<rom name="ARCH.PIC" size="19221" crc="f5b6f11c" md5="0074fcc25ff0e9ded9f387709949aaa7" sha1="acfb33a79aa4420e3d8f78c9361db7d23da36427" date="1991-11-12 18:02:22"/>
 		<rom name="ASOUND.CVL" size="37923" crc="c903b4dd" md5="4a01a9993b1ea720ac5f27013e7e5e22" sha1="601e7ed348cf187d0ee1d467774780d90c0269c8" date="1991-12-03 13:12:28"/>
