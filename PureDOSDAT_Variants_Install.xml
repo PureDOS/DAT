@@ -34,6 +34,21 @@
 			<track number="1" type="MODE1_RAW" frames="211570" pregap="0" duration="47:00:70" size="497612640" crc="1f43e218" md5="56fb9e6505863cd2a3d57081ae3997c0" sha1="966005cf074a64f4cad6cf66e20561199c315aac"/>
 		</rom>
 	</game>
+	<game name="Adventures of Willy Beamish, The (1991) (Dynamix) (Installation).dosz">
+		<description>The Adventures of Willy Beamish</description>
+		<year>1991</year>
+		<developer>Dynamix</developer>
+		<variant>Installation</variant>
+		<comment>
+			Redump-verified CD-ROM: Adventures of Willy Beamish, The (USA)
+			Also matches with TDC#23 entry: Adventures of Willy Beamish, The v1.000 (1992)(Sierra On-Line, Inc.) [bin-cue]
+		</comment>
+		<link type="media">https://redump.info/disc/14772</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Adventures+of+Willy+Beamish,+The+v1.000+(1992)(Sierra+On-Line,+Inc.)+%5Bbin-cue%5D</link>
+		<rom name="Adventures of Willy Beamish, The (USA).chd" size="434001024" crc="2a69568d" md5="01f09a3c1aa766d016baac3c1de412c4" sha1="63f7e95f9bd9237742481d9fe2ed586b821d8ecb">
+			<track number="1" type="MODE1_RAW" frames="177244" duration="39:23:19" size="416877888" crc="ad28138b" md5="58d6f39d8968593ee9838b5a099d32f0" sha1="383e84686022a8bac4dab38c0495d4d6b1972cf5"/>
+		</rom>
+	</game>
 	<game name="Alien Breed (1993) (Team 17) (Installation).dosz">
 		<description>Alien Breed</description>
 		<comment>Disk image that matches The Good Old Days ID:708</comment>
@@ -47,7 +62,7 @@
 		<comment>Disk image that matches The Good Old Days ID: 2674</comment>
 		<year>1989</year>
 		<developer>Nihon Falcom</developer>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C2674/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2674</link>
 		<variant>Installation</variant>
 		<rom name="disk1.img" size="737280" crc="70b57db8" md5="c9249d3b69ba860e7e24373d484aa1d6" sha1="7ab88ce458e2cf2c88f466e3dca499d4af9c60df"/>
 	</game>
@@ -55,7 +70,7 @@
 		<description>Battle Arena Toshinden</description>
 		<year>1996</year>
 		<developer>Tamsoft</developer>
-		<link type="media">http://redump.org/disc/46394/</link>
+		<link type="media">https://redump.info/disc/46394</link>
 		<variant>Installation</variant>
 		<rom name="CD/Battle Arena Toshinden (USA).chd" size="514687104" crc="002cff24" md5="8fafb9ebd1ebb065de2bd94a7626fa64" sha1="7e2599349c903c17a30d01c836827dc962617a5f">
 			<track number="1" type="MODE1_RAW" frames="36753" pregap="0" duration="08:10:03" size="86443056" crc="4cc44ade" md5="a489a24cbebde5ee93ba02eb37dbb28c" sha1="78e771d76e163b76b7f84e6b88ce819b7f343a52"/>
@@ -106,7 +121,7 @@
 		<year>1995</year>
 		<developer>Origin Systems</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/65314/</link>
+		<link type="media">https://redump.info/disc/65314</link>
 		<rom name="BioForge (Italy) (En,Fr,De) (Rerelease).chd" size="217010304" crc="f0c649ad" md5="35c2ea1dd1a7bdc5bd3d02f54b2757d1" sha1="8e208e0eceec36e0249e5ad1aa8c137f104a1350">
 			<track number="1" type="MODE1_RAW" frames="88617" pregap="0" duration="19:41:42" size="208427184" crc="a6282439" md5="be36ac67093aa1bdf9e675a4a8cb8826" sha1="7c2bbcbca5acb262400d1120ed0172ce116f51e1" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -135,7 +150,7 @@
 		<year>1989</year>
 		<developer>Taito</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C447/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=447</link>
 		<rom name="disk1.img" size="368640" crc="1dad38e6" md5="65f9f6f9381e47653eda759bf47fc3ac" sha1="6b2f5f9655ed5002dfd72b33b2cfb857c432752a"/>
 		<rom name="disk2.img" size="368640" crc="26d72672" md5="c27454cf673357ed0be4a413729e64ad" sha1="de10177bd95e576dcc00e90e73ad181bd97f5577"/>
 	</game>
@@ -145,7 +160,7 @@
 		<year>1990</year>
 		<developer>SSI</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C159/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=159</link>
 		<rom name="disk1.img" size="368640" crc="b5cef79d" md5="5e218e58395325d17b388e37b0a78a5b" sha1="402baabb800cc9c60507fd29b5f3772e0c5773e9"/>
 		<rom name="disk2.img" size="368640" crc="0c4c1a1e" md5="01d26a9b1b19ae8e15863a6cbd461277" sha1="727e9b3a7c471801c147fa4aaa86c5eb293cbd80"/>
 		<rom name="disk3.img" size="368640" crc="7a71b302" md5="94966ed4f4e281814f6a6c21643d8495" sha1="38b51886b2a1eb5c2da2b19ac0d449868a1a6768"/>
@@ -156,15 +171,16 @@
 		<year>1992</year>
 		<developer>SSI</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C2170/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2170</link>
 		<rom name="disk1.img" size="1228800" crc="95789dc3" md5="5eb0dbd63faf09c4a33642366b9ed994" sha1="514c3b4a2b410e09c2a8dcde106f08f1349cabfc"/>
 	</game>
 	<game name="Caesar (1992) (Impressions Games) (Installation).dosz">
 		<description>Caesar</description>
-		<comment>SierraOriginals CD re-release from 1995</comment>
 		<year>1992</year>
 		<developer>Impressions Games</developer>
 		<variant>Installation</variant>
+		<comment>SierraOriginals CD re-release from 1995</comment>
+		<link type="media">https://redump.info/disc/103931</link>
 		<rom name="Caesar (USA).chd" size="2996352" crc="c7f4cac9" md5="85914cc00c2ff6ce0e70ab8da6681d46" sha1="9c33f227ff4054373e6b66042b125f0ac43a7dfe">
 			<track number="1" type="MODE1_RAW" frames="1209" pregap="0" duration="00:16:09" size="2843568" crc="c91ddc42" md5="43c1b816d440b9a640c45f0392926f80" sha1="10aec44bf9f2d0ef7f89b500a598e74039688c19"/>
 		</rom>
@@ -195,7 +211,7 @@
 		<year>1990</year>
 		<developer>Konami</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C1898/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1898</link>
 		<rom name="disk01.img" size="737280" crc="9776cd95" md5="b4788f1222eda2d3e751cfb5084f9b4d" sha1="444fd99964e5c8e1b8fdbeae5c07299d966186a6"/>
 	</game>
 	<game name="Chex Quest (1996) (Digital Cafe) (Installation).dosz">
@@ -204,7 +220,7 @@
 		<developer>Digital Cafe</developer>
 		<variant>Installation</variant>
 		<comment>Matches with Redump: Chex Quest (USA)</comment>
-		<link type="media">http://redump.org/disc/4490/</link>
+		<link type="media">https://redump.info/disc/4490</link>
 		<rom name="Chex Quest (USA).chd" size="339606144" crc="aa5c3bd5" md5="a649838fade0065b0209de7cd5b995be" sha1="d51b7d5fb5e56ddae7bea686678af311f41bd95c">
 			<track number="1" type="MODE1_RAW" frames="138689" pregap="0" duration="30:49:14" size="326196528" crc="aa9d8045" md5="cfbebc31b492ed9691ed4580dbdcb8a2" sha1="32759f9de67831f3bc5ab802dcdd75965ed10296" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -217,6 +233,17 @@
 		<comment>1 5.25" floppy disk matching The Good Old Days ID: 980</comment>
 		<link type="media">https://www.goodolddays.net/en/diskimages/?id=980</link>
 		<rom name="disk1.img" size="368640" crc="18ad8582" md5="070752d8c337b1211f58e29d66d319bd" sha1="6614dd53a7141db8eeb4435a5b021296831fb8d0" date="2001-01-01 10:00:00"/>
+	</game>
+	<game name="Codename - ICEMAN (1989) (Sierra On-Line) (Installation).dosz">
+		<description>Codename: ICEMAN</description>
+		<year>1989</year>
+		<developer>Sierra On-Line</developer>
+		<variant>Installation</variant>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1132</link>
+		<rom name="disk1.img" size="737280" crc="3a3b0f72" md5="19c72826e68b99ba1ddfbf06f476fb5a" sha1="abe1f917865f7db52adfc4e8a50e3890afdb5e80"/>
+		<rom name="disk2.img" size="737280" crc="729eb9df" md5="83ed518f3ba32ab6704ce623f3886115" sha1="45140b1c1e95bfdd8e001464afc4c101d075488b"/>
+		<rom name="disk3.img" size="737280" crc="5eb58439" md5="87d46d6d33f7a766949b3551656fb360" sha1="d2be29f30e6ba061b1345fd8def5559bb27386e4"/>
+		<rom name="disk4.img" size="737280" crc="daa8e34b" md5="b9483134424c132fd6fd92840d1e50d9" sha1="0f66d8114b269369c322b847efd62216c07e5125"/>
 	</game>
 	<game name="Colonel's Bequest, The (1989) (Sierra On-Line) (Installation).dosz">
 		<description>The Colonel's Bequest</description>
@@ -236,7 +263,7 @@
 		<year>1998</year>
 		<developer>id Software</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/43141/</link>
+		<link type="media">https://redump.info/disc/43141</link>
 		<rom name="Commander Keen Combo CD (USA).chd" size="12886272" crc="3f77b652" md5="31bd7fbc292ba322faf9ba2bc88d00cb" sha1="b20bc196ab8994bbb17618981c51f39c67bfd2b3">
 			<track number="1" type="MODE2_RAW" frames="5252" pregap="0" duration="01:10:02" size="12352704" crc="f0c947ae" md5="295ad5cc09c4d433aa28d64bc89aba20" sha1="bfc29a7fd39dfb72f9d446b37427b0287f63be62" in_zeros="1" out_zeros="2336"/>
 		</rom>
@@ -247,7 +274,7 @@
 		<year>1991</year>
 		<developer>id Software</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C663/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=663</link>
 		<rom name="disk1.img" size="737280" crc="7d4e2cc2" md5="462499f9f01f93288812a0a69d616b80" sha1="e81956de7350417c99f49408842de94dd310c146"/>
 		<rom name="disk2.img" size="737280" crc="5e1ad85b" md5="a13233d54b69254277e65e61a7662cb4" sha1="eb96e4cc6200992ab6a65ac01c1daffb12684ade"/>
 		<rom name="disk3.img" size="737280" crc="c24c9ff5" md5="ea134480fd47d13c5d7ac293c660f5fb" sha1="10ce360865c6c03cdca75048f694c06c47a88fba"/>
@@ -258,7 +285,7 @@
 		<year>1991</year>
 		<developer>id Software</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C661/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=661</link>
 		<rom name="disk1.img" size="737280" crc="817d69e6" md5="14cef07f60813648d53bedd59a1a914d" sha1="71884d105704efd033134f2abcb9ad8eba3f6678"/>
 	</game>
 	<game name="Contra (1988) (Konami) (Installation).dosz">
@@ -267,7 +294,7 @@
 		<year>1988</year>
 		<developer>Konami</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C2669/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2669</link>
 		<rom name="disk1.img" size="368640" crc="e43dc367" md5="e92abe7303ad97e390bb099ba1a05e0c" sha1="6d33429e698ec5a56c3dfdb7fc4a1e7bd145794e"/>
 	</game>
 	<game name="Crystal Caves (1991) (Apogee Software) (Installation).dosz">
@@ -285,6 +312,8 @@
 		<year>1995</year>
 		<developer>Gametek</developer>
 		<variant>Installation</variant>
+		<comment>Redump-verified CD-ROM: Cyberbykes - Shadow Racer VR (USA)</comment>
+		<link type="media">https://redump.info/disc/2298</link>
 		<rom name="Cyberbykes - Shadow Racer VR (USA).chd" size="802728576" crc="23c48b25" md5="be9752a182e0f25d60197429809ab360" sha1="795d3b7aa4f394efaeef04cc87a21b3994fb5f56">
 			<track number="1" type="MODE1_RAW" frames="327839" pregap="0" duration="72:51:14" size="771077328" crc="ed82fc25" md5="86aa6ebfc9618c57139790e1b2ac5f6b" sha1="9f884724e21ae3df717a375a5ddae2f887f7c3ca"/>
 		</rom>
@@ -295,7 +324,7 @@
 		<year>1990</year>
 		<developer>ICOM Simulations</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C1916/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1916</link>
 		<rom name="disk01.img" size="1474560" crc="a13c5451" md5="7291db4d32c15737d8a699ecae8e1a58" sha1="8a229da9d613623ae30d706d6576ff5fe8b4ff26"/>
 	</game>
 	<game name="Descent (1995) (Parallax Software) (Installation).dosz">
@@ -312,7 +341,7 @@
 		<year>1996</year>
 		<developer>Parallax Software</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/37289/</link>
+		<link type="media">https://redump.info/disc/37289</link>
 		<rom name="Descent II - The Vertigo Series (USA).chd" size="349554816" crc="575a068a" md5="b1d60a226da022f15672f7ac067569ad" sha1="01e7e723766ea48c49ff60291d696aa1f5d7a664">
 			<track number="1" type="MODE1_RAW" frames="23311" pregap="0" duration="05:10:61" size="54827472" crc="1e380cb7" md5="fe2533786993dbef1c38ce3439252192" sha1="b79c8791884832aec8e6a2c5d5209aa8c24cbafa" in_zeros="1" out_zeros="0"/>
 			<track number="2" type="AUDIO" frames="20866" pregap="150" duration="04:38:16" size="49076832" crc="319cf256" md5="ca3f6142a32dfea00c9385fd43e197df" sha1="2f3ebe895f5951d6c8a041286ac53dea29e2369d" in_zeros="364918" out_zeros="562072"/>
@@ -329,7 +358,7 @@
 		<year>1994</year>
 		<developer>Impressions Games</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/33565/</link>
+		<link type="media">https://redump.info/disc/33565</link>
 		<rom name="Detroit (USA).chd" size="4190976" crc="9db061a0" md5="9d19377f0f8d7cf06fdd5ce07c5312bb" sha1="9604947e8a938c4665915fd283369ee58168a588">
 			<track number="1" type="MODE1_RAW" frames="1698" pregap="0" duration="00:22:48" size="3993696" crc="6c106ed8" md5="a5f7199af47aa1aff59eb54670351079" sha1="7065d2526c03cc08f4721d4ff1ac5d9226f24557" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -340,7 +369,7 @@
 		<developer>id Software</developer>
 		<variant>Installation</variant>
 		<comment>v1.9. Matches with Redump: Doom (USA)</comment>
-		<link type="media">http://redump.org/disc/25720/</link>
+		<link type="media">https://redump.info/disc/25720</link>
 		<rom name="Doom (USA).chd" size="25694208" crc="815ed6f9" md5="5e1cb8d53dff32955ee0603f69b627f4" sha1="cc004685ec20e10dd3ae948e7bd4e515f491b397">
 			<track number="1" type="MODE1_RAW" frames="10488" duration="02:19:63" size="24667776" crc="063077a3" md5="d1ba0b953ba5790d1a239c1a645317d3" sha1="835584067781e65a663f96c6023cce4fc327f4c4"/>
 		</rom>
@@ -351,7 +380,7 @@
 		<developer>id Software</developer>
 		<variant>Installation</variant>
 		<comment>v1.9. Matches with Redump: Doom II (USA) (v1.9)</comment>
-		<link type="media">http://redump.org/disc/62840/</link>
+		<link type="media">https://redump.info/disc/62840</link>
 		<rom name="Doom II (USA) (v1.9).chd" size="31824000" crc="d62437b9" md5="84de4ede7a57360a775e6a4100ed1439" sha1="cb36a4ce84926d43ff64af6b73358e4c653eb2d3">
 			<track number="1" type="MODE1_RAW" frames="12991" duration="02:53:16" size="30554832" crc="f167628b" md5="b06b0d9245b60cd9649413f47c43c164" sha1="208a68cc32f421dfde34a6dba2d1bff67f4b9ad7"/>
 		</rom>
@@ -362,7 +391,7 @@
 		<year>1996</year>
 		<developer>3D Realms</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/2007/</link>
+		<link type="media">https://redump.info/disc/2007</link>
 		<rom name="Duke Nukem 3D (USA).chd" size="124534656" crc="dfd0c0c4" md5="3fd298f1712ed174b495875488a4d204" sha1="7f5286652bf466e47c20ad58535657f5881c844b">
 			<track number="1" type="MODE1_RAW" frames="50849" pregap="0" duration="11:17:74" size="119596848" crc="bc1561d3" md5="aac52e2d9edf396357f52f77fed44ab5" sha1="93527709dff36774fb32c96d2a223a973143b591" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -372,7 +401,7 @@
 		<year>1998</year>
 		<developer>Bethesda Softworks</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/2071/</link>
+		<link type="media">https://redump.info/disc/2071</link>
 		<rom name="Elder Scrolls Adventures, The - Redguard (USA) (Disc 1) (Install Disc).chd" size="388761984" crc="1756af8b" md5="72c09e24a9aa1366f4b122697521838e" sha1="c35a9d5a67feb727b96bb090e2c3bea34e4fb6ed">
 			<track number="1" type="MODE1_RAW" frames="158761" pregap="0" duration="35:16:61" size="373405872" crc="4123900d" md5="470ce60627e52d8c7ea84a3eca9f2482" sha1="a43c6a3d3306028e8dafb916df1cf058f296399c" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -393,7 +422,7 @@
 		<year>1997</year>
 		<developer>Interplay</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/63721/</link>
+		<link type="media">https://redump.info/disc/63721</link>
 		<rom name="Fallout (USA) (Rerelease) (1999-11-10).chd" size="789803136" crc="061d30d1" md5="b9a55a2de55c4d538ff325a643ec57ba" sha1="65e287ecab247c74642b9c5ffe598755e2650cdf">
 			<track number="1" type="MODE1_RAW" frames="322560" pregap="0" duration="71:40:60" size="758661120" crc="69e22761" md5="c0e6c652aeb828eaf4e825de34475473" sha1="ed76abe517236378743ff6444336a9f347b5da1d"/>
 		</rom>
@@ -404,10 +433,22 @@
 		<year>1993</year>
 		<developer>Delphine</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/31196/</link>
+		<link type="media">https://redump.info/disc/31196</link>
 		<rom name="Flashback - The Quest for Identity (USA) (En,Fr,De,Es,It).chd" size="268849152" crc="a0bac31f" md5="ab5d988bedbfe08bca2db2c99197de03" sha1="6d26d438843c9eeae94c1317222eebdcf2e191f3">
 			<track number="1" type="MODE1_RAW" frames="109799" pregap="0" duration="24:23:74" size="258247248" crc="67f957e2" md5="8e9b2d949f26282e79888eec7646c956" sha1="606d4048c9ec9f8bc0b0b430d02545c09cfaa6f5" in_zeros="1" out_zeros="0"/>
 		</rom>
+	</game>
+	<game name="Fool's Errand, The (1989) (Miles Computing) (Installation).dosz">
+		<description>The Fool's Errand</description>
+		<year>1989</year>
+		<developer>Miles Computing</developer>
+		<variant>Installation</variant>
+		<comment>4 5.25" floppy disks matching The Good Old Days ID: 3312</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=3312</link>
+		<rom name="disk01prologue.img" size="368640" crc="7ee6957b" md5="ec201c4f494a1fd0c7dfbb16279103c2" sha1="19a9c181cbfd37144b2ef255c718dea445f50606" date="1989-10-06 15:15:06"/>
+		<rom name="disk02game.img" size="368640" crc="73c658e9" md5="95a2ac5452ff127ccc08cce02aafedae" sha1="32a8535c1b42627ff0df12e3e7c0c026b0aa7800" date="1989-10-06 15:15:06"/>
+		<rom name="disk03puzzle.img" size="368640" crc="c96b8d83" md5="5ddbef3f7298d6f8e5f172ddce47d796" sha1="47327cd03cb180472dc66459d56bec7d3f89cd41" date="1989-10-06 15:15:06"/>
+		<rom name="disk04finale.img" size="368640" crc="0ef6bfa3" md5="282a2d7140d91210a6519807189415b9" sha1="96b24af57f290e6753663a31683541fd6ba9f842" date="1989-10-06 15:15:06"/>
 	</game>
 	<game name="Heretic (1994) (Raven Software) (Installation).dosz">
 		<description>Heretic</description>
@@ -415,7 +456,7 @@
 		<developer>Raven Software</developer>
 		<variant>Installation</variant>
 		<comment>v1.0. Matches with Redump: Heretic (USA)</comment>
-		<link type="media">http://redump.org/disc/4448/</link>
+		<link type="media">https://redump.info/disc/4448</link>
 		<rom name="Heretic (USA).chd" size="24597504" crc="98b25efb" md5="9021f93191adac0ebde1aaf1533ed798" sha1="21d86c138b2af308d2d08adfaf6be55075a2db86">
 			<track number="1" type="MODE1_RAW" frames="10034" pregap="0" duration="02:13:59" size="23599968" crc="ef3d4700" md5="c2a74e90fb75f3c963b3a22259e931ef" sha1="a623dd4a2d09c114e98489d0efa7ebf47ab8344c" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -426,7 +467,7 @@
 		<developer>Raven Software</developer>
 		<variant>Installation</variant>
 		<comment>v1.3. Matches with Redump: Heretic - Shadow of the Serpent Riders (USA) (Rev 1)</comment>
-		<link type="media">http://redump.org/disc/4450/</link>
+		<link type="media">https://redump.info/disc/4450</link>
 		<rom name="Heretic - Shadow of the Serpent Riders (USA) (Rev 1).chd" size="101366784" crc="dc556c75" md5="415e5147eabae7b5d33c0ee216fa720c" sha1="b8e55aeff4215fb29b45ab8c1cd96b5656d261fe">
 			<track number="1" type="MODE1_RAW" frames="41389" pregap="0" duration="09:11:64" size="97346928" crc="66ca8f4a" md5="17de1fb99281bc6e2e6d0b94708f08d9" sha1="d400b31a083573419488ba9ad932083edabbedd5" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -437,7 +478,7 @@
 		<developer>Raven Software</developer>
 		<variant>Installation</variant>
 		<comment>v1.1. Matches with Redump: Hexen - Beyond Heretic (USA) (Rerelease)</comment>
-		<link type="media">http://redump.org/disc/25734/</link>
+		<link type="media">https://redump.info/disc/25734</link>
 		<rom name="Hexen - Beyond Heretic (USA) (Rerelease).chd" size="719633664" crc="60c95f2e" md5="2b7926119f56999259f42e64db7272a9" sha1="88277d26edbb62d740a79453d00bac1dfceacfc0">
 			<track number="1" type="MODE1_RAW" frames="21027" pregap="0" duration="04:40:27" size="49455504" crc="6de2ae9d" md5="b94f5a8d2e1b7dd409f1a375d3d01643" sha1="248bb6fddc045307905f3b181e767c99ec5b9006"/>
 			<track number="2" type="AUDIO" frames="17854" pregap="150" duration="03:58:04" size="41992608" crc="b3e7ddc6" md5="e0f489ef1450f449585f76b270fd6613" sha1="65faac4cfd7f0b613e87344f1d2cbee7d76875c3" in_zeros="1" out_zeros="344321" trimmed_crc="e4d31234"/>
@@ -469,7 +510,7 @@
 		<developer>Raven Software</developer>
 		<variant>Installation</variant>
 		<comment>v1.0. Matches with Redump: Hexen - Deathkings of the Dark Citadel (USA) (Rev 1)</comment>
-		<link type="media">http://redump.org/disc/1942/</link>
+		<link type="media">https://redump.info/disc/1942</link>
 		<rom name="Hexen - Deathkings of the Dark Citadel (USA) (Rev 1).chd" size="83878272" crc="8bab54fa" md5="22e69ff6c87c9e7401e45177637aa1be" sha1="1f7d3a3bdb9490dde1e210bac5007153314144bb">
 			<track number="1" type="MODE1_RAW" frames="34256" pregap="0" duration="07:36:56" size="80570112" crc="231a1b07" md5="e2c6fc7952c09af4b0dad77e9e02c8fc" sha1="afbba6c84233ebf7f5cac556f5fbe6689259ac29" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -498,7 +539,7 @@
 		<year>1995</year>
 		<developer>Cyberdreams</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/82875/</link>
+		<link type="media">https://redump.info/disc/82875</link>
 		<rom name="I Have No Mouth, and I Must Scream (USA).chd" size="807918336" crc="c20358db" md5="47e038c9cae0f1531c37348ad0e92a54" sha1="26de5b1d7eec0af44d1d6165bcc0b7c37a3c2a58">
 			<track number="1" type="MODE1_RAW" frames="329957" pregap="0" duration="73:19:32" size="776058864" crc="25c6f2df" md5="5a16928d295a1f5c3230be4ee134e6c4" sha1="7cc16485bf508b7cb86ebff5951fc603c31367ee" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -509,9 +550,19 @@
 		<developer>id Software</developer>
 		<variant>Installation</variant>
 		<comment>Contains Final Doom version with bug fixes, also other Doom games</comment>
-		<link type="media">http://redump.org/disc/28675/</link>
+		<link type="media">https://redump.info/disc/28675</link>
 		<rom name="id Anthology (USA) (Disc 2) (Doom) (Rev 1).chd" size="232403328" crc="94796723" md5="15d0cc524df85ad29d5eb605362ca25e" sha1="2cfd2ee746af2c34cef52ae2d574425c1aedbb6d">
 			<track number="1" type="MODE1_RAW" frames="94909" duration="21:05:34" size="223225968" crc="6ff080ba" md5="1f24387fb3ea227c44ce7a1b3e982f20" sha1="26856c342897ba02edb326f8657ef69429eaddc7"/>
+		</rom>
+	</game>
+	<game name="Island of Dr. Brain, The (1992) (Sierra On-Line) (Installation).dosz">
+		<description>The Island of Dr. Brain</description>
+		<year>1992</year>
+		<developer>Sierra On-Line</developer>
+		<variant>Installation</variant>
+		<link type="media">https://redump.info/disc/10652</link>
+		<rom name="Island of Dr. Brain, The (USA).chd" size="27163008" crc="55be3244" md5="3b336ab706b21f79d629f70a7a0a03a0" sha1="e44c71e44bd15bf9a9da344551a36751b93bc96c">
+			<track number="1" type="MODE1_RAW" frames="11083" duration="02:27:58" size="26067216" crc="a1de7152" md5="a080804cbc01a9b30038b16619246606" sha1="24c2cf6f887ac8bb3b4057c70ae8ddab21499db4"/>
 		</rom>
 	</game>
 	<game name="Jazz Jackrabbit (1994) (Epic MegaGames) (Installation).dosz">
@@ -531,7 +582,7 @@
 		<year>1992</year>
 		<developer>Epic MegaGames</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/58954/</link>
+		<link type="media">https://redump.info/disc/58954</link>
 		<rom name="Jill of the Jungle (Europe) (Rev 1).chd" size="18036864" crc="f54f0db0" md5="b0a5ed7eb91f687b1944642b6e0af00c" sha1="524f43277023c49976ba94426a05d2f7fa2aa5d1">
 			<track number="1" type="MODE1_RAW" frames="7355" duration="01:38:05" size="17298960" crc="48fda4c7" md5="f5af20f2bf966047585da15981c18641" sha1="c8764ba7f6d335abf29c1b56e180ddf52b9154b5"/>
 		</rom>
@@ -614,7 +665,7 @@
 		<year>1988</year>
 		<developer>Lucasfilm Games</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C2592/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2592</link>
 		<rom name="disk1.img" size="737280" crc="d37be5a6" md5="7ce4b3d572bd25cebf59ea8ae3ba705e" sha1="7db244c05e7e1eff9610c266222402f807c8cba3" date="2018-05-09 07:47:58"/>
 	</game>
 	<game name="Mario Teaches Typing (1992) (Interplay Entertainment) (Installation).dosz">
@@ -664,27 +715,35 @@
 		<year>1995</year>
 		<developer>id Software</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/21230/</link>
+		<link type="media">https://redump.info/disc/21230</link>
 		<rom name="Master Levels for Doom II (USA).chd" size="507911040" crc="0bdb6143" md5="19265982665b802a274581e3bd5fa355" sha1="195f805768498aca29163f250f71cb2f22b25e6b">
 			<track number="1" type="MODE1_RAW" frames="207432" duration="46:05:57" size="487880064" crc="18f7a961" md5="3a90800d4f30f74e31b81693db27841a" sha1="17f0d0db38e076901e0d77c2f856887a99bab058"/>
 		</rom>
 	</game>
 	<game name="Mega Man (1990) (Capcom) (Installation).dosz">
 		<description>Mega Man</description>
-		<comment>5.25" floppy disk</comment>
 		<year>1990</year>
 		<developer>Capcom</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C463/</link>
+		<comment>
+			5.25" floppy disk matching TGOD ID: 463
+			Also matches TDC#23 Entry: Mega Man (1990)(Hi-Tech Expressions, Inc.) [IMA][360k][!]
+		</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=463</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Mega+Man+(1990)(Hi-Tech+Expressions,+Inc.)+%5BIMA%5D%5B360k%5D%5B!%5D</link>
 		<rom name="disk1.img" size="368640" crc="1d82bd43" md5="be23a7de4ad34fac8a4101fe39b35d9a" sha1="39f02096d6c9b20cf19bdc3542f3129f2e464bc2" date="2000-12-31 20:00:00"/>
 	</game>
 	<game name="Mega Man 3 (1992) (Capcom) (Installation).dosz">
 		<description>Mega Man 3</description>
-		<comment>3.5" floppy disk</comment>
 		<year>1992</year>
 		<developer>Capcom</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C896/</link>
+		<comment>
+			3.5" floppy disk matching TGOD ID: 896
+			Also matches TDC#23 Entry: Mega Man III (1992)(Hi-Tech Expressions, Inc.) [IMA][720k][!]
+		</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=896</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Mega+Man+III+(1992)(Hi-Tech+Expressions,+Inc.)+%5BIMA%5D%5B720k%5D%5B!%5D</link>
 		<rom name="disk1.img" size="737280" crc="d536e5ee" md5="aa7c8943fab3126b1f7874f632a46b0f" sha1="59e22f2332f1ba270817a2a809348d000423219b" date="2010-12-31 21:58:06"/>
 	</game>
 	<game name="Mega Man X (1995) (Capcom) (Installation).dosz">
@@ -692,7 +751,7 @@
 		<year>1995</year>
 		<developer>Capcom</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/13025/</link>
+		<link type="media">https://redump.info/disc/13025</link>
 		<rom name="Mega Man X (USA).chd" size="59104512" crc="dc608651" md5="f24c5f4638914ede4f0374fe9389a7db" sha1="46a07133e26f6c33911cb354e8f8c4622ae0a8a3">
 			<track number="1" type="MODE1_RAW" frames="24135" pregap="0" duration="05:21:60" size="56765520" crc="f7420385" md5="8228100fd61d98634a9ee9dfdbf0e769" sha1="ab158d2d3da8423aaca8d3e9212c9133099b0b87" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -702,7 +761,7 @@
 		<year>1990</year>
 		<developer>Konami</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C955/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=955</link>
 		<rom name="disk1.img" size="368640" crc="837e245f" md5="7986f0830a6f9dd47f9d1aeb9b9b7fe1" sha1="367f55a67525d4afd7a2eca9ff2f2239d07e75ea"/>
 	</game>
 	<game name="Monkey Island 2 - LeChuck's Revenge (1991) (Lucasfilm Games) (Installation).dosz">
@@ -711,7 +770,7 @@
 		<year>1991</year>
 		<developer>Lucasfilm Games</developer>
 		<variant>Installation</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C1277/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1277</link>
 		<rom name="disk1.img" size="1474560" crc="590637cc" md5="9a18c6b15400ee4faeeb7a1b6ba7178d" sha1="9f6c1dff38aabdf81301d4f552ad8902832f971a"/>
 		<rom name="disk2.img" size="1474560" crc="164b0750" md5="b3a57a5169e0267119701a7dda8102a7" sha1="cb3740196c2d55405120114c7f172cf2033bf33a"/>
 		<rom name="disk3.img" size="1474560" crc="53311b2e" md5="15ea86677b028049e0cc159ceba31280" sha1="57a7d1fc2bebdcfc29ca15c8301a3eb1b24f25a4"/>
@@ -724,7 +783,7 @@
 		<year>1992</year>
 		<developer>Lucasfilm Games</developer>
 		<variant>Installation, Germany</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C1089/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1089</link>
 		<rom name="disk1.img" size="1474560" crc="972fe32e" md5="b4f3db3a32b0bbb59a438adc6d42303d" sha1="8bcc616fa1c7c10f5907aaed1cd5bd616fdc9023"/>
 		<rom name="disk2.img" size="1474560" crc="9892105d" md5="8953e312504596205ddbb856f9f47ee6" sha1="3c144ffabc731cd23739bc36b427e09381658b71"/>
 		<rom name="disk3.img" size="1474560" crc="c13e3621" md5="6f6b610af5d2186856b5e802bc5feacf" sha1="6f508241b87f3593573dfe07fb28e945c6be1a55"/>
@@ -928,7 +987,7 @@
 		<developer>id Software</developer>
 		<variant>Installation</variant>
 		<comment>Quake: The Offering. Matches with Redump: Quake (USA) (Rerelease) (1998-09-21)</comment>
-		<link type="media">http://redump.org/disc/29723/</link>
+		<link type="media">https://redump.info/disc/29723</link>
 		<rom name="Quake (USA) (Rerelease) (1998-09-21).chd" size="744877440" crc="7ed7068d" md5="6ee6a3c821c660806cd0899558fc919f" sha1="2e7ee3f308d6c45dcd15d82ca81a952aeadc2393">
 			<track number="1" type="MODE1_RAW" frames="40457" pregap="0" duration="08:59:32" size="95154864" crc="eed8cdf5" md5="22dc28b0c3b91ca861e36e7f5caf4b75" sha1="97c53d8b3b45940008476f496c89894d071c047e"/>
 			<track number="2" type="AUDIO" frames="23220" pregap="75" duration="05:09:45" size="54613440" crc="b8bca15a" md5="bfe5874130fcb3a4d11d51238deefe36" sha1="8a856458828da44360696aac9a61485a61863269" in_zeros="181933" out_zeros="352525" trimmed_crc="5af13b47"/>
@@ -949,7 +1008,7 @@
 		<developer>Quantum Axcess</developer>
 		<variant>Installation</variant>
 		<comment>Matches with Redump: Malice (USA)</comment>
-		<link type="media">http://redump.org/disc/20194/</link>
+		<link type="media">https://redump.info/disc/20194</link>
 		<rom name="Malice (USA).chd" size="596841984" crc="41a4d7f7" md5="2907557a4d5b565e9f4e1b32dd7b8d46" sha1="b52ca5e0265f2bf84057632f793bd9d12279d3e4">
 			<track number="1" type="MODE2_RAW" frames="39182" pregap="0" duration="08:42:32" size="92156064" crc="16a0bedd" md5="e73ddab27fc08d83ab4f88e9e7ff0506" sha1="6eb343270f75f0650d939ea095cda8da2a5fb774"/>
 			<track number="2" type="AUDIO" frames="24646" pregap="224" duration="05:28:46" size="57967392" crc="1773f345" md5="59e16bd63da11a05017a732813803e17" sha1="9f3969d769702553fdbfa90d6236436ab927387f" in_zeros="526856" out_zeros="10537" trimmed_crc="ed07056a"/>
@@ -968,7 +1027,7 @@
 		<year>1995</year>
 		<developer>Apogee Software</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/37539/</link>
+		<link type="media">https://redump.info/disc/37539</link>
 		<rom name="Realms of Chaos (USA) (Alt).chd" size="77239296" crc="37bc9aa9" md5="4dd06282a25a82908e75f3bd94376084" sha1="8f97063fd1b3b00c79b095d29ea54466e3ee33ce">
 			<track number="1" type="MODE1_RAW" frames="31682" pregap="0" duration="07:02:32" size="74516064" crc="5e860660" md5="4e7280582d36317b2d9173ed8ee6ffe1" sha1="4828f6f9aeaba2c0c500dcd142f1cec7b9ab43f4"/>
 		</rom>
@@ -979,7 +1038,7 @@
 		<year>1990</year>
 		<developer>Dynamix</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/10602/</link>
+		<link type="media">https://redump.info/disc/10602</link>
 		<rom name="Red Baron (USA).chd" size="48372480" crc="f942e723" md5="69f53c684ee16443919cc913005d5ff3" sha1="71a447272cfde5dbfdcc63ad1a5b6c3effd5ee90">
 			<track number="1" type="MODE1_RAW" frames="19746" pregap="0" duration="04:23:21" size="46442592" crc="e80700a1" md5="e997bc0ce05e9a46489ebab6662b9433" sha1="8eb230db83fa549b2f059fe5aae8656b4a535058" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -1025,7 +1084,7 @@
 		<year>1994</year>
 		<developer>Apogee Software</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/33505/</link>
+		<link type="media">https://redump.info/disc/33505</link>
 		<rom name="Rise of the Triad - Dark War (USA) (Site License) (v1.3).chd" size="127374336" crc="bc89cb8f" md5="273766b78b27bd1146e939825b7d0c1b" sha1="673a742b11bbc2b55517d9f321e150584ebb4695">
 			<track number="1" type="MODE1_RAW" frames="52012" pregap="0" duration="11:33:37" size="122332224" crc="fe179c14" md5="6d3d19b2e060cef380ea36742909a3b8" sha1="5a3f70a43b432d2e84ed451b3dea532372126ed7" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -1096,13 +1155,14 @@
 		<variant>Installation</variant>
 		<rom name="disk1.img" size="737280" crc="3c572a40" md5="59679b378c22dc1502fe4a0eaf343364" sha1="d2b26ed8f7456930d8a05ed4354b3746f9a68215"/>
 	</game>
-	<game name="SimCity 2000 Special Edition (1994) (Maxis) (Installation).dosz">
-		<description>SimCity 2000 Special Edition</description>
-		<comment>USA v1.1 CD-ROM</comment>
-		<year>1994</year>
+	<game name="SimCity 2000 (1993) (Maxis) (Installation).dosz">
+		<description>SimCity 2000</description>
+		<year>1993</year>
 		<developer>Maxis</developer>
 		<variant>Installation</variant>
-		<rom name="SimCity 2000 Special Edition (USA) (Rerelease) (1998-04-14).chd" size="233695872" crc="4694fb10" md5="03f849bb69b650a833ee26cc6b0b8f73" sha1="f717280ecadc80bf2cf2dbecd50b99483174a24c">
+		<comment>USA Special Edition v1.1 CD-ROM</comment>
+		<link type="media">https://redump.info/disc/8274</link>
+		<rom name="SimCity 2000 Special Edition (USA, Korea) (Rerelease).chd" size="233695872" crc="4694fb10" md5="03f849bb69b650a833ee26cc6b0b8f73" sha1="f717280ecadc80bf2cf2dbecd50b99483174a24c">
 			<track number="1" type="MODE1_RAW" frames="95433" pregap="0" duration="21:12:33" size="224458416" crc="b30cca9d" md5="51680bae5680f7de339a9645a5b01ff4" sha1="272e44bfbe15ab5f00bc3d9ee2671cbf8f55e487" in_zeros="1" out_zeros="0"/>
 		</rom>
 	</game>
@@ -1147,10 +1207,11 @@
 	</game>
 	<game name="SimFarm (1993) (Maxis) (Installation).dosz">
 		<description>SimFarm</description>
-		<comment>Two v1.01 3.5" floppy disks</comment>
 		<year>1993</year>
 		<developer>Maxis</developer>
 		<variant>Installation</variant>
+		<comment>Two v1.01 3.5" floppy disks</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=543</link>
 		<rom name="disk1.img" size="737280" crc="8470750c" md5="7dabfbc4434a81553320855a1b2757a0" sha1="e094f36fb88a6d2ff5a756bb28aebc0fffae58b5"/>
 		<rom name="disk2.img" size="737280" crc="d4027037" md5="01341a08a792079d33a64b2655a98de9" sha1="3f3df9edac83f14b785a2884803f5932b966924b"/>
 	</game>
@@ -1179,6 +1240,28 @@
 		<developer>Maxis</developer>
 		<variant>Installation</variant>
 		<rom name="INSTALL.EXE" size="295161" crc="a2a13805" md5="49c78250644e06b5335205076b396dc3" sha1="98d918fa5dfed882eb6e6f780cb7a88b0aa6f0e6" date="1992-10-20 02:06:54"/>
+	</game>
+	<game name="Software Toolworks' Star Wars Chess, The (1993) (The Software Toolworks) (Installation).dosz">
+		<description>The Software Toolworks' Star Wars Chess</description>
+		<year>1993</year>
+		<developer>The Software Toolworks</developer>
+		<variant>Installation</variant>
+		<comment>14 3.5" floppy disks matching The Good Old Days ID: 2356</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2356</link>
+		<rom name="disk01.img" size="1474560" crc="9cd83683" md5="f9e318dbfcc0156fc4673b69d0fbd2ab" sha1="4a8ff71bd17ca48f145bfce6f6e093a673666279"/>
+		<rom name="disk02.img" size="1474560" crc="47f78b3b" md5="cb44eb92873f2f0adaf87d38ba5875b0" sha1="ec237da65c3f8ea82779ff0f55bf62dbe81a4920"/>
+		<rom name="disk03.img" size="1474560" crc="b3c6b710" md5="7215aaa297e4edf796a4191397b5aa7e" sha1="d0ff1e36eca824da19d29550c1a025c827fe12d6"/>
+		<rom name="disk04.img" size="1474560" crc="bc58c31c" md5="60f6b6393c898445e187da59e8dccc36" sha1="6dccbddd0499efcb192863704871b19798d495ea"/>
+		<rom name="disk05.img" size="1474560" crc="635e628a" md5="f127667b8ed99000c2a3f3bcd54c7ffb" sha1="ba0c01ffee80477b2a3e2cabac9700fc2f3ed091"/>
+		<rom name="disk06.img" size="1474560" crc="7fae72af" md5="4a34d0380bf6e61f9e180afcadfc6422" sha1="80c31ab3b58f7c389e068f2d49eee10415803925"/>
+		<rom name="disk07.img" size="1474560" crc="039e537a" md5="34a5a88bee9434881b504807c41ab805" sha1="2e0aef8abc926e3b74d8d716db424cb70b19cfa9"/>
+		<rom name="disk08.img" size="1474560" crc="976b95cf" md5="b26ba69d504d28b72dd3e23211221843" sha1="f2ae85cedaddfb484bc36cb8762f7d056bc604f7"/>
+		<rom name="disk09.img" size="1474560" crc="600d5cba" md5="be34ac4ef7ef232ae11c4b67b495f2fa" sha1="d6c058f46cffc434cb50c3cd4b95f1005af0c9f8"/>
+		<rom name="disk10.img" size="1474560" crc="96e5ab67" md5="400c5671ad795327ee978054c3308481" sha1="55af75ae36e16854772c4111819cc89a0dbd195d"/>
+		<rom name="disk11.img" size="1474560" crc="096ed2b0" md5="72a20964cb441f72975ea78978fb8bc7" sha1="d740883f4b3760ffd6c6afa217a394085cf6bec4"/>
+		<rom name="disk12.img" size="1474560" crc="050bfb3b" md5="83162c3feb7aa105269bc2d5282538b7" sha1="62e8475056fa9574832e03f3480d41b3c60a657e"/>
+		<rom name="disk13.img" size="1474560" crc="5d469342" md5="26ae0aa058296fa0aeb45b44fe1c512a" sha1="40c73a7568518397def4d8e757ded8b043aa16b0"/>
+		<rom name="disk14.img" size="1474560" crc="8a109cce" md5="fc76cd5658489d19157858649ff28fd6" sha1="485036a462e50c80206468c628c0b3e587f96d42"/>
 	</game>
 	<game name="Space Quest - Collection Series (1997) (Sierra On-Line) (Installation).dosz">
 		<description>Space Quest: Collection Series</description>
@@ -1211,7 +1294,7 @@
 		<year>1990</year>
 		<developer>Toys for Bob</developer>
 		<variant>Installation, Floppy</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C2510/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2510</link>
 		<rom name="disk1.img" size="368640" crc="a9b2ac3b" md5="5b3877956bf71f575515579db1c96593" sha1="5e635f8b6f13d69d0b8402be432536c5a710a212" date="2018-03-16 13:33:04"/>
 		<rom name="disk2.img" size="368640" crc="771df3d1" md5="565dcc9dd7bc15b189035cdd7f230b04" sha1="4f572a4a3bb501711a08837bdc71e95efd6edd80" date="2018-03-16 13:33:08"/>
 	</game>
@@ -1230,7 +1313,7 @@
 		<year>1994</year>
 		<developer>LucasArts</developer>
 		<variant>Installation, Floppy Version</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C2729/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2729</link>
 		<rom name="disk1.img" size="1474560" crc="4e5ff67c" md5="e5d0298e905cd6020ab44f2801b587cc" sha1="05a42ffcc715cc93ab5d57116096d45785827e9a"/>
 		<rom name="disk2.img" size="1474560" crc="f54a2212" md5="7fcd5e37a3be46db1b228670c6d9a861" sha1="d17c0f18adb4b35450903845a256a1c1df1e0943"/>
 		<rom name="disk3.img" size="1474560" crc="24393300" md5="79b4732c0c0148550f37a703d1aa0270" sha1="2f50bee02ad59046ca41f443060a7346e8a9b104"/>
@@ -1242,7 +1325,7 @@
 		<year>1994</year>
 		<developer>LucasArts</developer>
 		<variant>Installation, Floppy Version</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C2766/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=2766</link>
 		<rom name="disk1.img" size="1474560" crc="ec37842d" md5="606490a0cb678c7e913cf88746707c18" sha1="a43bfd5bc83f56d60bf797dea32e2e89da40a6fd"/>
 		<rom name="disk2.img" size="737280" crc="1e9ba4cc" md5="47baef2698ac52ee7af7ebee770afb72" sha1="85c22230a3204a193a2e6622daff555d0e134f34"/>
 	</game>
@@ -1251,7 +1334,7 @@
 		<year>1993</year>
 		<developer>LucasArts</developer>
 		<variant>Installation, Floppy Version</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C110/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=110</link>
 		<rom name="disk1.img" size="1474560" crc="74b332c7" md5="c5e0b11c1722ec5d37ff1fee5922adc0" sha1="84f7d9934516350d10ff395d2521332681f9f673"/>
 		<rom name="disk2.img" size="1474560" crc="dcea06c0" md5="2b292d681f603095fc1c55edc3e6e972" sha1="ee0ca56f0971840011ebb9dfc49d215cbda36cec"/>
 		<rom name="disk3.img" size="1474560" crc="6e07ebc1" md5="2d92d68a65796fe7060759629be24074" sha1="2282d5b478b28181cbfe88223301076fcfcfa3e6"/>
@@ -1263,7 +1346,7 @@
 		<year>1993</year>
 		<developer>LucasArts</developer>
 		<variant>Installation, Floppy Version</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C1604/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1604</link>
 		<rom name="disk1.img" size="1474560" crc="91d0f97a" md5="12190f1009412337f15b5fcdd92dea26" sha1="edb745afa6376808314364e08c3000594edf2c3b"/>
 	</game>
 	<game name="Star Wars - X-Wing - Imperial Pursuit (1993) (LucasArts) (Installation, Floppy Version).dosz">
@@ -1271,7 +1354,7 @@
 		<year>1993</year>
 		<developer>LucasArts</developer>
 		<variant>Installation, Floppy Version</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C1605/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1605</link>
 		<rom name="disk1.img" size="1474560" crc="8ac9c001" md5="a050c891528e87305a7366341d9d8990" sha1="31a7ad14658f78e11b331831cc6c0c32fc2bce96"/>
 	</game>
 	<game name="Starflight (1986) (Binary Systems) (Installation).dosz">
@@ -1288,7 +1371,7 @@
 		<year>1986</year>
 		<developer>Binary Systems</developer>
 		<variant>Installation, Version 1</variant>
-		<link type="media">https://www.goodolddays.net/diskimages/id%2C1603/</link>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1603</link>
 		<rom name="disk1.img" size="737280" crc="be32edf7" md5="dd377b67827ff60ecc68c8716d10a2ab" sha1="767b0b6ce432b96c3a96e0517dac05d14c75e911"/>
 	</game>
 	<game name="Starflight 2 - Trade Routes of the Cloud Nebula (1989) (Binary Systems) (Installation).dosz">
@@ -1296,7 +1379,7 @@
 		<year>1989</year>
 		<developer>Binary Systems</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/83858/</link>
+		<link type="media">https://redump.info/disc/83858</link>
 		<rom name="Starflight 2 - Trade Routes of the Cloud Nebula (USA).chd" size="6090624" crc="69295fd2" md5="b0f81664670c959b5bf0dd02782ad33a" sha1="ee39776d69c26086e7692ad601226580adb12dd4">
 			<track number="1" type="MODE1_RAW" frames="2480" pregap="0" duration="00:33:05" size="5832960" crc="8bdf0beb" md5="bedc880b361767f98e0bc965f957eb6c" sha1="bdff1b78aaa4d70527298bd4298c0705a5224fd1" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -1307,7 +1390,7 @@
 		<developer>Rogue Entertainment</developer>
 		<variant>Installation</variant>
 		<comment>v1.2. Matches with Redump: Strife (USA) (v1.2)</comment>
-		<link type="media">http://redump.org/disc/67589/</link>
+		<link type="media">https://redump.info/disc/67589</link>
 		<rom name="Strife (USA) (v1.2).chd" size="82566144" crc="84b6900e" md5="1b24c0a927fa4b73ce45a39efa15d1b8" sha1="a2b5b922463701ccf0a8bbd28421629f9dac6ac0">
 			<track number="1" type="MODE1_RAW" frames="33713" pregap="0" duration="07:29:38" size="79292976" crc="acd9a3c4" md5="b18ae6264b6d9553748e913835106b78" sha1="1a13d9580317e928e0e52db609b4adf016033c29" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -1327,9 +1410,32 @@
 		<year>1993</year>
 		<developer>Bullfrog Productions</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/35936/</link>
+		<link type="media">https://redump.info/disc/35936</link>
 		<rom name="Syndicate Plus (USA) (En,Fr,Es,It).chd" size="65978496" crc="a510ac57" md5="6b422a0e9867b75cdfe021730070ff45" sha1="aafb37a7504d83a03ee55a5a7f51b53a4635626a">
 			<track number="1" type="MODE1_RAW" frames="26940" pregap="0" duration="05:59:15" size="63362880" crc="eeccce63" md5="cff29f88e18b1b9d69c0763e99dda584" sha1="ac71815c976b4f48c491f2305b142284df029a5a"/>
+		</rom>
+	</game>
+	<game name="Theme Hospital (1997) (Bullfrog Productions) (Installation).dosz">
+		<description>Theme Hospital</description>
+		<year>1997</year>
+		<developer>Bullfrog Productions</developer>
+		<variant>Installation</variant>
+		<link type="media">https://redump.info/disc/6814</link>
+		<rom name="Theme Hospital (Europe) (En,Fr,De,Es,It,Sv).chd" size="254337408" crc="7609602b" md5="55cc827dc13db911f8f347892d959df9" sha1="95b6250c42dc01b461ee51f5ed17f34f4bf773b9">
+			<track number="1" type="MODE1_RAW" frames="103868" duration="23:04:68" size="244297536" crc="6bdd93ed" md5="86dae91db03e09848d334f789aee1687" sha1="6aad521372b08c010645c7e16a9281f1cdcf035c"/>
+		</rom>
+	</game>
+	<game name="Toonstruck (1996) (Burst Studios) (Installation).dosz">
+		<description>Toonstruck</description>
+		<year>1996</year>
+		<developer>Burst Studios</developer>
+		<variant>Installation</variant>
+		<link type="media">https://redump.info/disc/15798, https://redump.info/disc/15799</link>
+		<rom name="Toonstruck (Europe) (Disc 1).chd" size="670614912" crc="fdc4ebf5" md5="b81f0a56734c66ad233b822040f203d7" sha1="cd2aa6534e61b75b601cb3ddaf58924ceb0b1774">
+			<track number="1" type="MODE1_RAW" frames="273880" duration="60:51:55" size="644165760" crc="c6cc9f07" md5="d4189b9f7f1d12046dce2a5a332cf79f" sha1="354e2b10181afd30efa63905562605762165fb7c"/>
+		</rom>
+		<rom name="Toonstruck (Europe) (Disc 2).chd" size="701635968" crc="16b404ed" md5="e51021a0ba149a358edc70244885be06" sha1="d36e3f20800b8b19139cb03ebccde17af7a7e77c">
+			<track number="1" type="MODE1_RAW" frames="286551" duration="63:40:51" size="673967952" crc="78236c95" md5="06984ff648904bb98f5a6310d1db4f3b" sha1="65089432727ecc385ef441b6aaf38012f97e0bd3"/>
 		</rom>
 	</game>
 	<game name="Ultima Collection (1997) (Origin Systems) (Installation).dosz">
@@ -1338,7 +1444,7 @@
 		<developer>Origin Systems</developer>
 		<variant>Installation</variant>
 		<comment>Redump-verified CD-ROM: Ultima Collection (USA) (Rerelease) - Used for Ultima 0, I, II, III, IV, V, VI, and VII Part Two</comment>
-		<link type="media">http://redump.org/disc/2179/</link>
+		<link type="media">https://redump.info/disc/2179</link>
 		<rom name="Ultima Collection (USA) (Rerelease).chd" size="703848960" crc="b1442138" md5="96f255096688cbf4f7f20906be324fc7" sha1="497a5cddd03ad22e125ff9311137563945012430">
 			<track number="1" type="MODE1_RAW" frames="287454" pregap="0" duration="63:52:54" size="676091808" crc="9ec0b026" md5="6e5f9ca87407fcfbaa3ccb4ce7a08fca" sha1="ddb48f37d33f70867892f032623255a69eeaf416"/>
 		</rom>
@@ -1369,7 +1475,7 @@
 		<developer>id Software</developer>
 		<variant>Installation</variant>
 		<comment>v1.9. Matches with Redump: Ultimate Doom, The (USA)</comment>
-		<link type="media">http://redump.org/disc/4427/</link>
+		<link type="media">https://redump.info/disc/4427</link>
 		<rom name="Ultimate Doom, The (USA).chd" size="28005120" crc="552628d8" md5="9800ed15c1acba4bc379bd3cf1bcb89d" sha1="e6c7c8e1f23cb76ef432349c4261fe5abfc406ef">
 			<track number="1" type="MODE1_RAW" frames="11431" pregap="0" duration="02:32:31" size="26885712" crc="a9898633" md5="f0e687b879e13e9b230b47ba28288468" sha1="5de4c416ed6b25324120ad0ba4f7a26bc51a4190" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -1380,7 +1486,7 @@
 		<developer>Blizzard Entertainment</developer>
 		<variant>Installation</variant>
 		<comment>v1.22h</comment>
-		<link type="media">http://redump.org/disc/35137/</link>
+		<link type="media">https://redump.info/disc/35137</link>
 		<rom name="Warcraft - Orcs &amp; Humans (USA) (Rerelease) (1996-10-13).chd" size="582173568" crc="b8b3c879" md5="c26ff4b7eea501508043b9b5d731f4e9" sha1="4dc9030e0546bb73ac1617c307a4aa61f7e45805">
 			<track number="1" type="MODE1_RAW" frames="133450" pregap="0" duration="29:39:25" size="313874400" crc="aaad48f1" md5="6dc5d021bf0271517184ced84863355b" sha1="12821639d94417a48f39ab2a9b8486368a19c6bc" in_zeros="1" out_zeros="0"/>
 			<track number="2" type="AUDIO" frames="3719" pregap="150" duration="00:49:44" size="8747088" crc="b5bac361" md5="89a5ce631415f746af14d45f87e6f1b8" sha1="65478801fcd0f568279573a2f4537f4d6c65ffb3" in_zeros="371986" out_zeros="1057211"/>
@@ -1391,6 +1497,18 @@
 			<track number="7" type="AUDIO" frames="16352" pregap="0" duration="03:38:02" size="38459904" crc="03a04050" md5="91572bec099bf08e29a254d96be6f2c3" sha1="ab1ca0881d21f24cfb1eea8302cacc72cc5dce4a" in_zeros="21266" out_zeros="1073089"/>
 			<track number="8" type="AUDIO" frames="17779" pregap="0" duration="03:57:04" size="41816208" crc="53e0141c" md5="5d7ca6b788c30b78c7ae456d391c6d3e" sha1="07d2a9d51fa6742ff6430d5057e81650e80d94be" in_zeros="18942" out_zeros="1055089"/>
 		</rom>
+	</game>
+	<game name="Waxworks (1992) (Accolade) (Installation).dosz">
+		<description>Waxworks</description>
+		<year>1992</year>
+		<developer>Accolade</developer>
+		<variant>Installation</variant>
+		<comment>4 3.5" floppy disks matching The Good Old Days ID: 107</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=107</link>
+		<rom name="disk1.img" size="1474560" crc="c9ad3e52" md5="e1c2a04edb1e26ffc445c3c202af18df" sha1="8d03b1d4614fc7c17f8353f1d12e6c4e4d251200"/>
+		<rom name="disk2.img" size="1474560" crc="c34c7c70" md5="4003743a49242205d4b91c555a65edda" sha1="5a0c66f17ba80d9fc58400090131794ce0fe01b4"/>
+		<rom name="disk3.img" size="1474560" crc="51341c68" md5="61bc47958d465e6aa3f2123600bba6c4" sha1="2f58bc66d52ddfe2bb66beb49dee7094aaf7e640"/>
+		<rom name="disk4.img" size="1474560" crc="09d0c4c4" md5="88383be982cc77ec25c8e8111d9af098" sha1="d936e2cd7ae0cab668d5bf7d62ee6e843061d699"/>
 	</game>
 	<game name="Wolfenstein 3D (1992) (id Software) (Installation).dosz">
 		<description>Wolfenstein 3D</description>
@@ -1407,7 +1525,7 @@
 		<year>1995</year>
 		<developer>Microprose</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/66563/</link>
+		<link type="media">https://redump.info/disc/66563</link>
 		<rom name="X-COM - Terror from the Deep (USA) (En,Fr,De,Es).chd" size="85268736" crc="5637cd9f" md5="8ef4e4731b3fda9f984abd341e756ade" sha1="9ba51d66cd79c2f112d6997b96ade0b2b55eea58">
 			<track number="1" type="MODE1_RAW" frames="34819" pregap="0" duration="07:44:19" size="81894288" crc="ad2fc02a" md5="4b9f3d7d2c686f6b70b08197f736434a" sha1="80572e89fbe39b634abd0134751b3a832c04e6bf" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -1418,7 +1536,7 @@
 		<year>1994</year>
 		<developer>Microprose</developer>
 		<variant>Installation</variant>
-		<link type="media">http://redump.org/disc/34427/</link>
+		<link type="media">https://redump.info/disc/34427</link>
 		<rom name="X-COM - UFO Defense (USA) (En,Fr,De).chd" size="31040640" crc="83a7eb93" md5="06063c285578c1f17699921f3ed517b9" sha1="52f064ee38314f82ddba6a8789de51f7436e61ce">
 			<track number="1" type="MODE1_RAW" frames="12665" pregap="0" duration="02:48:65" size="29788080" crc="7a850409" md5="ba84986cad1caafbfa233af33a30e9ad" sha1="6a3d23ef91a56b404a5e9611c58113c00c07c012" in_zeros="1" out_zeros="0"/>
 		</rom>
