@@ -18702,10 +18702,12 @@
 		<developer>MPS Labs</developer>
 		<comment>
 			Installed from the 2 v474.04 3.5" floppy disks matching with TGOD ID: 1439
-			DoDAT can build this directly from the disk images.
+			Then replaced CIV.EXE with an officially distributed upgrade, v474.05.
+			DoDAT can build this directly from the disk images + patch file.
 		</comment>
 		<comment_dosc>Patch to disable copy protection, game speed reduced, direct mouse enabled, and auto start. MT-32 option</comment_dosc>
 		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1439</link>
+		<link type="patch">https://forums.civfanatics.com/resources/civdos-patch.30670/</link>
 		<rom name="ADSCREEN.PIC" size="18930" crc="eddc6b89" md5="a98b3b3c715b5d9304acc9dc3050ec95" sha1="9c15b7dfc0e1612dd7043b42edc102c222abac32" date="1991-11-19 12:45:48"/>
 		<rom name="ARCH.PIC" size="19221" crc="f5b6f11c" md5="0074fcc25ff0e9ded9f387709949aaa7" sha1="acfb33a79aa4420e3d8f78c9361db7d23da36427" date="1991-11-12 18:02:22"/>
 		<rom name="ASOUND.CVL" size="37923" crc="c903b4dd" md5="4a01a9993b1ea720ac5f27013e7e5e22" sha1="601e7ed348cf187d0ee1d467774780d90c0269c8" date="1991-12-03 13:12:28"/>
@@ -18766,7 +18768,7 @@
 		<rom name="CITYPIX1.PIC" size="8030" crc="7263a8d7" md5="e5451eb672d570ce9eca7e38351794ae" sha1="03b90c7e7d815bb7ff4b390a09e0db80bb9eb075" date="1992-03-18 15:56:20"/>
 		<rom name="CITYPIX2.PIC" size="14375" crc="6d880600" md5="b56bf00634619375c6a182ecc9ebdd26" sha1="9aa770b3b73bb0879bf55768643c988016c6ef1a" date="1992-03-30 09:48:40"/>
 		<rom name="CITYPIX3.PIC" size="14582" crc="e90efba8" md5="a239d4816be169313768dd2c60fdc8fb" sha1="ae198e4ece506d6b6a63f6d41754873067d427e2" date="1992-03-30 09:49:14"/>
-		<rom name="CIV.EXE" size="302982" crc="40d34607" md5="097b01e82c8ed54a6975bc94cd5bfa16" sha1="7fd23d757c950973f5b47635c6d8b885bc599e25" date="1992-07-21 09:52:34"/>
+		<rom name="CIV.EXE" size="305030" crc="92248218" md5="83db8f8a146117ec1ac35fe00e200910" sha1="e7c6ae9d15875d97a37c9ef8d99a152bf7a325ab" date="1992-10-13 10:31:46"/>
 		<rom name="CREDITS.TXT" size="401" crc="9827d62d" md5="02703edbd972c84538ef1678ee151272" sha1="cf343e6e61f250ddbd44ef483bdbe913fd8e7347" date="1991-11-26 15:51:12"/>
 		<rom name="CUSTOM.PIC" size="12133" crc="b009c24b" md5="14ee1b3cb885e0466f0b92a23e4688e6" sha1="b77c05dcabc8106431f833f99d09551e3e66fabf" date="1991-11-20 17:07:34"/>
 		<rom name="DIFFS.PIC" size="9494" crc="b083bcce" md5="ed5c3816f348766843cc8cab93761881" sha1="b805eec1df62dcbd40c7db8c9cb63ddfc8f511db" date="1991-11-14 14:57:58"/>
