@@ -2445,11 +2445,11 @@
 		<developer>Raven Software</developer>
 		<variant>Floppy Version</variant>
 		<comment>
-			Original release with 2 fewer levels and no voice acting. Installed from floppies matching TGOD entry 22.
-			Also matches with TDC#23 entry: ShadowCaster v1.12F (1993)(ORIGIN Systems, Inc.) [Action]
+			Original release with 2 fewer levels and no voice acting.
+			Installed from the 5 1440k 3.5" floppy disks.
 			DoDAT cannot build this directly from the disk images - it must be installed.
 		</comment>
-		<comment_dosc>CPU_max_year set to 1993, direct mouse enabled, auto-start, contains the sound config and has some basic control remapping, General MIDI option</comment_dosc>
+		<comment_dosc>Auto start, CPU speed limited, direct mouse mode, sound config, basic gamepad mapping, General MIDI option</comment_dosc>
 		<link type="media">https://www.goodolddays.net/en/diskimages/?id=22</link>
 		<link type="media">https://puredos.github.io/dat-browser/?/ShadowCaster+v1.12F+(1993)(ORIGIN+Systems,+Inc.)+%5BAction%5D</link>
 		<rom name="A32MT32.DLL" size="14336" crc="6e92c2a7" md5="7a19a54a71d65085e454467d79c7c4de" sha1="ff2aa30421a7bf11b910add4008a34056c1d55f0" date="1992-11-29 06:00:00"/>
@@ -2464,10 +2464,10 @@
 		<rom name="INTRO.DAT" size="1967253" crc="6ff5cf3a" md5="05a4619e6dc7fb3235ec728f4674b24d" sha1="08e9e97928828fab128b0b68de21f9824e4dde46" date="1993-08-29 13:35:46"/>
 		<rom name="RAVDATA.DAT" size="8579498" crc="28ff3c7e" md5="d3c9dcb9b29fcfc935ae65d6ebd2c4b1" sha1="c3be6f87c8117ec8e8d229e2bc5a5b5e81064608" date="1993-09-14 11:30:28"/>
 		<rom name="RAVEN.EXE" size="437733" crc="62b59b05" md5="efb77c76de0cf93fe5fd66e10db388d1" sha1="9131d0ac2fdd6c30708a33143d4a0bac94733755" date="1993-10-13 08:55:24"/>
-		<rom name="S1/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
-		<rom name="S2/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
-		<rom name="S3/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
-		<rom name="S4/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
+		<rom name="S1/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709"/>
+		<rom name="S2/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709"/>
+		<rom name="S3/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709"/>
+		<rom name="S4/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709"/>
 		<rom name="SAMPLE.AD" size="1986" crc="39a36347" md5="e5cb268a960486e9baff6235a8e6954f" sha1="24fbdabe616275cfe1978d910538c90a89f4eaf2" date="1993-08-11 17:27:46"/>
 		<rom name="SHADOW.BAT" size="1019" crc="dc153f97" md5="a6403df2304b4e6f3454582c7362ccb0" sha1="43e437704051b14d4b9f46f1a926dc46bddd44e4" date="1993-09-23 15:49:54"/>
 		<rom name="SHADOW.LIB" size="534053" crc="764b94dd" md5="c997ad750d0df4f3675b680d71b215d5" sha1="7742ac38c42b2cef067684389e3f53e6e8bccbd4" date="1993-10-12 11:53:38"/>
