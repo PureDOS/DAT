@@ -1089,6 +1089,16 @@
 			<track number="1" type="MODE1_RAW" frames="52012" pregap="0" duration="11:33:37" size="122332224" crc="fe179c14" md5="6d3d19b2e060cef380ea36742909a3b8" sha1="5a3f70a43b432d2e84ed451b3dea532372126ed7" in_zeros="1" out_zeros="0"/>
 		</rom>
 	</game>
+	<game name="Secret Island of Dr. Quandary, The (1992) (MECC) (Installation).dosz">
+		<description>The Secret Island of Dr. Quandary</description>
+		<year>1992</year>
+		<developer>MECC</developer>
+		<variant>Installation</variant>
+		<link type="media">https://redump.info/disc/80311</link>
+		<rom name="Secret Island of Dr. Quandary, The (USA) (Rerelease) (1995-12-03).chd" size="22129920" crc="ca537984" md5="807c1ff577780354e28dcaab12032e85" sha1="2f79f7e652f13b5ac0cb30a08372b460024ba0da">
+			<track number="1" type="MODE1_RAW" frames="9030" duration="02:00:30" size="21238560" crc="c11257eb" md5="278ac6a3348e20e9f44f1eb4359ff0b2" sha1="2a339d08d0bc219cae6303dcb2210949a9676f77"/>
+		</rom>
+	</game>
 	<game name="Shadowcaster (1993) (Raven Software) (Installation, Floppy Version).dosz">
 		<description>Shadowcaster</description>
 		<year>1993</year>
@@ -1103,19 +1113,21 @@
 	</game>
 	<game name="Sid Meier's Civilization (1991) (MPS Labs) (Installation).dosz">
 		<description>Sid Meier's Civilization</description>
-		<comment>v474.04 3.5" floppy release</comment>
 		<year>1991</year>
 		<developer>MPS Labs</developer>
 		<variant>Installation</variant>
+		<comment>v474.04 3.5" floppy release</comment>
+		<link type="media">https://www.goodolddays.net/en/diskimages/?id=1439</link>
 		<rom name="disk1.img" size="1474560" crc="1bb37ea8" md5="c3b2b01d5b35e1bb42b9006abc28389d" sha1="5e52568cafa2038d241cc728f9b07e9b97d30c14"/>
 		<rom name="disk2.img" size="1474560" crc="1e1cbaf8" md5="a888d1f6983f13e99948db19146762aa" sha1="ea0e8799b8678b5f8c0ae3ccf853827f9e1f921b"/>
 	</game>
-	<game name="Sid Meier's Colonization (1994) (MPS Labs) (Installation, v2.25).dosz">
+	<game name="Sid Meier's Colonization (1994) (MPS Labs) (Installation).dosz">
 		<description>Sid Meier's Colonization</description>
-		<comment>European CD-ROM re-release</comment>
 		<year>1994</year>
 		<developer>MPS Labs</developer>
-		<variant>Installation, v2.25</variant>
+		<variant>Installation</variant>
+		<comment>European CD-ROM re-release</comment>
+		<link type="media">https://redump.info/disc/49894</link>
 		<rom name="Sid Meier's Colonization (Europe) (En,Fr,De) (Rerelease).chd" size="59104512" crc="6ff5acac" md5="ed43df0b966de8944799722dca0d1268" sha1="4e02ed0af815d380da331624c542d3d57dc25d26">
 			<track number="1" type="MODE1_RAW" frames="24132" pregap="0" duration="05:21:57" size="56758464" crc="854b6737" md5="1dd27943431d88d96d0df47baaf6d9a0" sha1="3e020778aa2e6bd89f6a3186e3be73a963ab619b" in_zeros="1" out_zeros="0"/>
 		</rom>
@@ -1521,6 +1533,16 @@
 		<rom name="disk2.img" size="1474560" crc="c34c7c70" md5="4003743a49242205d4b91c555a65edda" sha1="5a0c66f17ba80d9fc58400090131794ce0fe01b4"/>
 		<rom name="disk3.img" size="1474560" crc="51341c68" md5="61bc47958d465e6aa3f2123600bba6c4" sha1="2f58bc66d52ddfe2bb66beb49dee7094aaf7e640"/>
 		<rom name="disk4.img" size="1474560" crc="09d0c4c4" md5="88383be982cc77ec25c8e8111d9af098" sha1="d936e2cd7ae0cab668d5bf7d62ee6e843061d699"/>
+	</game>
+	<game name="Wolfenstein 3D (1992) (id Software) (Installation).dosz">
+		<description>Wolfenstein 3D</description>
+		<year>1992</year>
+		<developer>id Software</developer>
+		<variant>Installation</variant>
+		<link type="media">https://redump.info/disc/43388</link>
+		<rom name="Wolfenstein 3D (USA) (Rerelease).chd" size="109317888" crc="5044c4a4" md5="b04a8bf4816db5eea7eb3c9c3ec817a1" sha1="18a2ba07319823099fcef9ae0154ffdd9bab1fa2">
+			<track number="1" type="MODE1_RAW" frames="44637" duration="09:55:12" size="104986224" crc="06636aec" md5="08cf7d0df08955d6732f88b4f07e66d3" sha1="ea276250e93afc78c1890bb0dee6e3d0fa0506fd"/>
+		</rom>
 	</game>
 	<game name="X-COM - Terror from the Deep (1995) (Microprose) (Installation).dosz">
 		<description>X-COM: Terror from the Deep</description>

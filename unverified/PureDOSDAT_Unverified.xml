@@ -30888,6 +30888,40 @@
 		<rom name="416.CC" size="340961" crc="819f9ca0" md5="ce80764504c428e0943c189abb1f7fb9" sha1="32bdc454d19669dc593715abd7f39d2a4880ea8b" date="1995-12-20 11:58:34"/>
 		<rom name="KB.EXE" size="113718" crc="b5c41801" md5="691a88edbf0a2a1244dd1239ed4421f0" sha1="9a1c18fcfb5c2496ab0dc361d4db7d0788e64006" date="1995-12-20 12:10:58"/>
 	</game>
+	<game name="King's Quest I - Quest for the Crown (1990) (Sierra On-Line).dosz">
+		<description>King's Quest I: Quest for the Crown</description>
+		<year>1990</year>
+		<developer>Sierra On-Line</developer>
+		<comment>
+			Installed from King's Quest - Collector's Edition CD-ROM US release, verified by Redump: King's Quest - Collector's Edition (USA) (En,Fr,De) (Disc 1)
+			Can also be installed from Redump-verified CD-ROM: King's Quest - Collector's Edition (Europe) (En,Fr,De) (Disc 1)
+			Or TDC#23 entry: King's Quest- Collection Series (1997)(Sierra On-Line, Inc.) [bin-cue]
+			DoDAT can build this directly from the disc image.
+		</comment>
+		<comment_dosc>Config file, MT-32 launch option, game speed reduced, direct mouse enabled, and auto start</comment_dosc>
+		<link type="media">https://redump.info/disc/14878</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/King%27s+Quest-+Collection+Series+(1997)(Sierra+On-Line,+Inc.)+%5Bbin-cue%5D</link>
+		<rom name="ADL.DRV" size="9778" crc="9f2cea3f" md5="e022fac068d78e62b21a1cc938a2f450" sha1="9ff3c144724819c7cd3bb2c773daab7332cc4beb" date="1990-01-31 11:47:24"/>
+		<rom name="EGA320.DRV" size="2816" crc="39394665" md5="582e472629f183ec55c113c0363c9c69" sha1="665b85e357c71d313677f279dca4b26ce7bbfabe" date="1990-05-14 17:14:48"/>
+		<rom name="IBMKBD.DRV" size="449" crc="1f125b48" md5="fdf344726b857a44934eb14dd0d37c59" sha1="e94d542e4d78d09f3cc4a3784a411d825fb7d3ff" date="1990-07-06 14:48:14"/>
+		<rom name="INSTALL.EXE" size="142232" crc="0142dc19" md5="eb99d7e054fd9cc8547268c1b2619e03" sha1="17ee3e86f5fbd522f6b557fa1bbbed2230dea836" date="1993-03-01 01:04:00"/>
+		<rom name="INSTALL.HLP" size="20894" crc="529f6fee" md5="a6636010a5ee0abb053464dab88bde48" sha1="4cad7fe245343c27c0e53686845e5cf3c6374bde" date="1994-04-13 18:04:22"/>
+		<rom name="INSTALL.SCR" size="1924" crc="6206536c" md5="0f27a048b3bd2068289d6e0a49ac4c1b" sha1="466f3691eb44c7b1c13bbb6f2983cf60094e9ee5" date="1994-07-22 14:17:10"/>
+		<rom name="INSTALL.TXT" size="9501" crc="d4bce6c5" md5="c959ec0cbe3be152ac9586d95745b0d2" sha1="6f2f38de945e117e96a5459981d90e0717532d9d" date="1993-12-20 16:30:24"/>
+		<rom name="JOYSTICK.DRV" size="541" crc="fa815721" md5="c1a273f3ac6f9e39ae14b1399f0b26a7" sha1="c15c5563076bbc7531e71b337c8384c190889b2c" date="1990-02-21 08:51:20"/>
+		<rom name="MCGA320.DRV" size="2763" crc="db0e22be" md5="38bce122a5fb4315cf337c132143634a" sha1="0bd5b9d2cb1839a4b8258271699938dfbc8386ec" date="1990-07-27 09:31:10"/>
+		<rom name="MT32.DRV" size="3176" crc="0e2cbcc9" md5="672de4b90b174ef93f53324afe0eb77a" sha1="17c17d21a806bbb6d187f97ca5f64a2ccbbf3b91" date="1990-07-17 15:32:34"/>
+		<rom name="README" size="30" crc="02ba7421" md5="a4d8c200c1be2c4ca1ee52ece146dbc0" sha1="2fafedfd1deeb3bb38721ccf81410c773a6c1220" date="1994-06-14 09:06:52"/>
+		<rom name="RESOURCE.001" size="555439" crc="53cb0dcb" md5="61d2c18d417757a243ee23530e2b66f7" sha1="e5bbb71b8733e736844110f4fa77ca730e1c3b8b" date="1990-09-18 14:11:14"/>
+		<rom name="RESOURCE.002" size="714062" crc="035896e3" md5="535cff6caffa8a136a510b83e53e6a37" sha1="350a9d5fbe63f225edfbac5b43559d6976401f00" date="1990-09-18 14:13:28"/>
+		<rom name="RESOURCE.003" size="717478" crc="ef6e1625" md5="399526394f0f7174ba39f6cc99b777ef" sha1="044e9d7e59846e6ef0a10e4491e4396cf4783fff" date="1990-09-18 14:15:44"/>
+		<rom name="RESOURCE.MAP" size="5790" crc="448df636" md5="fcf6a00f2ff4715bf8ea65388458179d" sha1="3545e5cbd0d530ed1db14cb2170f7c383d333075" date="1990-09-18 14:15:44"/>
+		<rom name="SCIV.EXE" size="56504" crc="ed429261" md5="8fc1a3d2c9c60654b02caf0b88ea7c20" sha1="42bf8855f4b88c53567e3569b94e55ab9a20920e" date="1990-09-11 12:41:40"/>
+		<rom name="SIERRA.COM" size="538" crc="0d3eab36" md5="48e6faeb6af8e540fed0523f17ec4c0d" sha1="7929b8884810aad1ac234fba46769837b609aa14" date="1988-11-29 13:44:48"/>
+		<rom name="SNDBLAST.DRV" size="11296" crc="3acb9056" md5="f95cabc527abb7a15680def67ab6dc46" sha1="dbb0dd9fd6ee87d410f225ab9db0604cb6f005d3" date="1990-07-19 13:24:10"/>
+		<rom name="STD.DRV" size="2466" crc="05dbf64a" md5="53f67f80f57577c0ef2e8bf897f45b4c" sha1="0e31e9ad630caa682e4ffcf236ed51f062fe6291" date="1990-01-18 10:38:16"/>
+		<rom name="VERSION" size="11" crc="fbc8ec09" md5="68e24836e1d647b9d54a80ed0eae7e56" sha1="c6bc7b7bd61966657d0603a402af7240d3303e8a" date="1990-09-17 18:07:36"/>
+	</game>
 	<game name="Kingdom - The Far Reaches (1996) (Interplay).dosz">
 		<description>Kingdom - The Far Reaches</description>
 		<comment>Files extracted from Redump-verified CD-ROM: Kingdom - The Far Reaches (Europe)</comment>
@@ -58558,27 +58592,6 @@
 		<rom name="SAM303E.SND" size="7320" crc="2cbfb7b5" md5="53194b3cc68847de88f284b65d4eb5a7" sha1="e5940ba5a1a4ae8fb71c63e1c0c1f12361d21ee1" date="1992-02-01 13:00:18"/>
 		<rom name="SAM3A.END" size="28902" crc="8777b364" md5="859c1fe42c7c4f7f0c7530366f5bb7b1" sha1="0c3389df7e4f4422c8c1a55a3234036d19229c71" date="1992-02-01 13:00:38"/>
 		<rom name="SAM3B.END" size="21658" crc="742ffb60" md5="e577f171a151ab118075a005f802dbac" sha1="d5b96a8f897902b24855331e4e093089061bff17" date="1992-02-01 13:00:14"/>
-	</game>
-	<game name="Secret Island of Dr. Quandary, The (1992) (MECC).dosz">
-		<description>Secret Island of Dr. Quandary, The</description>
-		<comment>Installed from CD-ROM matching Redump entry 80311, default install location, no other options available</comment>
-		<comment_dosc>Auto-Start, Sets CPU_max_year to 1992 and has the configuration file</comment_dosc>
-		<year>1992</year>
-		<developer>MECC</developer>
-		<link type="media">http://redump.info/disc/80311/</link>
-		<rom name="CARD1.DRQ" size="24742" crc="01b543f7" md5="8cd23aa288da68cd45586abb89ff11f7" sha1="61c021743fb2bc856933b59efa9baf001f7d16a4" date="1992-02-13 00:00:04"/>
-		<rom name="CARD2.DRQ" size="26759" crc="dad4e5b7" md5="f037b68a2a005f243172d8e3738dd76b" sha1="a6f11cc32189217e3861008bbdb20dbd1f3de85b" date="1992-02-13 00:00:04"/>
-		<rom name="CARD3.DRQ" size="27722" crc="ccaf0dbc" md5="4771440f23ce778f8a0da5c51ef5032c" sha1="b279e4ad82c8a5ac000d063ade4c08f7512a232f" date="1992-02-13 00:00:04"/>
-		<rom name="ISLAND.DRQ" size="48617" crc="2ca7dc3b" md5="83ec669d128b87e802688e0a73369f84" sha1="ca10565a65f6d0a5f3f5044b0cd545309b70e553" date="1992-02-13 00:00:04"/>
-		<rom name="MAIN.RES" size="125721" crc="b4804eb7" md5="e23f460976576a2b085c87d81dbc1c95" sha1="0515e7618c400e5a00a5c1b07eb91ef52d058c0b" date="1992-02-13 00:00:04"/>
-		<rom name="MCGA.RES" size="2450932" crc="043fd539" md5="174751de409624c4a1d464cea91d7596" sha1="b87739d7cade8dae87ccba500224b5d4a87780d7" date="1992-02-13 00:00:04"/>
-		<rom name="MECC5X8.GFT" size="1238" crc="8de8a66c" md5="0fb002717249fb4a7111f4c8dfddf9b2" sha1="e4270a3ede2ae44e1e13b91b5367a55f18e353b9" date="1992-02-13 00:00:04"/>
-		<rom name="NOTE.DRQ" size="54401" crc="0eef357c" md5="321ed99b50ae8ce8a8fff4affce7cae5" sha1="2fb76a3aef6746ae570fe4b400521816eb3e7dd1" date="1992-02-13 00:00:04"/>
-		<rom name="POCKET.DRQ" size="45055" crc="f9eeb440" md5="78afc147291ebeb07010d7291330cb12" sha1="5be616caea55a8a1d20774ac4cbfa4a6a3b4d911" date="1992-02-13 00:00:04"/>
-		<rom name="PRODUCT.PF" size="350" crc="50f9524b" md5="6106e9bd2b081cc8a313a74f8a706091" sha1="355fc2d717908611bd22c82d843e97197264f81e" date="1992-02-13 00:00:04"/>
-		<rom name="QISLAND.EXE" size="360368" crc="8b2e8425" md5="58c470f8881eeced75b89b4fa7961350" sha1="840be27b415158fd533a6b409395d51dc69517bc" date="1992-02-13 00:00:04"/>
-		<rom name="SSM15IN.GFT" size="2486" crc="b08571d5" md5="86efb45725f2cc1c98efa12cbfbec82a" sha1="38c732be722a0d63eea7fb2941c2bf71ef6b215d" date="1992-02-13 00:00:04"/>
-		<rom name="SSM15OUT.GFT" size="2454" crc="e6e3e99e" md5="9f6a1c28bb175beaac50328482640a00" sha1="e360d91c909fa4b4d86edaa8ea2605dd3aeef267" date="1992-02-13 00:00:04"/>
 	</game>
 	<game name="Secret of Monkey Island, The (1990) (Lucasfilm Games).dosz">
 		<description>Secret of Monkey Island, The</description>
