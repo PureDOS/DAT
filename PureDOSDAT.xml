@@ -24615,6 +24615,27 @@
 		<rom name="SWCHESS.GTL" size="5248" crc="6c318683" md5="e38822dbd46f37c39e79726fdf26f9a1" sha1="2ce57281eee372602ee9e6d79f162afbd60eef93"/>
 		<rom name="SWCMID.DRV" size="16263" crc="8a32bcf4" md5="ca471c65d07cca072094a0cb369c1404" sha1="27f560c56ad3a7037cc99b3ae2a0ad517e34102d"/>
 	</game>
+	<game name="Solid State Pinball - Tristan (1992) (Amtex).dosz">
+		<description>Solid State Pinball: Tristan</description>
+		<year>1992</year>
+		<developer>Amtex</developer>
+		<comment>Installed v1.0 using the "Easy Tristan Installation" option using the default TRISTAN.CFG created during installation</comment>
+		<comment_dosc>Auto start, CPU speed limited, SoundBlaster config, copy protection patch, pre-registered to skip registration request</comment_dosc>
+		<link type="media">https://puredos.github.io/dat-browser/?/TDC24/Solid+State+Pinball-+Tristan+(1992)(Amtex)+%5BAction,+Simulation%5D</link>
+		<rom name="FM.LIB" size="11648" crc="5356db9c" md5="77a10c86df7ffbbbbbf74f0000629b31" sha1="90a9e0bae7af93d798f4c3432ac5064a6423bfe2" date="1992-08-02 13:10:26"/>
+		<rom name="INSTALL.EXE" size="102849" crc="70e95656" md5="2263daef43719789aa86f74315157ee8" sha1="6eca1bb399987201d28b8a9276319d4875243bf6" date="1992-03-22 13:48:46"/>
+		<rom name="KYBD.EXE" size="14784" crc="b82a6390" md5="f326e3aea9a10576252ded6c6a52577e" sha1="6762f3e2a413b2e64ff8b55d38a12f17ac96542b" date="1992-08-03 12:26:16"/>
+		<rom name="PCSNDS.LIB" size="42680" crc="6adb7a5d" md5="e452513a48b9dc4050fc3db34094c28b" sha1="594b6db6528b9012815121de80a200242ac411ca" date="1992-05-09 21:51:46"/>
+		<rom name="README.DOC" size="18517" crc="d919fa95" md5="d58691a60a64e148483f6965a155e540" sha1="d0a877656f3989391e617dba41ec2b6be826ac01" date="1992-08-05 16:26:16"/>
+		<rom name="RES.LIB" size="382922" crc="8ce52761" md5="da636c13467eb785199fcac8e34752f4" sha1="4e542798005a593eb110df64a2b2fc6fb82feb9d" date="1992-07-26 13:20:04"/>
+		<rom name="RES16.LIB" size="270838" crc="4eab8603" md5="be34fa45622e5f07af2e8b808dab0612" sha1="24086334f1223b71e10aaf93cdf223980184e4cb" date="1992-07-26 13:35:34"/>
+		<rom name="SOUNDS.INS" size="3204" crc="1cfbaca1" md5="8036a1ccded1874eca10772dad1d24a4" sha1="a4024a0b22c98c670f5edff89b9bb303f130de55" date="1992-07-27 14:50:58"/>
+		<rom name="SOUNDS.LIB" size="280415" crc="55ae7fb8" md5="dfbe137767901192c582f004310d1b26" sha1="9086f3f006cfe2dc4fe9a5d14526f60055642e85" date="1992-01-29 10:01:20"/>
+		<rom name="TRIST100.INF" size="13414" crc="1a176483" md5="5f48df2795cde724ecfbca79a583e694" sha1="49e97f2d50d45872fef6808a008e244061943f6f" date="1992-08-05 08:42:34"/>
+		<rom name="TRIST16.EXE" size="187890" crc="6f6f33ef" md5="49abcca19a5a2bae089ba07ae129c88a" sha1="69c77949e6e6053b5ffbceb4d7e7c79154b52850" date="1992-08-05 11:27:48"/>
+		<rom name="TRIST256.EXE" size="197706" crc="81a02ca2" md5="14df002a831cf594657d23568fca77f9" sha1="2b8f4eac16ab898fc36794b74a22f37142e92804" date="1992-08-05 11:27:12"/>
+		<rom name="TRISTAN.CFG" size="100" crc="ba911569" md5="86ae130c4982729fc34a38afb6ea8702" sha1="a287ef3f8ec3a73775051a27d70c3e29ecab6981" date="1992-06-01 17:04:18"/>
+	</game>
 	<game name="Solitile (1989) (Everett Kaser).dosz">
 		<description>Solitile</description>
 		<comment>Release version 3.5w</comment>
