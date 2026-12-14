@@ -206,6 +206,22 @@
 		<comment_dosc>Auto start</comment_dosc>
 		<rom name="antartic.exe" size="30094" crc="d6dab790" md5="ff59dc632afd0d581fb782b0d1a1c576" sha1="01d7ce07c7b799275f521f0acdbcf826432c34cc" date="1995-07-12 16:19:04"/>
 	</game>
+	<game name="Beast (1984) (Dan Baker).dosz">
+		<description>Beast</description>
+		<year>1984</year>
+		<developer>Dan Baker</developer>
+		<comment>
+			Executable file shows 1984,85,86 on the title and lists 1984,85,86,87,88 at the end of the file.
+			The high-score list (as is embedded in BEAST.COM) has been rebuilt to resemble the original.
+			Use DoDAT to automatically apply the embedded patch to fix the high-score list from the BEAST.COM that has been preserved with file date 1991-05-31.
+		</comment>
+		<comment_dosc>Auto start, CPU speed limit</comment_dosc>
+		<link type="media">https://puredos.github.io/dat-browser/?/Beast+%5Ba1%5D+(1986)(Dan+Baker)+%5BAction,+Strategy%5D</link>
+		<rom name="BEAST.COM" size="19132" crc="5bd798aa" md5="ff7dbd3bdeb9cdf2660033419770bb38" sha1="ce5cbfa1a83df9372f68be56122ce29e69ff5c3d" date="1989-02-17 14:18:52">
+			<patch data="QlBTMTwUgDwUgIAYZYJKmRxzgATUURbeBKqY11tOFz1k" size="19132" crc="04de1651" md5="a02528fad31ae7e5623e0ad14ef96584" sha1="5984b13dbae77907718c5562b020a23beea74e76"/>
+		</rom>
+		<rom name="README.BST" size="7461" crc="6ce3da47" md5="2e4b0a30e465531664dc8cd30e30d227" sha1="25fdcad79561e8f937c94a4709fcfd9e9d6ae6de" date="1989-02-17 14:18:52"/>
+	</game>
 	<game name="Beats of Rage (2003) (Senile Team).dosz">
 		<description>Beats of Rage</description>
 		<year>2003</year>
