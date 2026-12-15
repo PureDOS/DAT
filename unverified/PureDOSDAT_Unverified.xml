@@ -61439,11 +61439,16 @@
 	</game>
 	<game name="Terminal Velocity (1995) (Terminal Reality).dosz">
 		<description>Terminal Velocity</description>
-		<comment>Installed from Redump-verified CD-ROM: Terminal Velocity (USA, Europe)</comment>
-		<comment_dosc>CPU_max_year set to 1995, auto-start, and contains the sound configuration</comment_dosc>
 		<year>1995</year>
 		<developer>Terminal Reality</developer>
+		<comment>
+			Installed from USA/Europe CD-ROM. DoDAT can build this directly from the disc image.
+			Also matches with GOG and Steam.
+		</comment>
+		<comment_dosc>CPU_max_year set to 1998, auto-start, and contains the sound and graphics configuration</comment_dosc>
 		<link type="media">https://redump.info/disc/1704</link>
+		<link type="store">https://www.gog.com/en/game/terminal_velocity_boosted_edition</link>
+		<link type="store">https://store.steampowered.com/app/1956430/Terminal_Velocity_Boosted_Edition/</link>
 		<rom name="ARIA.COM" size="4704" crc="bd1e9b0e" md5="288238112964bfd37a2a181d130e88b5" sha1="e5bd4c084aab0920a815213b7dbf26d4f6d8221c" date="1995-06-30 13:20:00"/>
 		<rom name="CDROM.POD" size="32024444" crc="3120ede3" md5="e7fd96c224efee15be5690a9b96f3cc0" sha1="ba059f5adcad98aa9eb88a7ca5abfce8731e5116" date="1995-06-30 13:20:00"/>
 		<rom name="COMMIT.EXE" size="25702" crc="31717569" md5="b389af39561ed57d41733c352722b6ed" sha1="d24de11d7737530b2be2bfc7e01a5ac7f2aa6b37" date="1995-06-30 13:20:00"/>
@@ -61479,7 +61484,6 @@
 		<rom name="TRI9.WAV" size="24137" crc="b70acf4c" md5="be4e8ce8702e06b5db2446bf979c0ac1" sha1="2832af3c2885016ba6da55ad9f98152b7423d464" date="1995-06-30 13:20:00"/>
 		<rom name="TV.EXE" size="29238" crc="aae69463" md5="5b5741b76325c90d1ba6cc25beb0a7a6" sha1="271bba3c9e487f98c5e8f368ecd3beb13b1ecb0d" date="1995-06-30 13:20:00"/>
 		<rom name="TVDWANGO.ZIP" size="60739" crc="eb64cbff" md5="1063d481c0e9bfd60d7111cd0db0e689" sha1="e53193050d7f46562e0611fb8da792ad0cdffb49" date="1995-06-30 13:20:00"/>
-		<rom name="TVHELP.EXE" size="34663" crc="eab16de1" md5="99a152f44aa8c42fd615cae6ffc6df01" sha1="ba679b346e8ea68d7849f4f1e8a3a8cfa3eedd91" date="1995-06-30 13:20:00"/>
 		<rom name="ULTRAMID.EXE" size="38844" crc="de9ff04f" md5="7842264fffd624285a79939d5cb97259" sha1="714af9506779fad44e02082d313e20b1c40ac6ed" date="1995-06-30 13:20:00"/>
 		<rom name="ULTRAMID.INI" size="6309" crc="4bf6157f" md5="2e324faf57774e7df1739cada6012da9" sha1="cf3cab8c6d93f640d9a4e3ccb3b5984223aebd58" date="1995-06-30 13:20:00"/>
 	</game>
