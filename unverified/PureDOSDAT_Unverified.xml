@@ -63366,6 +63366,13 @@
 		<description>Thomas the Tank Engine &amp; Friends Pinball</description>
 		<year>1995</year>
 		<developer>Spidersoft</developer>
+		<comment>
+			Installed from one 1440k floppy disk. DoDAT cannot build this directly from the disk image - it must be installed.
+			Also matches with TDC#23 entry: Thomas the Tank Engine and Friends Pinball (1995)(Alternative Software Ltd.) [Action, Simulation]
+		</comment>
+		<comment_dosc>Sound Blaster 16 config, direct mouse enabled, and auto start</comment_dosc>
+		<link type="media">https://puredos.github.io/dat-browser/?/Thomas+the+Tank+Engine+and+Friends+Pinball+(1996)(Alternative+Software+Ltd.)+%5BIMA%5D%5B1440k%5D</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Thomas+the+Tank+Engine+and+Friends+Pinball+(1995)(Alternative+Software+Ltd.)+%5BAction,+Simulation%5D</link>
 		<rom name="ADLIB.SDR" size="10966" crc="e15e4fc5" md5="6871f51a0f8e744ac1b88e7b8604cab9" sha1="fc5874d282eed56fd79a740667e955d8d68a67bb" date="1996-02-27 17:33:30"/>
 		<rom name="FLIPPERS.SPR" size="11672" crc="a9dc6641" md5="b36fe1b8f737a2f281088d9f4b92a827" sha1="008d144c3354c19aa94d2d4de6b759c853845b79" date="1996-02-27 17:33:30"/>
 		<rom name="HIGHSCOR.VGA" size="64000" crc="ecafcf51" md5="3ce959b8fb175ca46d1ac1c6db30b2f7" sha1="b7731f61b8fefb760a7f321f2ecf28cf429ecb6f" date="1995-09-21 10:48:44"/>
@@ -63394,7 +63401,6 @@
 		<rom name="TTPCDTLO.TBY" size="14079" crc="4baa8f06" md5="4de5f202664f7d111ffc9fb6e89da562" sha1="fe41bd88f3f8d54d49703197b18f76593725dcd2" date="1996-02-27 17:33:30"/>
 		<rom name="TTPCDTLO.TOM" size="12823" crc="3f67dce5" md5="9dd31201cdbba9aa24d959aafa30153a" sha1="db4e54002832e4c8babd3e73a62cc51acae68cb2" date="1996-02-27 17:33:30"/>
 		<rom name="TTPCFONT.BIN" size="2880" crc="6c4d2f2d" md5="0b1f2dfcb39115761c9c272d8cae711e" sha1="fd3227c90db8d9b53e00986ffe66f63f2cbd9e4c" date="1996-02-27 17:33:30"/>
-		<rom name="TTPCHISC.BIN" size="144" crc="cae828e3" md5="d63d20423300d975666eebfe3dfa4a28" sha1="4c3617b170a8e8bcdeadb547809bc835e2e3e4c5"/>
 		<rom name="TTPCHIST.BIN" size="64000" crc="7cac47f4" md5="e228dcfdd48610b0957b485faa174163" sha1="fdfebaec8dffba7ed9fbdb104373253a07a7b36b" date="1995-09-21 10:48:30"/>
 		<rom name="TTPCICON.SPR" size="524" crc="f3de8176" md5="6cb0ec9ac9595701c234d81720cf7b9a" sha1="a4fba44bab9a444be1888e981506a4023e1a172f" date="1996-02-27 17:33:30"/>
 		<rom name="TTPCLEGL.XMD" size="64000" crc="24097ade" md5="66dce2f9912850b0775a51df8cd44978" sha1="6ee17208c276843bf75fb98cd6960e7f693d0600" date="1995-09-21 10:48:28"/>
