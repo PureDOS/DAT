@@ -28071,14 +28071,18 @@
 		<year>1995</year>
 		<developer>Terminal Reality</developer>
 		<comment>
-			Installed from USA/Europe CD-ROM. DoDAT can build this directly from the disc image.
+			Installed from v1.2 CD-ROM with TVI movie directory copied from CD after. CDROM.INI contains ".\TVI".
+			DoDAT can build this directly from the disc image.
 			Also matches with GOG and Steam.
+			Can also be built with an older v1.1 CD-ROM by patching it to v1.2 with the CD patch "tv12cdpt" (not the floppy patch "tv12fdpt").
 		</comment>
-		<comment_dosc>CPU_max_year set to 1998, auto-start, and contains the sound and graphics configuration</comment_dosc>
+		<comment_dosc>Auto-start, sound config, highest quality graphics settings</comment_dosc>
 		<link type="media">https://redump.info/disc/1704</link>
 		<link type="store">https://www.gog.com/en/game/terminal_velocity_boosted_edition</link>
 		<link type="store">https://store.steampowered.com/app/1956430/Terminal_Velocity_Boosted_Edition/</link>
+		<link type="patch">https://archive.org/details/TV12CDPT</link>
 		<rom name="ARIA.COM" size="4704" crc="bd1e9b0e" md5="288238112964bfd37a2a181d130e88b5" sha1="e5bd4c084aab0920a815213b7dbf26d4f6d8221c" date="1995-06-30 13:20:00"/>
+		<rom name="CDROM.INI" size="5" crc="b15c53e8" md5="71b8d447325ffc1118cac7787a90106c" sha1="116d5ba131db0d41ae0d10763e01eb6da3fb59d9" data="LlxUVkk="/>
 		<rom name="CDROM.POD" size="32024444" crc="3120ede3" md5="e7fd96c224efee15be5690a9b96f3cc0" sha1="ba059f5adcad98aa9eb88a7ca5abfce8731e5116" date="1995-06-30 13:20:00"/>
 		<rom name="COMMIT.EXE" size="25702" crc="31717569" md5="b389af39561ed57d41733c352722b6ed" sha1="d24de11d7737530b2be2bfc7e01a5ac7f2aa6b37" date="1995-06-30 13:20:00"/>
 		<rom name="GAME.EXE" size="624695" crc="e995b3e9" md5="e9e072a0682e1823bc746fa21f210be9" sha1="69f51c805d2c80ae1d1fdc4c7a6b08dda879fa38" date="1995-06-30 13:20:00"/>
@@ -28112,7 +28116,31 @@
 		<rom name="TRI8.WAV" size="21269" crc="00c5b530" md5="10e8ab41d56206fe6fcac5e8f1db5fe8" sha1="985143e0bb2dedce7d8688211f3f82a96535ad32" date="1995-06-30 13:20:00"/>
 		<rom name="TRI9.WAV" size="24137" crc="b70acf4c" md5="be4e8ce8702e06b5db2446bf979c0ac1" sha1="2832af3c2885016ba6da55ad9f98152b7423d464" date="1995-06-30 13:20:00"/>
 		<rom name="TV.EXE" size="29238" crc="aae69463" md5="5b5741b76325c90d1ba6cc25beb0a7a6" sha1="271bba3c9e487f98c5e8f368ecd3beb13b1ecb0d" date="1995-06-30 13:20:00"/>
-		<rom name="TVDWANGO.ZIP" size="60739" crc="eb64cbff" md5="1063d481c0e9bfd60d7111cd0db0e689" sha1="e53193050d7f46562e0611fb8da792ad0cdffb49" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1995-06-28 03:37:16"/>
+		<rom name="TVI/DEPA.TVI" size="22323620" crc="4e4d6e43" md5="5fe477ca9306f9e1936f617f038e4195" sha1="3646c109d37c28a484b4a3d383055e12ec77539c" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENAL.TVI" size="2134620" crc="af5c9fb6" md5="fdb8c11e93f244fcf8d984bcad964d85" sha1="44cc87af09a8af31a0282e66889b0b08b588a0ae" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENAR.TVI" size="798488" crc="d37ad429" md5="eb3a23174f3907ea6614372357cc95ea" sha1="ea2bfa6544b37d28d8ddf27bbe71c0b8b95bc5dd" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENAS.TVI" size="701880" crc="338a4037" md5="d620c4574a7bd12fd73c3fe7ef086c65" sha1="11b3e8e27c56ed418b815fb9eb414fe216386aba" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENBG.TVI" size="804864" crc="bddd1f81" md5="d11f608981b30136f5cfba66799cbba0" sha1="40714a0fec53e6dca2a98b1c8d3758e983800e99" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENCN.TVI" size="798404" crc="2811bbe3" md5="875b6bbf67fdc4b51ad0220eb834e3ed" sha1="1a165b7f854c9e5408737f2efd78bcbcfa8752d3" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENCR.TVI" size="2148296" crc="cf41425d" md5="b52d9db9c7fb117cfb03ae2b2d9d73e5" sha1="df05792687429e9dc85a2b29ecfcb44083b05a0e" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENDE.TVI" size="802677" crc="11dea21f" md5="e28a01b326fa6e70560f5644370e1abd" sha1="37c204fded4692aab5858f6d76426d65e6a8a55f" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENDG.TVI" size="13495138" crc="1343883f" md5="e06aa1d26872dd7e35b52a039a7f2166" sha1="c87a83f60719caa97e2c5494a3d191e5cc80c48c" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENGG.TVI" size="815888" crc="dc1db0b8" md5="6adcb2808f6770b5e5aa451491a665be" sha1="0e23eb27ca38362624e2fdc7df6ac7b0413f24c5" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENMN.TVI" size="795524" crc="07c3c01f" md5="fbbbfa0cba5fedc138a61a12dda24446" sha1="80164b32029dfcd482be3e7f868ad0106162ea40" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/ENVO.TVI" size="755602" crc="33c2769a" md5="89ac43c260ba2c4db0bc698c95256e58" sha1="41ab9098af36be34df6c2dd723288ffa4939a376" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LOGO.TVI" size="790491" crc="58fb41a4" md5="6a7266b0585cc7fb7e1a7ea45781a27f" sha1="cfc188c1c90a42926422fe2c84157b37ea7b9cfc" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVAL.TVI" size="5503620" crc="3061cd48" md5="55161fa155034ebb690e196fd128f1ba" sha1="bde0be9d3ebef5beacc14d4eaa21ac928ff37b1d" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVAR.TVI" size="1122715" crc="96861450" md5="67f41c7464aa7e564cb0594225205da0" sha1="f35ab99b9fcb6390a335b2c7592de784704d4f0c" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVAS.TVI" size="780766" crc="a5cd8fee" md5="b13e38a93bb0a34b69c63e0021fb6f66" sha1="c188cc1eca2a47ffd026fd31ef4394865f0bac3a" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVBG.TVI" size="1118880" crc="68a46ecd" md5="f6985a876bcc0eb9782fbe1509e186be" sha1="704130500f424b4b50748205963f79282966cd32" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVCN.TVI" size="1110478" crc="ae72e735" md5="26523ffc9df6ad94fd687e04c04e290d" sha1="f66614925b960aeaebbd8271667ad902f3c06ce4" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVCR.TVI" size="2775149" crc="e1c3d105" md5="f9720c159579344a5dbf34f5e4832943" sha1="38ab1cca22301a0382cf486f0f1c5b0aeeacc7d0" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVDE.TVI" size="1111818" crc="2140df5b" md5="5c462d1f14ee5b15e981471df0a7d457" sha1="8023ce4a437a4b23a8b41b9d20b2e5c432508a6b" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVGG.TVI" size="2205640" crc="8aff2f64" md5="1a39188cc03a4f80f7a1bbba12d270b5" sha1="399b557b64cd500d8efdb3f5f0b3cd5a6b843eea" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVMN.TVI" size="1121040" crc="ca931472" md5="992bfac805a9a27aa82297348356d23e" sha1="045dfb34ec6154c5e1ed01e46b3f6ae666d0827f" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/LVVO.TVI" size="1101208" crc="706e1b9a" md5="b839f20087a936cc6cd4dc2230c54c42" sha1="71933b02445854825e9409d25d2d62429c1d6ff9" date="1995-06-30 13:20:00"/>
+		<rom name="TVI/WORM.TVI" size="5907498" crc="608f59ff" md5="0183442c94e0fd73af13b344d4d310db" sha1="815ffeaee2f69426d8ae4a0c69367174057c49fc" date="1995-06-30 13:20:00"/>
 		<rom name="ULTRAMID.EXE" size="38844" crc="de9ff04f" md5="7842264fffd624285a79939d5cb97259" sha1="714af9506779fad44e02082d313e20b1c40ac6ed" date="1995-06-30 13:20:00"/>
 		<rom name="ULTRAMID.INI" size="6309" crc="4bf6157f" md5="2e324faf57774e7df1739cada6012da9" sha1="cf3cab8c6d93f640d9a4e3ccb3b5984223aebd58" date="1995-06-30 13:20:00"/>
 	</game>
