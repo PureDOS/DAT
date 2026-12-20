@@ -26895,6 +26895,29 @@
 		<rom name="SPARK" size="288" crc="dd10111c" md5="ffdadd511d5060e4e55d48aba2c3081b" sha1="d2619aa53884b373f6a8de3adf41d9291aecf20c" date="1980-01-01 00:11:16"/>
 		<rom name="VS" size="720" crc="278f3d74" md5="69c835e13f9bf4d36fefd320eca7a69f" sha1="c034528077798dff0ad2a86c2f5b08068c4759f5" date="1980-01-01 00:09:56"/>
 	</game>
+	<game name="Street Fighter II (1993) (Capcom).dosz">
+		<description>Street Fighter II</description>
+		<year>1993</year>
+		<developer>Capcom</developer>
+		<comment>
+			Installed from Street Fighter Series CD matching with Redump: Street Fighter Series (USA)
+			DoDat cannot build this directly from the disc image</comment>
+		<comment_dosc>Sound Blaster config, keyboard controls, and auto start</comment_dosc>
+		<link type="media">https://redump.info/disc/65500/</link>
+		<rom name="BACKDROP.SF2" size="774204" crc="287f24a0" md5="91c95fcb281cac51bdac104e1193123e" sha1="a6e12b6705a014a722f9b33b04d1258802322305" date="1994-07-29 13:47:54"/>
+		<rom name="D1I5.DRV" size="2048" crc="74e3e113" md5="e8a9ed4d94cd464a5bff70d176c03885" sha1="f625644c234569531adf16d3d9d80b03a74127fc" date="1993-11-18 15:33:40"/>
+		<rom name="D1I7.DRV" size="2048" crc="22df2ca6" md5="9d2059b388480b84eb5a1c0762162b8f" sha1="c376de965bda349b6c0deda1ea0689ad97473d58" date="1993-11-18 15:34:04"/>
+		<rom name="D3I5.DRV" size="2048" crc="088453df" md5="091302f0c08ee99cdf543cf8bd3750bf" sha1="f99423f8f7c6ea5b90ebc4086ca8fe4e1130b48d" date="1993-11-18 15:34:18"/>
+		<rom name="D3I7.DRV" size="2048" crc="5eb89e6a" md5="7166f2cac62fa98a487b0563dde29b9c" sha1="c998073bc196053519c8a9298996f80abc9912c4" date="1993-11-18 15:34:32"/>
+		<rom name="EXTRAS.SF2" size="203" crc="1704a7fb" md5="9ad753799fef9b19fcbc8835010b7a94" sha1="f888c459dbfe7ed7e2655619ea1bd6d4a962aadf" date="1994-07-29 13:47:00"/>
+		<rom name="GENERAL.SF2" size="643620" crc="61c8ba48" md5="cace715b99888cba8d8498197d719328" sha1="2c00536e692f92cd870ff635893220551f10ed0c" date="1994-07-29 13:47:24"/>
+		<rom name="INDEX.SF2" size="63861" crc="ec9cee7a" md5="79e6264c3cc385afa9a4c04165d7a9f7" sha1="e6b8b10dd43242952e6a4c8f0ab71c278428c43f" date="1994-07-29 13:48:12"/>
+		<rom name="QUERY.EXE" size="2581" crc="86b00258" md5="1882ba87c95b214ddc97291e98683f7b" sha1="b155bbf87112c0a63ee989f3a66928aef951487e" date="1990-09-20 16:33:20"/>
+		<rom name="SF2.EXE" size="80122" crc="df6d1316" md5="1281702ebba98449854eaae43301b47d" sha1="774ce5f12ce431c489fa4bdaa34af9d719b1ccb6" date="1994-07-07 21:09:20"/>
+		<rom name="SPRITE1.SF2" size="1297466" crc="833c9942" md5="97c9cc812e2503d4a808a82147d979f2" sha1="fd50ede6f13b9c104c6bf66c863e5b04668f0544" date="1994-07-29 13:49:00"/>
+		<rom name="SPRITE2.SF2" size="1302349" crc="dca64394" md5="c0d611d763af9fd59253f7e8ff7dec61" sha1="114670638598de541da93cc019968fcc10527ec7" date="1994-07-29 13:55:00"/>
+		<rom name="SWTGAME.BAT" size="1111" crc="6c91f798" md5="4c0d94770059d4a6f8c81c9838541418" sha1="1a1801b6598861f115346bc91a2cea8c4ec603b7" date="1994-08-17 17:25:28"/>
+	</game>
 	<game name="Strife (1996) (Rogue Entertainment).dosz">
 		<description>Strife</description>
 		<year>1996</year>
