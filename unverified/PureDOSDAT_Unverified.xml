@@ -43654,11 +43654,12 @@
 	</game>
 	<game name="Mortal Kombat Trilogy (1997) (Point of View).dosz">
 		<description>Mortal Kombat Trilogy</description>
-		<comment>Installed using Redump-verified CD-ROM: Mortal Kombat Trilogy (USA)</comment>
-		<comment_dosc>Sound config, mounts disc, and auto-starts</comment_dosc>
 		<year>1997</year>
 		<developer>Point of View</developer>
-		<link type="media">http://redump.org/disc/12788/</link>
+		<comment>Installed from USA CD-ROM. CD image converted with CHDtoOGG using -n option. DoDAT can build this directly from the disc image</comment>
+		<comment_dosc>Sound/video config and auto-starts</comment_dosc>
+		<link type="media">https://redump.info/disc/12788</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Mortal+Kombat+Trilogy+(1997)(GT+Interactive+Software+Corp.)+%5Bbin-cue%5D</link>
 		<rom name="ADLIB.MDI" size="15073" crc="6ab66c5f" md5="63043cad2680840f4f23844e42152a88" sha1="5281742a3085447b5f43c29bec873cdc5b82e1da" date="1997-02-08 13:59:12"/>
 		<rom name="ADLIBG.MDI" size="16464" crc="d50b455a" md5="9121821dc87d9624f62ced4bcae50a53" sha1="58aee19eab023da0c49b946e8223566d9d1ffe0e" date="1997-02-08 13:59:16"/>
 		<rom name="ART/BGND/ARENA/ARENA.DAT" size="232056" crc="b90cbd31" md5="0023ed4b830899dbf3e76958de654cf5" sha1="2220208ccf0dbb98a8ddb0bf25132799391254b2" date="1996-09-16 21:42:12"/>
@@ -43763,6 +43764,7 @@
 		<rom name="ART/FIGHTER/CAGE/CAGE.DAT" size="484784" crc="2aa08b9b" md5="53509934da5ba1fad823d5e7f41c1363" sha1="1cbe550faaa4e404442585e4079cb9b679a49fd0" date="1996-09-21 02:03:48"/>
 		<rom name="ART/FIGHTER/CAGE/CAGEBQ.DAT" size="286832" crc="994a22e0" md5="0cc8579a444a362c4215988a6109899d" sha1="cce579b0194b9ec373ee516e8e6d835bb330c303" date="1996-09-21 02:03:22"/>
 		<rom name="ART/FIGHTER/CAGE/CAGEFAT.DAT" size="205820" crc="5af86bb1" md5="b9a37149f341714ec72dfddb677bcf1f" sha1="201993c5b33de4b5fa0bd6b7fc9c6e481df2d17b" date="1996-09-21 02:03:34"/>
+		<rom name="ART/FIGHTER/DUH/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
 		<rom name="ART/FIGHTER/FNINJA/FNINJA.DAT" size="535352" crc="4b6d8dfc" md5="5656b26f1fce8f6fc95fdc67bb9d4dbe" sha1="e2b3611022ccda7e3a83003d7ac11007653d67c8" date="1996-09-20 16:03:06"/>
 		<rom name="ART/FIGHTER/FNINJA/FNINJABQ.DAT" size="281428" crc="580e2600" md5="04b30658825a92e11a6a289fcc259527" sha1="a950f7a1508e915cb45132029db7a55cef4d124d" date="1996-09-19 15:10:36"/>
 		<rom name="ART/FIGHTER/FNINJA/FNINJFAT.DAT" size="315056" crc="1c3dd574" md5="c0ad398ea87bcb82416a2a8ed1dd81e9" sha1="4c1fe244d9c4b0b21c43c27a5fce290c84bec1eb" date="1996-09-20 16:03:36"/>
@@ -43799,9 +43801,14 @@
 		<rom name="ART/FIGHTER/NINJA/BACK/NINJA.DAT" size="535812" crc="aefa816f" md5="c2e4e90e058c4bc915612fd5cbd51433" sha1="e460ed2219ced218c89e169c07bc56ca338fd8fc" date="1996-09-23 18:26:28"/>
 		<rom name="ART/FIGHTER/NINJA/BACK/NINJABQ.DAT" size="283876" crc="42d5bf7f" md5="d360d7f6c0904f4220fe8fe5dcd29359" sha1="733f3bad40307a48a5fe719bad0fb174ef5f74e7" date="1996-09-23 18:22:14"/>
 		<rom name="ART/FIGHTER/NINJA/BACK/NINJAFAT.DAT" size="362340" crc="befb1dda" md5="d6d9e45908609e11f66616abdb5b75f0" sha1="605f5e1caeaae2231eae2ea987e2fbea34a07b2e" date="1996-09-23 18:27:38"/>
+		<rom name="ART/FIGHTER/NINJA/BIGBQ/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
+		<rom name="ART/FIGHTER/NINJA/BQ/TEMP/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
+		<rom name="ART/FIGHTER/NINJA/MIRROR/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
 		<rom name="ART/FIGHTER/NINJA/NINJA.DAT" size="535812" crc="aefa816f" md5="c2e4e90e058c4bc915612fd5cbd51433" sha1="e460ed2219ced218c89e169c07bc56ca338fd8fc" date="1996-09-23 18:26:28"/>
 		<rom name="ART/FIGHTER/NINJA/NINJABQ.DAT" size="283876" crc="42d5bf7f" md5="d360d7f6c0904f4220fe8fe5dcd29359" sha1="733f3bad40307a48a5fe719bad0fb174ef5f74e7" date="1996-09-23 18:22:14"/>
 		<rom name="ART/FIGHTER/NINJA/NINJAFAT.DAT" size="362340" crc="befb1dda" md5="d6d9e45908609e11f66616abdb5b75f0" sha1="605f5e1caeaae2231eae2ea987e2fbea34a07b2e" date="1996-09-23 18:27:38"/>
+		<rom name="ART/FIGHTER/NINJA/WEAPONS/BIGBQ/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
+		<rom name="ART/FIGHTER/NINJA/WEAPONS/BQ/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
 		<rom name="ART/FIGHTER/OLDJAX/OLDJAX.DAT" size="458752" crc="be40e149" md5="cfbef4035dd9b2c97488b7d7a3ee9110" sha1="6e662725b53fb4b8dbf31b1e8a885ba39cd8ea9d" date="1996-09-19 15:47:06"/>
 		<rom name="ART/FIGHTER/OLDJAX/OLDJAXBQ.DAT" size="279664" crc="4a3cd239" md5="4de91a8acf635dff1978c6ec67ebdbdf" sha1="518d0cfe751825e150f9cc7b1e22be9201beb4c8" date="1996-09-26 18:07:56"/>
 		<rom name="ART/FIGHTER/OLDJAX/OLDJFAT.DAT" size="161308" crc="c794a26b" md5="46e9405de08846413b364fa3194747bc" sha1="24a519fb0e26c4af13e3134e9b1e0c4e55ec3fe6" date="1996-09-26 18:08:06"/>
@@ -43839,6 +43846,7 @@
 		<rom name="ART/FIGHTER/SUBZERO/SUBZERO.DAT" size="533708" crc="d86b0747" md5="4f8d56989ac56d85dcbe729e7e699e77" sha1="57c294bcb503ceada8d03720bcecd26c326fdc20" date="1996-10-03 17:36:32"/>
 		<rom name="ART/FIGHTER/SUBZERO/SUBZFAT.DAT" size="258712" crc="48bbafac" md5="5ffdfd444a7d2b7339b5d486ca97a480" sha1="d2bf513c9e14b9030b340e4c36c70e1f14551dbb" date="1996-10-03 17:36:50"/>
 		<rom name="ART/FIGHTER/SUBZERO/TURKBQ.DAT" size="281504" crc="4b1c7f22" md5="56e6eb54506566fc81d03c1edf34b959" sha1="ea7947a3017ebec1d051ee78d39c36d6ce9898bf" date="1996-10-03 17:35:54"/>
+		<rom name="ART/FIGHTER/TEST/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
 		<rom name="ART/FIGHTER/TEST2/TEST2.DAT" size="12896" crc="a94bf260" md5="a6a0fb95a4684d3b9a841b23fd296e3e" sha1="8266ac4590bf143236795de0b39521b8ec7850a9" date="1996-04-16 22:06:56"/>
 		<rom name="ART/FIGHTER/TEXT/TEXT.DAT" size="40548" crc="caa9e9de" md5="97393724222efdec24a86c794c577812" sha1="a74647a7ec05aa4fb02c041d76f1d8a8c53b6a02" date="1996-09-13 17:48:58"/>
 		<rom name="ART/FIGHTER/VERSUS/VERSUS.DAT" size="14420" crc="b8e510dd" md5="0581b597364172649c3a994ec101d103" sha1="5451f3cb4cd09fa88cce518fce1a4b6d03063973" date="1996-05-30 11:15:36"/>
@@ -43846,6 +43854,92 @@
 		<rom name="AUDIOSPR.BMP" size="140456" crc="3f7e73d5" md5="bc88ed6859048f110f85a7a85ca40805" sha1="95baa7d886cd1f95131a838f1c1e8f657a411ac5" date="1997-04-24 18:16:44"/>
 		<rom name="BARAKA.BIN" size="5578" crc="49f9bc1d" md5="86658fcb04b8847d3a7ada4ba0f8b15f" sha1="70659e9ffcc1feb3fb9eb36842e80d3f347d96e5" date="1996-12-11 14:10:24"/>
 		<rom name="CAGE.BIN" size="5528" crc="dc57c670" md5="712a9100ce514b37fd12d639abfc5635" sha1="f3aaa419f5d1323cca1872209fe8daf609eecdfc" date="1996-12-11 14:10:24"/>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 1).bin" size="43008" crc="10d89042" md5="73db37b47ede9da7e9fbaae52c6c8a8b" sha1="8a2846aac1e2ceb8a08a9cd5591e9a85228d5cab"/>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 2).ogg" size="5149851" crc="d5f005d9" md5="b12d97882ce8f08dae1638c52551510f" sha1="279b69d646f457e5926b9c604ff351ada3701371">
+			<source type="AUDIO" frames="9625" omitted_pregap="150" duration="02:08:25" size="22638000" crc="8523579a" md5="c22025ce7e5d043fd68bd5bfd246b6d4" sha1="a7fbb9491fff27ec89729f2767f42e2c9c022d67" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 3).ogg" size="4325940" crc="dab28766" md5="0c7836da17ec59923199485f32a19f12" sha1="41141cc673e55354e4f6a520d25fbf4ce89718d8">
+			<source type="AUDIO" frames="9312" omitted_pregap="149" duration="02:04:12" size="21901824" crc="92b2e024" md5="afdd194080bf27c21365cafced5af2b1" sha1="e04c10911111be6c8584d7dec56f99be018d34e0" in_zeros="10236" out_zeros="299181" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 4).ogg" size="3176013" crc="5b4bd58c" md5="84a1ed34e73d5a385670fc0a448f334c" sha1="acfa098ea40b94adf4b634387b8af66b905da5a6">
+			<source type="AUDIO" frames="7648" omitted_pregap="149" duration="01:41:73" size="17988096" crc="bfb66689" md5="cabda380923f662074d857ada22fcddd" sha1="8148f24faa45db84ca90ff0437387af533941225" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 5).ogg" size="4426457" crc="846fb9c7" md5="1b0f47e867bc454c32668bde7ab131e8" sha1="e600c874dbe23facfd263f12ba8c8b025c1031b2">
+			<source type="AUDIO" frames="10139" omitted_pregap="149" duration="02:15:14" size="23846928" crc="78e03268" md5="6bdd1fa35e41bdf9b3b5a1aedfb86c21" sha1="c9361c31493ade46d60697eda743bf80d01fc483" in_zeros="10236" out_zeros="424156" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 6).ogg" size="3933553" crc="1e21f735" md5="16201523929af9ab3d30903dcbcab5f3" sha1="7b4ee4be2b330af1a8fa1947488596dee1e30e09">
+			<source type="AUDIO" frames="11869" omitted_pregap="149" duration="02:38:19" size="27915888" crc="7e17a80d" md5="5b7573abbb48f62f5a64590fcbe1c4a4" sha1="c2e024d314b6ad78f598431cda20a8be9b99ade1" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 7).ogg" size="3842690" crc="3c3eea4d" md5="81c27b286834735838683ee6b1c6b0cd" sha1="7f1eebd26d58a314614e475cd2818eccb9f1214f">
+			<source type="AUDIO" frames="8528" omitted_pregap="149" duration="01:53:53" size="20057856" crc="df657a81" md5="364857d9f242f2796135cce009632be5" sha1="8573ba3a527196a848c57016bf74e895f884b47c" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 8).ogg" size="3787682" crc="ade67e03" md5="125963b8c5c39f8444a4929cc47cfd95" sha1="6abf1d7613a85e33251ee8ca50fd7094929f9328">
+			<source type="AUDIO" frames="9314" omitted_pregap="149" duration="02:04:14" size="21906528" crc="8c03b579" md5="9c9fe571624c8b5c7e179db2e9a22a05" sha1="300450122b78fe9ecd1ec054f464c51cbecfb765" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 9).ogg" size="2912885" crc="0c1f284a" md5="8e45893f19a1ee718000d366aa6d6d5e" sha1="04185acef41279a1803ea90467aa325d73e673eb">
+			<source type="AUDIO" frames="8561" omitted_pregap="149" duration="01:54:11" size="20135472" crc="1f979810" md5="7d0a114f12e77c337e935cb19b6dd1f3" sha1="3ee33a867c3e29b1c075542d946285d0902db203" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 10).ogg" size="3809203" crc="6fb2e9dd" md5="00aafad78820fa7bac6d9ae7a06c796b" sha1="5a0aa00ac8fff607952809b41c03409269cc2f2f">
+			<source type="AUDIO" frames="8787" omitted_pregap="149" duration="01:57:12" size="20667024" crc="4873d1a1" md5="9c191b15239ea0fc88f30b491ab689e8" sha1="fae8c6fa85ec03141766a07f3387a7dc838ca329" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 11).ogg" size="3462496" crc="fe24be0d" md5="c84b6c27446b94a10ebc0d2d0ede5a58" sha1="c99f51da42250b8859198385cf26c63a5e57d9cd">
+			<source type="AUDIO" frames="8719" omitted_pregap="149" duration="01:56:19" size="20507088" crc="73c87169" md5="574870bdc87d218c134b6df10c6f1eea" sha1="7584d27694bbcdcef2851b9f09b9b55868e0b5c5" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 12).ogg" size="3169725" crc="f152481c" md5="23d8d1fc78c7de7341d9cfffa44803bc" sha1="7f131f23872065d60111f6eecea5f80a04944773">
+			<source type="AUDIO" frames="8556" omitted_pregap="149" duration="01:54:06" size="20123712" crc="d5a291a0" md5="481e7a3176a3f462233e57b05ea9b2de" sha1="4140edeb5e9f31a14be5a299d5bd74ed6dc4d8e3" in_zeros="10648" out_zeros="1928" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 13).ogg" size="3615830" crc="62a06779" md5="1c3c47dfb20f8563d9979e1e8769e968" sha1="e708ea2e8fa7953da033947260c36446160c81e6">
+			<source type="AUDIO" frames="9157" omitted_pregap="149" duration="02:02:07" size="21537264" crc="1a6f33a8" md5="4119312130a5cda103b12f327924761f" sha1="3bba8a03b8e03a80186dde72fbdcf33feba08bc1" in_zeros="10236" out_zeros="1928" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 14).ogg" size="3661322" crc="327b1da2" md5="0767b0f17db6726abd6a4c6c390868f8" sha1="1766a99cf47713e093c2579288768efd1ff9f8a5">
+			<source type="AUDIO" frames="9579" omitted_pregap="149" duration="02:07:54" size="22529808" crc="07522716" md5="d9584216322e6b8180968dd32f63aa3f" sha1="4df8207a98d24c0d16fc4244bede121f7113a6f9" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 15).ogg" size="2884558" crc="f58b470d" md5="93a1341ae10d1c43d8c13e61a252869c" sha1="63a8c56e100cde547fb878516b1ec81afa5fab34">
+			<source type="AUDIO" frames="8103" omitted_pregap="149" duration="01:48:03" size="19058256" crc="23cca5d3" md5="ea993601eec3189de824cabeea0ad02f" sha1="90531d7d15633ae07383ebc8606bd4002dd3d216" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 16).ogg" size="4153362" crc="a9a4727d" md5="39aa8901a691f9ed3bb5c3e0e378687f" sha1="526dc356ed63bcf38ef529a803e5917fb9bfb9e1">
+			<source type="AUDIO" frames="9494" omitted_pregap="149" duration="02:06:44" size="22329888" crc="d187c8cd" md5="5757fe98c9f9b55f94497792f261f34e" sha1="c9a9a1a487b9bb2eab97f13c5db8406d690033c3" in_zeros="10236" out_zeros="8236" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 17).ogg" size="3278546" crc="3559555e" md5="ca2a629c3c08066a08a20d9a29c79ce6" sha1="9afda67ab6e36f33ce4bde1fed18f48981bfa917">
+			<source type="AUDIO" frames="8342" omitted_pregap="149" duration="01:51:17" size="19620384" crc="149d2796" md5="2d940695089bd926f7f6ae75872daa72" sha1="0072202921c53c2ad753bddaa4b1bbaee13413b2" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 18).ogg" size="3212876" crc="7e0b1395" md5="afb3fbb5b69b6cac479ae52d814f29a4" sha1="2118132c83f37e8e10a7372e3a879150b9e250f9">
+			<source type="AUDIO" frames="8692" omitted_pregap="149" duration="01:55:67" size="20443584" crc="9bb72047" md5="c80c3e3a26c498534710f52b996df5d9" sha1="b2470587fc46bb3dc77b0289e78e3156535f843c" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 19).ogg" size="826069" crc="6149765d" md5="41e710a8ea1c266061eff01c022bae9e" sha1="1b36fe92b02fdaf04c5351814e03b5b60319c917">
+			<source type="AUDIO" frames="1911" omitted_pregap="149" duration="00:25:36" size="4494672" crc="748b443c" md5="2c5a5eeac8a773f613b61f2afe31c173" sha1="706660b11d172bd1bf5f5021cdd58b6ac7f84001" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 20).ogg" size="179543" crc="5e8163ec" md5="979cd51afb391694c77486689fbcdc2d" sha1="33fd67241a91d805208613b6bb091521cdce58f5">
+			<source type="AUDIO" frames="489" omitted_pregap="149" duration="00:06:39" size="1150128" crc="f9e14eda" md5="28f42a8a62e9d8aebc825ff34e003644" sha1="814b6c1599aae87aec9e0d496d6ff2884c4832ab" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 21).ogg" size="2323937" crc="5b442a7d" md5="6740ab04d7bbc39638f22490f712a5e1" sha1="52437aeb944ed1f2afb9b739a6749d5947785278">
+			<source type="AUDIO" frames="6135" omitted_pregap="149" duration="01:21:60" size="14429520" crc="195b727e" md5="c0ef0f1e3827cc7f77312d97a0c23e03" sha1="db7cb7788ecd796b75ab181a2a48810f98e9f457" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 22).ogg" size="2885270" crc="5c34fafc" md5="cd1a29c59e2bf3979d402087b7d82977" sha1="98bb2a8bafe180c448c4012f1eaa071e64105e1a">
+			<source type="AUDIO" frames="6630" omitted_pregap="149" duration="01:28:30" size="15593760" crc="f1bfb7a0" md5="044581fad084e3be5ad3bb52a3f156f1" sha1="cf66b6850a1b2ef06000d33b3c349f873c7f7d5d" in_zeros="10312" out_zeros="386081" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 23).ogg" size="138343" crc="cb574c5a" md5="18dddbb0570d19fce65a6941f7e5d493" sha1="af3c637c6dcea31cfb06003e599711ddca6d593e">
+			<source type="AUDIO" frames="335" omitted_pregap="149" duration="00:04:35" size="787920" crc="69df61cc" md5="a98b3edac8654243247b2efce68b5596" sha1="c88fdcdd2d3b0c3bb5019ef703ec4ce05cb7eef8" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 24).ogg" size="2009597" crc="a5edf861" md5="eedf316d5f8edcfc65f45de471cb3686" sha1="e28caafd2eb5e16fb876d4aeb85bda174c19621a">
+			<source type="AUDIO" frames="4909" omitted_pregap="149" duration="01:05:34" size="11545968" crc="c0f62a68" md5="bba923dac6129008d1783a793e709fa3" sha1="f180b710334fbbc00818148a3d7398e9b26126dd" in_zeros="10600" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 25).ogg" size="4002726" crc="83b7354e" md5="8bcdf8f2b4ea2c9769546f3ac711c575" sha1="029635763495ec11961758b285fc137d8a64b4fe">
+			<source type="AUDIO" frames="9126" omitted_pregap="149" duration="02:01:51" size="21464352" crc="9e7b5c9c" md5="f0ab30af4e18ac1a4d520e7c9b3ac084" sha1="11b835b72972cff808594745d07ba4e93b8905d6" in_zeros="10236" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 26).ogg" size="2003730" crc="b441ea21" md5="6a2e32ceab3e1c851929061773fc3139" sha1="45189b0494b11b8d4dbefe41807543fee899ee73">
+			<source type="AUDIO" frames="5653" omitted_pregap="149" duration="01:15:28" size="13295856" crc="eab21d92" md5="06a67367c02dd382f4384ba30670bc4d" sha1="5f39b0d025ffc45148d91027c66bdbce3ad72715" in_zeros="10238" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 27).ogg" size="381608" crc="ff8a6fcb" md5="78278b83699b513e81ee85599f925bda" sha1="672f95f2bcd22dced61ba35ffc6d86a3e43bb353">
+			<source type="AUDIO" frames="1007" omitted_pregap="149" duration="00:13:32" size="2368464" crc="6aa7fa92" md5="13feb1f31069f1e994d2f76b04e5844a" sha1="a221d5b1d1b6ede12add3a334e2cb156440a957e" in_zeros="10720" out_zeros="1929" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 28).ogg" size="83640" crc="a45a69b1" md5="772cf631fff638b61ef1dd6e2142c5cb" sha1="1269645a5aaf4d2b661dd10b66f09bfc12281938">
+			<source type="AUDIO" frames="452" omitted_pregap="149" duration="00:06:02" size="1063104" crc="cf6b4e61" md5="cea502ed7747abb7d3b19da59e84f4b9" sha1="fec8f8524dc967e32d16e1c8d0ee00f9b9f72a86" in_zeros="10236" out_zeros="352376" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA) (Track 29).ogg" size="76114" crc="1a96e40e" md5="7c869c845554c6180c6e5d44a42d6e37" sha1="6c383a245bb9593101b64e89e6db52768460dd8d">
+			<source type="AUDIO" frames="452" duration="00:06:02" size="1063104" crc="626f3b24" md5="ab1232e0ff4e66f953cd2a3650381591" sha1="7377d668eb51b28d43027c08de4c919d74f37b70" in_zeros="10288" out_zeros="471628" quality="8"/>
+		</rom>
+		<rom name="CD/Mortal Kombat Trilogy (USA).cue" size="3350" crc="45f6f3f6" md5="efa394b7bcc6bf3aa349071c3599aad0" sha1="e7acfc57093cc7dd4817bcd2cbd03e6645cb7927"/>
 		<rom name="CHAR30B.FNT" size="14272" crc="e2fe95fb" md5="9921eaeed61d5379b6b64c858731a577" sha1="288e8253bc55b8db5513f29fa4d000c132665216" date="1993-01-20 14:51:52"/>
 		<rom name="DOS4GW.EXE" size="265396" crc="5cc34b0f" md5="006211ca60fa3d4b38a9a8da2ade1056" sha1="c489f83dc15a9ffc3c502707da40e581ec79bfe6" date="1995-07-11 07:05:00"/>
 		<rom name="ESFM.MDI" size="15896" crc="399a4039" md5="6d0ab12338dd4acf62cf07dc1ec78239" sha1="cb3f3af40fb3069917ea2a1b7a57860f5d14f295" date="1995-11-07 06:00:00"/>
@@ -43889,40 +43983,8 @@
 		<rom name="MDWY320X.BMP" size="230456" crc="72b390c5" md5="a31ff132b8ee9b142bff17fb831b63eb" sha1="49845e87b1cb1251831ee2aaaa068043cdec4adb" date="1997-06-05 08:56:38"/>
 		<rom name="MKBGRND.BMP" size="921656" crc="64caa960" md5="5f5e6f524bdd2b6758b7ae27ef636cd5" sha1="62bf0515cd3f843d6143728fef0878f15e3a232d" date="1997-04-24 09:34:44"/>
 		<rom name="MKSETUP.EXE" size="598445" crc="8315d087" md5="9376d0dc185a10874cc823b49c03efb2" sha1="9b60d328804caf62551865ce66305b7e52e630b7" date="1997-06-06 12:04:00"/>
-		<rom name="mkt.chd" size="629762688" crc="fab56237" md5="ebcfd8a4af7c2c433a06e744f635ab07" sha1="f72c421a2f56d15410cd4e0d7153ce5190c0e6ac">
-			<track number="1" type="MODE1_RAW" frames="66428" pregap="0" duration="14:45:53" size="156238656" crc="2252aa5c" md5="2c13da5c13149177d3b0743694b44cc5" sha1="9a7e1e1903fe8a7a8262d58267520789ea828881"/>
-			<track number="2" type="AUDIO" frames="9775" pregap="150" duration="02:10:25" size="22990800" crc="6aad8d52" md5="0615286c313ee787ea96c7fd81a1ec0d" sha1="0daa55e2fb451ce8dc9777cdd3654fc3b0121ba1" in_zeros="363036" out_zeros="1929" trimmed_crc="88026164"/>
-			<track number="3" type="AUDIO" frames="9461" pregap="149" duration="02:06:11" size="22252272" crc="f8b48a49" md5="e13c541e5c83866c80fba3702ac6278f" sha1="3f1cb28c968e490220fbc55097e2d2e18ec4ca46" in_zeros="360684" out_zeros="299181" trimmed_crc="2b285e38"/>
-			<track number="4" type="AUDIO" frames="7797" pregap="149" duration="01:43:72" size="18338544" crc="f282e1c5" md5="28f51d9ac2e405f07713c6e7881be947" sha1="656010c96921638d5520b066b4e529509ad50c39" in_zeros="360684" out_zeros="1929" trimmed_crc="772addc1"/>
-			<track number="5" type="AUDIO" frames="10288" pregap="149" duration="02:17:13" size="24197376" crc="5f9089d5" md5="fbd0fa72bd444a03663621e7b16f3315" sha1="5f1b3df3c4fb360580cf775827792b3232c328c6" in_zeros="360684" out_zeros="424156" trimmed_crc="74a3f7c9"/>
-			<track number="6" type="AUDIO" frames="12018" pregap="149" duration="02:40:18" size="28266336" crc="52b55cd1" md5="baa15998ce90af9d6e538617d11a1801" sha1="7696a5f21dd627c8ec2768dd8d345ef9bdd53919" in_zeros="360684" out_zeros="1929" trimmed_crc="0d920f12"/>
-			<track number="7" type="AUDIO" frames="8677" pregap="149" duration="01:55:52" size="20408304" crc="6a5167dc" md5="9dc8209a5ebd0bbb764300d1fedd14dc" sha1="e914f22162736ee2ed5104caab20ecbcf9be33e0" in_zeros="360684" out_zeros="1929" trimmed_crc="89fd9778"/>
-			<track number="8" type="AUDIO" frames="9463" pregap="149" duration="02:06:13" size="22256976" crc="3a94b941" md5="6bc77bfe2efd60670b6cd23e9c8cd7bb" sha1="8e8a37b5ada491a7d20bc726c781a534d766543f" in_zeros="360684" out_zeros="1929" trimmed_crc="9fd3c0f2"/>
-			<track number="9" type="AUDIO" frames="8710" pregap="149" duration="01:56:10" size="20485920" crc="19b260d6" md5="90a92f8ecc8416c54f3dd6838278352d" sha1="b067763d0672d5ed4e612e76723b01a97d20466b" in_zeros="360684" out_zeros="1929" trimmed_crc="b093e53e"/>
-			<track number="10" type="AUDIO" frames="8936" pregap="149" duration="01:59:11" size="21017472" crc="93d6e6cb" md5="d9ecc1a23166360f08c1e66e03d9967b" sha1="d110c915f119ecd7f0bc42c7e3093528f7991892" in_zeros="360684" out_zeros="1929" trimmed_crc="9c1a0a87"/>
-			<track number="11" type="AUDIO" frames="8868" pregap="149" duration="01:58:18" size="20857536" crc="33c77f56" md5="f975c3e156c1624051399dd0783299cd" sha1="7300dd4c0c5098139983e8f9b976013799d79637" in_zeros="360684" out_zeros="1929" trimmed_crc="6b5d2618"/>
-			<track number="12" type="AUDIO" frames="8705" pregap="149" duration="01:56:05" size="20474160" crc="d19b3d82" md5="f7e4f5550a6874c527cdcc13bcbadde2" sha1="f4adcfd6fba773b8c25d95cdfa15623ff1ff3d5d" in_zeros="361096" out_zeros="1928" trimmed_crc="961b2d1b"/>
-			<track number="13" type="AUDIO" frames="9306" pregap="149" duration="02:04:06" size="21887712" crc="e1bcaa21" md5="b6b3f26a3e39c93670116a712af7ea68" sha1="18a8604a90dda6ce3fc52707923a933558670a4b" in_zeros="360684" out_zeros="1928" trimmed_crc="ba140197"/>
-			<track number="14" type="AUDIO" frames="9728" pregap="149" duration="02:09:53" size="22880256" crc="0c973fa2" md5="b1f71ce07ee28d5d6cbe1b80ad6fd3de" sha1="ef86473ab4fad48ce9eafd80eb06089f10a8235d" in_zeros="360684" out_zeros="1929" trimmed_crc="3fac591e"/>
-			<track number="15" type="AUDIO" frames="8252" pregap="149" duration="01:50:02" size="19408704" crc="84972871" md5="bb31857e62f3f168481bb15ea3941009" sha1="720706a67522b6fcc62e32914b000d243de0e587" in_zeros="360684" out_zeros="1929" trimmed_crc="fc8a0caf"/>
-			<track number="16" type="AUDIO" frames="9643" pregap="149" duration="02:08:43" size="22680336" crc="bf6613f3" md5="12ea2d975c4e7446eb767811077e8b0e" sha1="c48fe46ba2a5076603d09046b2a857d8f370cc00" in_zeros="360684" out_zeros="8236" trimmed_crc="2b54ff71"/>
-			<track number="17" type="AUDIO" frames="8491" pregap="149" duration="01:53:16" size="19970832" crc="7d14d7cb" md5="06aa235b490956bb077be2e8b556a0d5" sha1="431b3984db36782646c3f1550a34ab95bce24220" in_zeros="360684" out_zeros="1929" trimmed_crc="1c1c7902"/>
-			<track number="18" type="AUDIO" frames="8841" pregap="149" duration="01:57:66" size="20794032" crc="48a75c46" md5="a9105ff131e6d41e65c800c9e9db1758" sha1="f69aebe772629e050ac6e52d00ea2d51d30ca6fc" in_zeros="360684" out_zeros="1929" trimmed_crc="21bbcfc8"/>
-			<track number="19" type="AUDIO" frames="2060" pregap="149" duration="00:27:35" size="4845120" crc="a0eb0780" md5="ef4108842c2f1b4c15f110cdb2028f5a" sha1="f4a4170a731c0e6688c8f60af2452eb949a217b7" in_zeros="360684" out_zeros="1929" trimmed_crc="a2da32c6"/>
-			<track number="20" type="AUDIO" frames="638" pregap="149" duration="00:08:38" size="1500576" crc="5c339fb8" md5="ab50bff2559e198ceae01fb8843bf9d1" sha1="0ca136068f9dae33d8db0c98df435e0b69c2f39f" in_zeros="360684" out_zeros="1929" trimmed_crc="f091e2ea"/>
-			<track number="21" type="AUDIO" frames="6284" pregap="149" duration="01:23:59" size="14779968" crc="19337e9d" md5="70508adc220ec75a9b6b2ecde223f288" sha1="4f7b779e970439352d4309b2a59af0d8ca911a3c" in_zeros="360684" out_zeros="1929" trimmed_crc="96e20102"/>
-			<track number="22" type="AUDIO" frames="6779" pregap="149" duration="01:30:29" size="15944208" crc="257c6632" md5="4f639b1326882439c65b1f2d7aa2478e" sha1="154e754677d60dd7bffc58230d9101a696af3387" in_zeros="360760" out_zeros="386081" trimmed_crc="cacd9b3c"/>
-			<track number="23" type="AUDIO" frames="484" pregap="149" duration="00:06:34" size="1138368" crc="a3ba2673" md5="236e83bc3acff263d9de3390819a0d65" sha1="2da49dda7c3bbf80f5b92d8a76d81d25e89463bd" in_zeros="360684" out_zeros="1929" trimmed_crc="7a1510bd"/>
-			<track number="24" type="AUDIO" frames="5058" pregap="149" duration="01:07:33" size="11896416" crc="05d97120" md5="97a8f437c49074224ce7c8634b11cb20" sha1="5262afcf5edff5f7ab380c5ad3fdcc5e3dff18bf" in_zeros="361048" out_zeros="1929" trimmed_crc="8ea28419"/>
-			<track number="25" type="AUDIO" frames="9275" pregap="149" duration="02:03:50" size="21814800" crc="2c54b05b" md5="4351f0df8006f2cfc41b05e14feb9c58" sha1="4540c44031ba5ac555caa27e058d2894a6bc89ce" in_zeros="360684" out_zeros="1929" trimmed_crc="45126654"/>
-			<track number="26" type="AUDIO" frames="5802" pregap="149" duration="01:17:27" size="13646304" crc="fbd2db74" md5="28a802411975717bfa45b015ae3c1267" sha1="d2a831c42933802261613f31ab2efa4533beb759" in_zeros="360686" out_zeros="1929" trimmed_crc="11f8c698"/>
-			<track number="27" type="AUDIO" frames="1156" pregap="149" duration="00:15:31" size="2718912" crc="168494f5" md5="5e427eac573f77f5c77002ceab18ed11" sha1="6de8fcce50c84d017607d657df7c7359b3aae1b4" in_zeros="361168" out_zeros="1929" trimmed_crc="2bf7bfdc"/>
-			<track number="28" type="AUDIO" frames="601" pregap="149" duration="00:08:01" size="1413552" crc="72fc8444" md5="0ab9578d8b856babcef5144de3665e09" sha1="3948d68dc2a91934f778c2a7369f6114949ff1dd" in_zeros="360684" out_zeros="352376" trimmed_crc="ba3436d2"/>
-			<track number="29" type="AUDIO" frames="452" pregap="0" duration="00:06:02" size="1063104" crc="626f3b24" md5="ab1232e0ff4e66f953cd2a3650381591" sha1="7377d668eb51b28d43027c08de4c919d74f37b70" in_zeros="10288" out_zeros="471628" trimmed_crc="c55b278c"/>
-		</rom>
 		<rom name="MKTRIL.EXE" size="3063288" crc="c7c3c03c" md5="ad581e13b5d7e1f01ea2cb5f86e02692" sha1="f6dedc2ccecfa7ad5a7bfef15c01ee27d27c9ee9" date="1997-08-05 09:41:52"/>
-		<rom name="MKTRIL.ICO" size="766" crc="4e8cd9fd" md5="f4207a425bf7d6f0b728b798d30322ca" sha1="7602e88976c9b67cd4c92eaaa0de8176e7c88494" date="1997-02-20 12:03:24"/>
-		<rom name="MKTRIL2.ICO" size="768" crc="9506425a" md5="1fb20127981ce2e95134a12ff0f707c8" sha1="7871c8266945d6e4b6e0c82c9ad2f6474033e23a" date="1997-02-26 11:25:28"/>
+		<rom name="MKTRIL.INI" size="96" crc="6359dbc4" md5="75bffb4d0ea2f7a6a50c79944fa4750a" sha1="02e8333b70c1a0f709c1644bde3302f65f9093c5" date="1997-06-04 10:46:54"/>
 		<rom name="MOTARO.BIN" size="1068" crc="510924ba" md5="859fd7fb5d8c58c13485bc8cecfd2c3a" sha1="353b378f38a39f1661426c7ad8152ba7ab12cd20" date="1996-12-11 14:10:24"/>
 		<rom name="MPU401.MDI" size="2002" crc="894ba62d" md5="3628cbb8d5a9e4f5dd967ff07c191cd7" sha1="991ef861ad7903e241aa91d9907a1638aa37cf05" date="1997-02-08 13:59:10"/>
 		<rom name="MSS32.DLL" size="159232" crc="109f15a5" md5="efb4019a063bd888828898033cb5d4c6" sha1="71dade04310468e7a4f8494dd7cd31f54bfcc79a" date="1997-02-08 13:52:16"/>
@@ -43946,7 +44008,6 @@
 		<rom name="PCSPKR.MDI" size="4792" crc="aa07f048" md5="8eff609f5a17d90f953c6d8abd777aa5" sha1="8b08e977b72d2779d64f90351cde2c88d075c386" date="1997-02-08 13:59:16"/>
 		<rom name="PLAYSPR.BMP" size="79580" crc="ddcfb394" md5="fde19c5414b2916430e9e72001e127e8" sha1="8ad227785c2f4ff7ae6e54a17dd234c62d388e57" date="1997-04-23 11:23:42"/>
 		<rom name="POV.BMP" size="77880" crc="805ff76c" md5="5ee0411625a17804252cabd836b4b891" sha1="bb191cd94bc8a3e493258d816a69f60e98fe5425" date="1997-02-12 12:01:02"/>
-		<rom name="POVICON.ICO" size="768" crc="7b8855d1" md5="2ea75b3a894730b4bbb5106c5e85393e" sha1="53e9e9064390d21bc30c438dcbe04e83372d1965" date="1997-02-26 16:08:00"/>
 		<rom name="PROAUDIO.DIG" size="2214" crc="4473b6b4" md5="9598df4705dc5d8ce46b0e9663e04419" sha1="96116c2c8f88bf624e2ee6977c431e941ad463b0" date="1997-02-08 13:58:54"/>
 		<rom name="RAIDEN.BIN" size="5464" crc="8c49f902" md5="e0ac983408617d855f4faa39b757a138" sha1="e23b3f71bfc777e7fa491d0fc423593444138853" date="1996-12-11 14:10:24"/>
 		<rom name="RAP10.DIG" size="2936" crc="d36fe2b3" md5="e0a53f128f13db92d7df8ed18cdc7766" sha1="8b9cedd2ceb44099e763ff81f0af53e6fe2a0e74" date="1997-02-08 13:58:54"/>
@@ -44087,8 +44148,6 @@
 		<rom name="TRILLOGO.BMP" size="2360" crc="0eb7e4a0" md5="427af5a21e9158f25cbc4a4dacc8b276" sha1="8db1e035051a6213f62eea2bd6ea033cab1b4727" date="1997-02-18 14:50:28"/>
 		<rom name="ULTRA.DIG" size="9478" crc="430d67f5" md5="000e584a06712d2f2b58eb2e17b65248" sha1="4327d6bb924b4e40fa7ff035bdfb73a879c31836" date="1995-11-07 06:00:00"/>
 		<rom name="ULTRA.MDI" size="49672" crc="04849dc3" md5="9a1b881ab9e8f6d827f6c27c5df40d85" sha1="8337ada0962de33ee3eb8ebbf9d5d0c898f41fd2" date="1995-11-07 06:00:00"/>
-		<rom name="UNIVBE.DRV" size="12275" crc="71f2f946" md5="da97236b9e8c812e1ddb4753d4742ff5" sha1="caf2c25bbcfcb5bc7982f79cb703a611ec0738f0" date="2019-01-09 19:44:46"/>
-		<rom name="UVCONFIG.DAT" size="20513" crc="4b384463" md5="d6050a09b6932f6d47775c1bd23f69ad" sha1="338be63dcfd7a2a0f00e37974ebf32461998c158" date="2019-01-09 19:44:46"/>
 		<rom name="UVCONFIG.EXE" size="269682" crc="79893368" md5="f3c408f4eef7b01d6cdcb32b52f34283" sha1="f81232ed7258668b74b514bd08298d1511500a7b" date="1996-08-19 17:44:04"/>
 	</game>
 	<game name="Ms. Pac-Man (1983) (Atari).dosz">
