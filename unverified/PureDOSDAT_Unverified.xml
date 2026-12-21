@@ -50695,25 +50695,19 @@
 	</game>
 	<game name="Putt-Putt Goes to the Moon (1993) (Humongous Entertainment).dosz">
 		<description>Putt-Putt Goes to the Moon</description>
-		<comment>Contents extracted from Redump-verified CD-ROM: Putt-Putt Goes to the Moon (USA)</comment>
-		<comment_dosc>Mounts disc, config, and auto-starts</comment_dosc>
 		<year>1993</year>
 		<developer>Humongous Entertainment</developer>
-		<link type="media">http://redump.org/disc/50326/</link>
-		<rom name="CHECK.EXE" size="7737" crc="56d59cb8" md5="0ede861de33736b6493816bbf20392da" sha1="9545fcf578a60038f534756c5f306fb8142042a3" date="1993-05-12 04:29:40"/>
-		<rom name="Putt-Putt Goes to the Moon (USA).chd" size="221573376" crc="7b01040b" md5="19091b8ca2a704ed85fec7a8c234d58b" sha1="dc3ee3a543ff41718c6dce978936f9a7ace04f22">
-			<track number="1" type="MODE1_RAW" frames="90482" pregap="0" duration="20:06:32" size="212813664" crc="b58eece0" md5="34e63cc87199bb35016644de3de665cc" sha1="730afec07ebd8a9be14f4406817155f85a5f4fed"/>
-		</rom>
-		<rom name="PUTTMOON.BRS" size="45564" crc="d402deda" md5="19113cc2ecc1dc24c70c46ae015abd78" sha1="2d204d80f1ae05d1cb9cf0e2ee29cbafa0b7662f" date="1993-10-19 12:55:18"/>
-		<rom name="PUTTMOON.DRV" size="197900" crc="3e59a339" md5="1fae74d6020e85e8f6b6deec898ac649" sha1="56b96bcfa4296fe8b4cfe07748f08cacddfd624c" date="1993-10-17 04:35:10"/>
-		<rom name="PUTTMOON.EXE" size="142807" crc="fba38c66" md5="c6adfe1876ac936ff19546f0cd1e2b5b" sha1="8d74b67b59b0be7aff507e8026f3e6909ca09050" date="1993-11-04 05:13:04"/>
-		<rom name="PUTTMOON.HE0" size="7863" crc="e56edf6f" md5="780e4a0ae2ff17dc296f4a79543b44f8" sha1="871ff010b2d1e74e35288d0fb160342b09b55cff" date="1993-11-04 05:14:00"/>
-		<rom name="PUTTMOON.HE1" size="5361724" crc="09545ffe" md5="f02f36270d684e0c245d0fd0519b5e7b" sha1="34349b0ec7cf02c7e523203b4caef9919ae86857" date="1993-11-04 05:13:58"/>
-		<rom name="PUTTMOON.ICO" size="766" crc="97e896b5" md5="be209400de0defa599938beaf55cc994" sha1="0a6288dcb4f96ee4bff9f76c387fd0af228485ed" date="1993-10-01 05:28:48"/>
-		<rom name="PUTTMOON.INI" size="160" crc="e29a6ec9" md5="5374a88a780dcaea7f7fa6130e51ca82" sha1="46c6f6a11babf3882f17990abda95bf80fdb3192" date="1993-11-01 06:31:18"/>
-		<rom name="PUTTMOON.PIF" size="545" crc="c1c1c5a1" md5="430fc5e00ce342ad4b0a0704c7cd2e27" sha1="e83555a1bf676737815911634b25dc3eacbfa5ef" date="1993-10-18 03:22:40"/>
-		<rom name="PUTTMOON.TLK" size="11293948" crc="8d8727f9" md5="bfecc91f0bf7b86acd7f82a3dfb53ca5" sha1="3ef38eb3f682ce165f30d3150f5020cff53875ea" date="1993-11-01 04:38:10"/>
-		<rom name="SETUPCD.EXE" size="132230" crc="1007333f" md5="bc9e5f66733fbb490c4ce348bde542db" sha1="7825af98f16b8106e0fae9bc3f85837a1258d0ba" date="1994-12-02 08:21:12"/>
+		<comment>Contents extracted from USA rerelease CD-ROM. DoDAT can build this directly from the disc image</comment>
+		<comment_dosc>Sound config and auto-starts</comment_dosc>
+		<link type="media">https://redump.info/disc/50326</link>
+		<rom name="PUTTMOON/CHECK.EXE" size="7737" crc="56d59cb8" md5="0ede861de33736b6493816bbf20392da" sha1="9545fcf578a60038f534756c5f306fb8142042a3" date="1993-05-12 04:29:40"/>
+		<rom name="PUTTMOON/PUTTMOON.BRS" size="45564" crc="d402deda" md5="19113cc2ecc1dc24c70c46ae015abd78" sha1="2d204d80f1ae05d1cb9cf0e2ee29cbafa0b7662f" date="1993-10-19 12:55:18"/>
+		<rom name="PUTTMOON/PUTTMOON.DRV" size="197900" crc="3e59a339" md5="1fae74d6020e85e8f6b6deec898ac649" sha1="56b96bcfa4296fe8b4cfe07748f08cacddfd624c" date="1993-10-17 04:35:10"/>
+		<rom name="PUTTMOON/PUTTMOON.EXE" size="142807" crc="fba38c66" md5="c6adfe1876ac936ff19546f0cd1e2b5b" sha1="8d74b67b59b0be7aff507e8026f3e6909ca09050" date="1993-11-04 05:13:04"/>
+		<rom name="PUTTMOON/PUTTMOON.HE0" size="7863" crc="e56edf6f" md5="780e4a0ae2ff17dc296f4a79543b44f8" sha1="871ff010b2d1e74e35288d0fb160342b09b55cff" date="1993-11-04 05:14:00"/>
+		<rom name="PUTTMOON/PUTTMOON.HE1" size="5361724" crc="09545ffe" md5="f02f36270d684e0c245d0fd0519b5e7b" sha1="34349b0ec7cf02c7e523203b4caef9919ae86857" date="1993-11-04 05:13:58"/>
+		<rom name="PUTTMOON/PUTTMOON.TLK" size="11293948" crc="8d8727f9" md5="bfecc91f0bf7b86acd7f82a3dfb53ca5" sha1="3ef38eb3f682ce165f30d3150f5020cff53875ea" date="1993-11-01 04:38:10"/>
+		<rom name="PUTTMOON/SETUPCD.EXE" size="132230" crc="1007333f" md5="bc9e5f66733fbb490c4ce348bde542db" sha1="7825af98f16b8106e0fae9bc3f85837a1258d0ba" date="1994-12-02 08:21:12"/>
 	</game>
 	<game name="Putt-Putt Joins the Parade (1992) (Humongous Entertainment).dosz">
 		<description>Putt-Putt Joins the Parade</description>
