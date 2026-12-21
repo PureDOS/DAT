@@ -50737,75 +50737,18 @@
 	</game>
 	<game name="Putt-Putt's Fun Pack (1993) (Humongous Entertainment).dosz">
 		<description>Putt-Putt's Fun Pack</description>
-		<comment>Contents extracted from Redump-verified CD-ROM: Putt-Putt's Fun Pack (USA) (Rerelease)</comment>
-		<comment_dosc>Mounts disc, config, and auto-starts</comment_dosc>
 		<year>1993</year>
 		<developer>Humongous Entertainment</developer>
-		<link type="media">http://redump.org/disc/51069/</link>
+		<comment>Contents extracted from USA rerelease CD-ROM. DoDAT can build this directly from the disc image</comment>
+		<comment_dosc>Sound config and auto-starts</comment_dosc>
+		<link type="media">https://redump.info/disc/51069</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Putt-Putt%27s+Fun+Pack+(1994)(Humongous+Entertainment,+Inc.)+%5BAction,+Educational,+Strategy%5D</link>
 		<rom name="CHECK.EXE" size="5217" crc="d9c83981" md5="8b5192591e428728eec55aaa27899237" sha1="4579e602ee4b8ad2d59238edf1d35affe8da38f7" date="1992-12-29 13:05:10"/>
 		<rom name="FUNPACK.DRV" size="111964" crc="a9c9ca05" md5="3761a1030e09c0634128f0feb88eea7c" sha1="b4bb86e4f8caed4c9ee596561e7c2ad8509bcb94" date="1993-02-12 11:39:46"/>
 		<rom name="FUNPACK.EXE" size="128779" crc="658f9780" md5="51abf107f308e0f80a1cdcb997b49724" sha1="998bbbd044c7436bf988c9f3ffe554311e70603c" date="1993-03-01 07:04:24"/>
 		<rom name="FUNPACK.HE0" size="5798" crc="4e7c3215" md5="3d219e7546039543307b55a91282bf18" sha1="a7e6ee1ba92bb8ae82d4e673ae69eec73e76421a" date="1993-03-04 14:17:02"/>
 		<rom name="FUNPACK.HE1" size="860415" crc="6e375151" md5="137ab08c7f6a0c765875afca81b7ef6e" sha1="cc538d6b2420c037e0a0cb20124ecbcde86ff3b0" date="1993-03-04 14:17:02"/>
-		<rom name="FUNPACK.ICO" size="766" crc="1cc08fcf" md5="ccbad8f4dd2216fc4e65f5fd0ebaa38c" sha1="f06b3432065d9d53588575e80cb5d9cc5cb30a9a" date="1993-02-12 05:34:08"/>
-		<rom name="FUNPACK.PIF" size="545" crc="b4e3ee66" md5="ac0763afe45a2eec1b81897855e8f7a2" sha1="30683c1a3dbb4f09de73f5e3e63ad736695b6503" date="1993-02-08 12:03:32"/>
 		<rom name="FUNPACK.TLK" size="1818654" crc="2ae33e01" md5="b3303e49f3b7969d5ae0908f23cd34a6" sha1="366fd2ab5de449322d32958926896e92e7113e88" date="1993-03-01 07:00:42"/>
-		<rom name="Putt-Putt's Fun Pack (USA) (Rerelease).chd" size="16411392" crc="74107a4e" md5="67379e844bd091623407744adada6105" sha1="fc4eadda71b7c76488b6360d6ca31cca2014d9ed">
-			<track number="1" type="MODE1_RAW" frames="6691" pregap="0" duration="01:29:16" size="15737232" crc="670600e0" md5="0f4234d0d491bdce9e5d296ddf46540f" sha1="3800080cd73e5374febfac4503d39fdc14390c3a"/>
-		</rom>
-		<rom name="SCRNSHOT/FARM/ANNEX.PCX" size="55511" crc="1ff64418" md5="f5105699647aa4b2023319acbe556643" sha1="cf46f5f64d37622ef800bc3bfbea095535633545" date="1994-09-16 05:25:08"/>
-		<rom name="SCRNSHOT/FARM/APOND.PCX" size="61434" crc="042dcb08" md5="369668a92bdba2f8fe764f44c5c11429" sha1="d7c3805a64d525defb0297eeeac8fbdf44a7f24b" date="1994-09-16 05:13:48"/>
-		<rom name="SCRNSHOT/FARM/BEAVER.PCX" size="70023" crc="f9e29ecc" md5="a15de7e669eb99f8f27baa472838032e" sha1="9152876a9cd77d5b4e75ec8fa19554f4ebe79f3b" date="1994-09-16 05:36:34"/>
-		<rom name="SCRNSHOT/FARM/BEES.PCX" size="69353" crc="6a5a6a6f" md5="d731df2ea527e6d3c960a4982866d80c" sha1="1e86ca8c6d6d49473c06e9523e9419d7b6483d6d" date="1994-09-16 05:35:38"/>
-		<rom name="SCRNSHOT/FARM/BIRD.PCX" size="56103" crc="8aebb0f2" md5="4d6504a65bea43ec7b7cd51daf8ed2a4" sha1="f63710eba2922c8894a53a00e56c6a50c93b66b7" date="1994-09-16 05:36:56"/>
-		<rom name="SCRNSHOT/FARM/BRIDGE.PCX" size="65635" crc="a7ffa6ca" md5="95804b8e2b079a1cd7a5948735926675" sha1="a8f5f0d6f701eb5c98a37bddaeb303715998350d" date="1994-09-16 05:11:16"/>
-		<rom name="SCRNSHOT/FARM/BRIDLE.PCX" size="44402" crc="864ae5d1" md5="68d9583a8b21328426a3f538b96b439b" sha1="0123dcbfd0f0883f74e50a651fb57e1a9a438374" date="1994-09-16 05:37:40"/>
-		<rom name="SCRNSHOT/FARM/CAT.PCX" size="47477" crc="0d7d58c5" md5="2cc73ca05f3efabea23c3c57ab38849e" sha1="4229ec7fadca3690b285ef02ef2eb8d6007e6271" date="1994-09-16 05:38:08"/>
-		<rom name="SCRNSHOT/FARM/CELLAR.PCX" size="74555" crc="fab18795" md5="9ad6df18e19a9657889f3f17dc86d0b7" sha1="0e45d47e509ac08c1d8db85b03c9560a3e8778ae" date="1994-09-16 05:19:02"/>
-		<rom name="SCRNSHOT/FARM/COOPYARD.PCX" size="77601" crc="e0fbb8fe" md5="87169c73c67799f820f715b7fb3066bb" sha1="e5a52eec46e75f95742de6d8a81392ada01ce7c2" date="1994-09-16 05:21:26"/>
-		<rom name="SCRNSHOT/FARM/CSTALL.PCX" size="65819" crc="f119e620" md5="9f511d207e762eca5071335cf04e0995" sha1="c1b9c3fcce34e51be75c68e9c035d081d93b49a9" date="1994-09-16 05:30:04"/>
-		<rom name="SCRNSHOT/FARM/EXTBARN.PCX" size="69318" crc="446898a0" md5="0dd9fe56adb898359f02625d81f9ffe7" sha1="6e501e5ddad0f6927b3787f665302955b9334ef6" date="1994-09-16 05:27:32"/>
-		<rom name="SCRNSHOT/FARM/FARMVIEW.PCX" size="83238" crc="e08fe3da" md5="e8cc411b399e35b52f62cdee423db21e" sha1="d325a2c0f5548c5c72ac5967ef9e820cf0cc0393" date="1994-09-16 05:09:24"/>
-		<rom name="SCRNSHOT/FARM/FARMYARD.PCX" size="83819" crc="2547fbf0" md5="de8e13ab6b07af76bcaadad57f679bf0" sha1="610ba07c50efbb7ddfd7c180d9a8c3f3c6c825c1" date="1994-09-16 05:18:14"/>
-		<rom name="SCRNSHOT/FARM/FIELD.PCX" size="120038" crc="f1405415" md5="e5baf10360f276c792c0a65ef441657e" sha1="1ad23ec63e7e092b46aa8cac8c9482a0402a4647" date="1994-09-16 05:26:38"/>
-		<rom name="SCRNSHOT/FARM/GARDEN.PCX" size="113479" crc="54a29a3d" md5="f8da3312d4e86af2707152893df98922" sha1="b6b0ab97af857438009593a4bce412dd821e2061" date="1994-09-16 05:23:12"/>
-		<rom name="SCRNSHOT/FARM/HARVESTR.PCX" size="56190" crc="09186027" md5="73b7b580ac99fe81636d6e49f52a68c1" sha1="43d27584f6149e024594be422e17c4ad3d1ab547" date="1994-09-16 05:26:00"/>
-		<rom name="SCRNSHOT/FARM/HOUSE.PCX" size="59949" crc="0523ebd8" md5="193f76ac41609455cebabc03e26ec984" sha1="64cbfedb5019a87e7b12b28d617c25842542be66" date="1994-09-16 05:16:36"/>
-		<rom name="SCRNSHOT/FARM/HSTALL.PCX" size="73027" crc="d82477cc" md5="866c204bc7bef74dd43675fa5fd8d322" sha1="30d2b180550621a504ea6f4f994e3eae6df81ee2" date="1994-09-16 05:30:52"/>
-		<rom name="SCRNSHOT/FARM/INBARN.PCX" size="87393" crc="f7c87625" md5="ef777978377b02e707b014be360d55b8" sha1="6be4bfb11273949c9aba57bfc32c17d19abf2dd6" date="1994-09-16 05:29:42"/>
-		<rom name="SCRNSHOT/FARM/INCOOP.PCX" size="85349" crc="4260eb54" md5="a233b119108af4369d95635c4756aafd" sha1="2c5d2a935f8654741dc6d177d7f793f542fa3a13" date="1994-09-16 05:21:52"/>
-		<rom name="SCRNSHOT/FARM/INMILL.PCX" size="69460" crc="874bc692" md5="e9498741e8b736ea8be62639ed7b3068" sha1="ff9f5815571a4fb24c2b6797bc00ce11b24c2172" date="1994-09-16 05:14:48"/>
-		<rom name="SCRNSHOT/FARM/KITCHEN.PCX" size="69707" crc="a850baa2" md5="216318dc7b018ddb080a72bee8778cc7" sha1="290f3a147fcaaf9bebcb00c8562273dc4ef8b7cc" date="1994-09-16 05:21:02"/>
-		<rom name="SCRNSHOT/FARM/LOFT.PCX" size="67962" crc="f4367a37" md5="8593c86119dd724f06269cad2e71916f" sha1="a6b9b8f9529f8283c0bc89f4f76c2c87e38cb23b" date="1994-09-16 05:34:26"/>
-		<rom name="SCRNSHOT/FARM/NORTH40.PCX" size="62342" crc="c692e4cb" md5="3a715abfd43441d8df0c886b8e3bdda7" sha1="fd132eb306b9eec040fce236fdc7d06865c21f14" date="1994-09-16 05:10:50"/>
-		<rom name="SCRNSHOT/FARM/ORCHARD.PCX" size="65627" crc="c562c9ba" md5="b5e1e7cfa6b965243d85c89c0f1c235e" sha1="ae53fca76673aa68aea043af6026c26bb594925f" date="1994-09-16 05:10:20"/>
-		<rom name="SCRNSHOT/FARM/PASTURE.PCX" size="63572" crc="c85e0b71" md5="1336abec13584b215f7172100c2eab74" sha1="351c4dc9d311dfaafe29e1fab057e6f73e84f83b" date="1994-09-16 05:13:10"/>
-		<rom name="SCRNSHOT/FARM/RIVER.PCX" size="67529" crc="c4d3db0b" md5="b8380902e9a927a24c0e958372235469" sha1="34617515f24fb9e9cc92599cd97b1bb941be263f" date="1994-09-16 05:12:42"/>
-		<rom name="SCRNSHOT/FARM/SIDEWELL.PCX" size="56676" crc="8c8e65f0" md5="83a2175b71d6f5edbdea5aaf9d340fe6" sha1="5503b6a99c80ff56d0596c14e0620dae5b9d61ce" date="1994-09-16 05:19:34"/>
-		<rom name="SCRNSHOT/FARM/SILO.PCX" size="64428" crc="d2bab8d2" md5="b247acaf820aee589f8c8da6922f7423" sha1="97f7ed238311d9c5fdf4bd79003882d4a1791070" date="1994-09-16 05:27:56"/>
-		<rom name="SCRNSHOT/FARM/SSTALL.PCX" size="60951" crc="7e194206" md5="dd00e193f12ac215485a2b3601a77e48" sha1="d29cf1e31202f3f01232e75f93bfb01c2e446d19" date="1994-09-16 05:30:24"/>
-		<rom name="SCRNSHOT/FARM/TOOLSHED.PCX" size="78971" crc="33136822" md5="145ef3a1c0578f80cca4815e7be3a65a" sha1="dcc580ca68330e03e8644b8d9aeec871fe038bcc" date="1994-09-16 05:24:46"/>
-		<rom name="SCRNSHOT/FARM/TRACTOR.PCX" size="66323" crc="fe541dbb" md5="94b26353370011e8fbab632716a6b0a8" sha1="204f7703058709bc2fed6755ec3f22df35bc4697" date="1994-09-16 05:25:32"/>
-		<rom name="SCRNSHOT/FARM/UPOND.PCX" size="70339" crc="f44c2bc0" md5="213b791d5926428418c16273e2b8aa7f" sha1="c693b89f5222649b5146903bd2cf8c542d52e697" date="1994-09-16 05:15:40"/>
-		<rom name="SCRNSHOT/FARM/WALLOW.PCX" size="56465" crc="9b4d31a8" md5="de69543971ef7731da313023cd8eff41" sha1="f9b46cc20e5e2a31b8619382f6906782c220e06f" date="1994-09-16 05:29:18"/>
-		<rom name="SCRNSHOT/FREDDI/AUGIE1.PCX" size="193617" crc="2ee6a688" md5="46bd501d41187a664bd5cccf5b114a9f" sha1="56e1d2dad93202eb0afea584d11e6949d770e426" date="1994-09-13 19:17:32"/>
-		<rom name="SCRNSHOT/FREDDI/CUED1.PCX" size="209257" crc="bfa3a96a" md5="fb99331cfdf9de18aa68f537586d4c25" sha1="5911a2683bc5f9148d4bdac23bd01f8bbb9cc84b" date="1994-09-13 18:34:24"/>
-		<rom name="SCRNSHOT/FREDDI/EDDIE2.PCX" size="205606" crc="eff38b83" md5="8aa0f41696b347d741fc08851652f7a3" sha1="115743b94f55a66eb70d55e2a293ae6d53b4e49f" date="1994-09-13 18:36:22"/>
-		<rom name="SCRNSHOT/FREDDI/FIDDLER2.PCX" size="189196" crc="a4ae0d87" md5="64d67457df28d7c8ff429e42434fe1ef" sha1="b11c2d52558972601c34729922b1cbe475e25a00" date="1994-09-13 19:17:44"/>
-		<rom name="SCRNSHOT/FREDDI/FINEAS3.PCX" size="249588" crc="6a9c2794" md5="2ba4c5346da18a0fd97cec8f259447f8" sha1="29d5701a16e5950db60c790cc97748b60dba715d" date="1994-09-13 19:03:16"/>
-		<rom name="SCRNSHOT/FREDDI/GRAMMA.PCX" size="205687" crc="63036cfb" md5="e1bd3c4d81e34a45f9b454c913d7b8ed" sha1="bae434e52baebdb8f2f1d911f5705ec81f40d31e" date="1994-09-13 19:19:04"/>
-		<rom name="SCRNSHOT/FREDDI/GRAMMA1.PCX" size="203259" crc="60f7b24e" md5="53fa320eda53345a0abad1401dcf5fad" sha1="f046a14ece44af3300d296a7dac55bc7693f8a7b" date="1994-08-09 08:23:34"/>
-		<rom name="SCRNSHOT/FREDDI/HALIB2.PCX" size="204150" crc="ea20e0bf" md5="a3f1280ba85f486528fbf900f946c2bb" sha1="e70703595206ad70c5e885b0a87e49809081ae9e" date="1994-05-20 10:53:06"/>
-		<rom name="SCRNSHOT/FREDDI/HERMAN1.PCX" size="236245" crc="e6e81d9e" md5="2d982d891bb6d318bca78887a38a5191" sha1="ed924d35221e6b08fcb525ea6ad36cc26f5ef677" date="1994-09-13 18:47:54"/>
-		<rom name="SCRNSHOT/FREDDI/JUNK1.PCX" size="186374" crc="66aa5038" md5="2df51218b1d79009ba17c438c0c0fc6f" sha1="8bae51514e059cc7ff49534b867c78f8de394d11" date="1994-08-09 08:17:40"/>
-		<rom name="SCRNSHOT/FREDDI/RAY1.PCX" size="210350" crc="11102e88" md5="634575551b9f29c25a3adfbf76185129" sha1="f91d1681a36a68c962bfba5a31f365b12a5c00fb" date="1994-09-13 19:18:26"/>
-		<rom name="SCRNSHOT/FREDDI/SAM2.PCX" size="118998" crc="65d6e880" md5="2e9dcb887787b4fa892666cee206e5d8" sha1="ea8a79b31faac3ad4ec9dd13ea44bb38b7188ee7" date="1994-08-09 08:23:56"/>
-		<rom name="SCRNSHOT/FREDDI/SHARKS1.PCX" size="148791" crc="daa4fb4a" md5="7b7c1cc10898c46012aad25e15aada34" sha1="1805320596f1a6216f56960959065dc57529bdad" date="1994-09-13 18:53:14"/>
-		<rom name="SCRNSHOT/FREDDI/SLOVEN2.PCX" size="183569" crc="48dbab53" md5="119605ef31c41829917eed08f2be1202" sha1="63f4a1e785f3f686fd999787b0b4fa86e68fb2de" date="1994-09-13 19:16:16"/>
-		<rom name="SCRNSHOT/FREDDI/SNAPPY2.PCX" size="200788" crc="6c4c6d6d" md5="106f27eba839d426e21fa3651f4fdeec" sha1="d3c23d0c1df07ffbf674629376592e792ee7a111" date="1994-09-13 18:54:34"/>
-		<rom name="SCRNSHOT/FREDDI/SQUID1.PCX" size="173796" crc="07929338" md5="16b35fcd6678cf781dd8537604fb3522" sha1="e184fcd497c03c4862e898823edbb568ec6b9d81" date="1994-09-13 18:55:02"/>
-		<rom name="SCRNSHOT/FREDDI/STARFISH.PCX" size="150367" crc="68286049" md5="eb53450852000acf4b9e468bb9c9d485" sha1="ec7ed69620d598113bff9a2f64bad02ebdb542b3" date="1994-08-09 08:24:20"/>
-		<rom name="SCRNSHOT/FREDDI/VOLCANO.PCX" size="207071" crc="2bd13811" md5="e53654287caec0b1edce577a6d168395" sha1="9c921c9f9e313cf13523ffff290281a76859d103" date="1994-06-09 08:58:42"/>
 		<rom name="SETUPCD.EXE" size="124508" crc="34e73a06" md5="4ed7797303632b53ecbea9ae3b5012e2" sha1="255a28cd89a1333236cddf06d247baab69d68240" date="1993-03-04 05:22:24"/>
 	</game>
 	<game name="Pyl (1999) (e-people).dosz">
