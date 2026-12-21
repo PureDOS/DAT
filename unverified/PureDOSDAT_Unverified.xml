@@ -50717,23 +50717,19 @@
 	</game>
 	<game name="Putt-Putt Joins the Parade (1992) (Humongous Entertainment).dosz">
 		<description>Putt-Putt Joins the Parade</description>
-		<comment>Contents extracted from Redump-verified CD-ROM: Putt-Putt Joins the Parade (USA)</comment>
-		<comment_dosc>Mounts disc, config, and auto-starts</comment_dosc>
 		<year>1992</year>
 		<developer>Humongous Entertainment</developer>
-		<link type="media">http://redump.org/disc/43610/</link>
-		<rom name="CHECK.EXE" size="7737" crc="56d59cb8" md5="0ede861de33736b6493816bbf20392da" sha1="9545fcf578a60038f534756c5f306fb8142042a3" date="1993-05-12 04:29:40"/>
-		<rom name="Putt-Putt Joins the Parade (USA).chd" size="263404800" crc="cdd03251" md5="ee19f539772ab7ceb3f0d39c3b7abf19" sha1="419d876adb3658347eb28a71630b3f1e38c5d555">
-			<track number="1" type="MODE1_RAW" frames="107570" pregap="0" duration="23:54:20" size="253004640" crc="ad9a6bfe" md5="099997e3bfe80d37f9039d635a6c9e4b" sha1="43734f6ea9d40b837453cdaa1fae38f198d25ba0"/>
-		</rom>
-		<rom name="PUTTPUTT.DRV" size="197900" crc="3e59a339" md5="1fae74d6020e85e8f6b6deec898ac649" sha1="56b96bcfa4296fe8b4cfe07748f08cacddfd624c" date="1993-10-17 04:35:10"/>
-		<rom name="PUTTPUTT.EXE" size="142805" crc="125cef80" md5="7564ee82886b8c75b3b1bd895c98fcb4" sha1="bcffcdddcbc38c647967f4aa60782113d7ce2964" date="1994-01-18 03:33:02"/>
-		<rom name="PUTTPUTT.HE0" size="8117" crc="5eba3918" md5="9708cf716ed8bcc9ff3fcfc69413b746" sha1="9d06fc2bf4f0828af5afd04c28a8085c87a2e244" date="1994-03-29 11:32:04"/>
-		<rom name="PUTTPUTT.HE1" size="4808565" crc="8d0fddd1" md5="d109f3215ca2d5cd38c2efd83da5a51c" sha1="c9c33ae93361e936ea1ce6e6d30c3dd6fefa1b4d" date="1994-03-29 11:32:02"/>
-		<rom name="PUTTPUTT.ICO" size="766" crc="1793d065" md5="c159ba7f112b4e0bcbb60c0ec9029b4f" sha1="6d8ea05c2dfb9b234bc5604f2dff51281f379cbc" date="1992-10-20 06:50:54"/>
-		<rom name="PUTTPUTT.PIF" size="545" crc="1398c742" md5="ce9f06c756d3fe5dfc4d9c9a94426b1f" sha1="64f88a22643415a6b9a254e3803714a7677df5a9" date="1992-10-20 06:47:42"/>
-		<rom name="PUTTPUTT.TLK" size="26437948" crc="2ed0c10e" md5="5f5a783f29c3da080d3bddbef0e2f01d" sha1="f4774acc12e8ab7ae245a9d67cefe884e046160f" date="1994-03-29 00:53:40"/>
-		<rom name="SETUPCD.EXE" size="131940" crc="3486d0cc" md5="2a8a711aa93fdf7f04a40402f92aed12" sha1="f2506b17cc63ec5e62c1c49dfe24e863ad396c21" date="1994-12-02 08:25:46"/>
+		<comment>Contents extracted from USA 1995-02-22 rerelease CD-ROM. DoDAT can build this directly from the disc image</comment>
+		<comment_dosc>Sound config and auto-starts</comment_dosc>
+		<link type="media">https://redump.info/disc/43610</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Putt-Putt+Joins+The+Parade+(1992)(Humongous+Entertainment,+Inc.)+%5BISO%5D</link>
+		<rom name="PUTTPUTT/CHECK.EXE" size="7737" crc="56d59cb8" md5="0ede861de33736b6493816bbf20392da" sha1="9545fcf578a60038f534756c5f306fb8142042a3" date="1993-05-12 04:29:40"/>
+		<rom name="PUTTPUTT/PUTTPUTT.DRV" size="197900" crc="3e59a339" md5="1fae74d6020e85e8f6b6deec898ac649" sha1="56b96bcfa4296fe8b4cfe07748f08cacddfd624c" date="1993-10-17 04:35:10"/>
+		<rom name="PUTTPUTT/PUTTPUTT.EXE" size="142805" crc="125cef80" md5="7564ee82886b8c75b3b1bd895c98fcb4" sha1="bcffcdddcbc38c647967f4aa60782113d7ce2964" date="1994-01-18 03:33:02"/>
+		<rom name="PUTTPUTT/PUTTPUTT.HE0" size="8117" crc="5eba3918" md5="9708cf716ed8bcc9ff3fcfc69413b746" sha1="9d06fc2bf4f0828af5afd04c28a8085c87a2e244" date="1994-03-29 11:32:04"/>
+		<rom name="PUTTPUTT/PUTTPUTT.HE1" size="4808565" crc="8d0fddd1" md5="d109f3215ca2d5cd38c2efd83da5a51c" sha1="c9c33ae93361e936ea1ce6e6d30c3dd6fefa1b4d" date="1994-03-29 11:32:02"/>
+		<rom name="PUTTPUTT/PUTTPUTT.TLK" size="26437948" crc="2ed0c10e" md5="5f5a783f29c3da080d3bddbef0e2f01d" sha1="f4774acc12e8ab7ae245a9d67cefe884e046160f" date="1994-03-29 00:53:40"/>
+		<rom name="PUTTPUTT/SETUPCD.EXE" size="131940" crc="3486d0cc" md5="2a8a711aa93fdf7f04a40402f92aed12" sha1="f2506b17cc63ec5e62c1c49dfe24e863ad396c21" date="1994-12-02 08:25:46"/>
 	</game>
 	<game name="Putt-Putt's Fun Pack (1993) (Humongous Entertainment).dosz">
 		<description>Putt-Putt's Fun Pack</description>
