@@ -15396,6 +15396,123 @@
 		<rom name="LBA2/VOX/EN_GAM.VOX" size="2818984" crc="2b04b8f1" md5="4c410e8a66ef35419887fda5f4336895" sha1="c98d227a98d048ab79a2d70b2b5a61a35f3813de"/>
 		<rom name="LBA2/VOX/FR_GAM.VOX" size="2585680" crc="b705127d" md5="11ffa757af17d3ca52f0d560f7eee8c6" sha1="6d531cc92ba3bfc3b588e34d8e582300197a1ae5"/>
 	</game>
+	<game name="Lollypop (1994) (Rainbow Arts) (GOG, Steam).dosz">
+		<description>Lollypop</description>
+		<year>1994</year>
+		<developer>Rainbow Arts</developer>
+		<variant>GOG, Steam</variant>
+		<comment>CD image converted with CHDtoOGG</comment>
+		<comment_dosc>Sound config and auto start</comment_dosc>
+		<link type="store">https://www.gog.com/en/game/lollypop</link>
+		<link type="store">https://store.steampowered.com/app/2117440/Lollypop/</link>
+		<rom name="CD/LOLLYPOP (Track 1).bin" size="43008" crc="10d89042" md5="73db37b47ede9da7e9fbaae52c6c8a8b" sha1="8a2846aac1e2ceb8a08a9cd5591e9a85228d5cab"/>
+		<rom name="CD/LOLLYPOP (Track 2).ogg" size="4644086" crc="2fff767b" md5="7dd7ef7dd616939c74876d3c34897247" sha1="8ac56dc184cae3d0d14765d2758c0b43c1ae944e">
+				<source type="AUDIO" frames="10105" omitted_pregap="150" duration="02:14:55" size="23766960" crc="b3bb4ca4" md5="d68f338b542583f2cde9cf4bd53fe59b" sha1="a8ebb53818876384b521f37449eb554bc1caacaf" in_zeros="7216" out_zeros="9779" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 3).ogg" size="1784338" crc="9760ccdd" md5="e8fca70bc0e0089a5ff1c2c35fba6f0c" sha1="735286ca3a5e1c6144ee493c3c4868793392ff08">
+				<source type="AUDIO" frames="3818" omitted_pregap="150" duration="00:50:68" size="8979936" crc="353cd7e2" md5="d234344de9d0628bfc0ba0b94e149b2a" sha1="fb87af7a7cf7c0b20853a74d68aee4820c843f2a" in_zeros="7188" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 4).ogg" size="964936" crc="f84a3625" md5="e764ad2ed7c743b655e29aecf04d3419" sha1="7e0a5f663d85f8872afb7059d0adf73d7f62a147">
+				<source type="AUDIO" frames="2034" omitted_pregap="150" duration="00:27:09" size="4783968" crc="0ef63d62" md5="f8e90871ffb912fe6a58326a5ab26f5d" sha1="b5b356577b0a76267c8f1f0e990bb9593e06f58d" in_zeros="7208" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 5).ogg" size="5818921" crc="335b1b63" md5="212706a5761981c02a2d8be3488c72b8" sha1="9ed56430b96952e7ef2bb8f66671c7180ef81221">
+				<source type="AUDIO" frames="12962" omitted_pregap="150" duration="02:52:62" size="30486624" crc="7b47c3aa" md5="02f399a2e0fbac759da992b3cb90ad85" sha1="a0747f5d14f4446244e863bc0c5386044bb47238" in_zeros="7220" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 6).ogg" size="3519153" crc="e841bd90" md5="01f74fc6d475b9398480e626cb17b5b0" sha1="2e9df5816a2f19075efc50da52cacef6ec9bdbab">
+				<source type="AUDIO" frames="6885" omitted_pregap="150" duration="01:31:60" size="16193520" crc="919e9131" md5="5d5bae74ad63b09b9a2dae6b016c6b17" sha1="0e86fc2df5ae342ff2fea25b7a84cef532b6c557" in_zeros="7184" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 7).ogg" size="3948336" crc="4f5627cb" md5="ae9b2d188ffe463a31b9cfcec919d216" sha1="eb076dc647e7bf9da1193df73c7e017eeb651bc6">
+				<source type="AUDIO" frames="8038" omitted_pregap="150" duration="01:47:13" size="18905376" crc="4d9cea77" md5="1574eb81825007d4f7ae46e091e04b4d" sha1="2d3b3c83a084883fd27ad2088d047c07046ab400" in_zeros="7188" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 8).ogg" size="5690197" crc="d9c7b1fd" md5="a49ccf517487d95b868ca3193f9f50bc" sha1="58b8aaec984095c99b0e96e0cd172ae74b3bcf6f">
+				<source type="AUDIO" frames="12673" omitted_pregap="150" duration="02:48:73" size="29806896" crc="5632abdf" md5="a15c8bd972e485df612bd3283d392c6b" sha1="418d5a186cb5f0c1fa23ee602d59e4dfb1feda05" in_zeros="7212" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 9).ogg" size="6872286" crc="5b8252cc" md5="f9fa3b6280159a3c6b40494f3b36f9e6" sha1="736459eb26f36f8c3af34456a8258c1ec94fbf8e">
+				<source type="AUDIO" frames="16099" omitted_pregap="150" duration="03:34:49" size="37864848" crc="3718ba90" md5="bce48a96243ee151ba513508e4ebf543" sha1="b9b3b90ede24c658f44d2ae545b73c1ea9ed22fd" in_zeros="7188" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 10).ogg" size="5701384" crc="64420cfc" md5="54b451a2fb540e0da1752303e778dd6f" sha1="fde3bdec50d0c280e45636143b2eceb7197bf7be">
+				<source type="AUDIO" frames="11601" omitted_pregap="150" duration="02:34:51" size="27285552" crc="b17d2042" md5="038a691a9c86b94607e2a68ac9fa8ff2" sha1="5ad7c5a55fe6ca03892a07c1c8f414b02d09ac86" in_zeros="7184" out_zeros="1150" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 11).ogg" size="4175460" crc="9922b541" md5="9afdebcb5f7da8787580829e82d6ff03" sha1="ec241c92b08929f0c7cf611a006d61d3b4ed23c5">
+				<source type="AUDIO" frames="8904" omitted_pregap="150" duration="01:58:54" size="20942208" crc="a98f7571" md5="e3e644ac8e044575ecb3d58f281263f2" sha1="6398e1a7831f432f21084a4508b1fa51f85d23d5" in_zeros="7226" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 12).ogg" size="5108436" crc="405b924a" md5="9b89cc69a6d0199d0e703c26221dcd06" sha1="4c1dd01030650e29fcaf24c4cc471aa16edd935e">
+				<source type="AUDIO" frames="9831" omitted_pregap="150" duration="02:11:06" size="23122512" crc="ce4b2f76" md5="f9ec64504a229e05cdc0e2e5eccb4b00" sha1="67eea9c4bc5bd1e888e19b88cfd200795ee2ce0c" in_zeros="7188" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 13).ogg" size="6862430" crc="54eae34d" md5="9bbfdd51027f294df443ac972c915113" sha1="16adb266d4ba8cfbc887de1c6a803e8f754e434f">
+				<source type="AUDIO" frames="14789" omitted_pregap="150" duration="03:17:14" size="34783728" crc="be563b94" md5="1fa6373a882242974ae4b30379a21fd5" sha1="f19a4967ece9c317bbb0429a12aae5884b9833bd" in_zeros="7224" out_zeros="1150" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 14).ogg" size="6672198" crc="50f1e6bc" md5="fdbe327673df6209f1ef5f9a94826084" sha1="c8d2c24971e5d3e1fcc0dfa028cba1c8721bd6e7">
+				<source type="AUDIO" frames="14787" omitted_pregap="150" duration="03:17:12" size="34779024" crc="08276d4e" md5="6da4acbceea0f8d7ecdb1458f5472316" sha1="39b65fcd64c7177aacdec485dc7e475ca690e2ef" in_zeros="7212" out_zeros="1153" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 15).ogg" size="8602491" crc="b92d5fdd" md5="a7f25cb840bcd9c3cffcdf80cbeef081" sha1="ad5913614cafcde198371db948effed27b03ac24">
+				<source type="AUDIO" frames="15155" omitted_pregap="150" duration="03:22:05" size="35644560" crc="4ca899b1" md5="0076c2e372c751db11cc9f2ea5b80947" sha1="1e315e1e92db5c3c730dde1c3d515eb0d70a1a9a" in_zeros="7212" out_zeros="1150" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 16).ogg" size="6492138" crc="cf44a3ef" md5="b69ed4a71b02a0d79eb276eeb8b6651c" sha1="2e6d1f31f279f1dfd06dc66d5a55a1048bc3c4c8">
+				<source type="AUDIO" frames="15527" omitted_pregap="150" duration="03:27:02" size="36519504" crc="609c2eab" md5="4d19733d2f6055b59b8907ff2600618f" sha1="d6aa49a5b7eb9adda54959ba917becc5a13cb03e" in_zeros="7180" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 17).ogg" size="6074640" crc="c0d2b3e7" md5="0938c4b1fc236e4976e365e2d70cf5d5" sha1="141591dd0f4481362efd42e8d82dcd4cbd9d2e23">
+				<source type="AUDIO" frames="13030" omitted_pregap="150" duration="02:53:55" size="30646560" crc="69936bc3" md5="bd9df49ac166b0d842952c816c815a25" sha1="099a9fce780c3725724de87b481b612f280d0b44" in_zeros="7220" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 18).ogg" size="4937608" crc="f7861ce9" md5="bdae8dc7e018ba7acb37a6b3e38ef170" sha1="0fc38b5cbed713277d3735f24cf71ebac02492eb">
+				<source type="AUDIO" frames="11403" omitted_pregap="150" duration="02:32:03" size="26819856" crc="861c9ea7" md5="4e7a7538582949358fd869e621e19c65" sha1="94a548b888664599eee1e7653058b54433646093" in_zeros="7208" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 19).ogg" size="4501198" crc="1cdf3112" md5="c38c60265d71c5291eda154937b414bd" sha1="1835dd1d77c36e35117b45f9efcf6d6e0cd4f870">
+				<source type="AUDIO" frames="9205" omitted_pregap="150" duration="02:02:55" size="21650160" crc="b727f288" md5="4ef5ffc333c3ac140dd4e24d0a47da22" sha1="941b5e3ea761349b0e4d4061af4b693cd43b6fa6" in_zeros="7208" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 20).ogg" size="4356742" crc="50fcb074" md5="40ea46f8d7e26ae9ca019b7867b132b3" sha1="48a03b8ca33606b2000fb30289670019ea902705">
+				<source type="AUDIO" frames="10308" omitted_pregap="150" duration="02:17:33" size="24244416" crc="4534ec46" md5="b66413c9fb495d1d6f98e8223d91bb6a" sha1="77691b450133f4c7e11dccdda924f717866642cc" in_zeros="7180" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 21).ogg" size="7261613" crc="1a2ea20d" md5="22fc9a26d8abec10efdc902c100b1487" sha1="d88f928b41b9da78a7b93391cdf42d31d0a833ff">
+				<source type="AUDIO" frames="17231" omitted_pregap="150" duration="03:49:56" size="40527312" crc="d4ab7c2d" md5="7dfd3c8a31b540116295c3bc915c8486" sha1="1396169e8b520b20c46e9cbe7fedb3eec7322c22" in_zeros="7220" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 22).ogg" size="5064810" crc="f66ae643" md5="2807a38d0dd3e6eef0ec11c37f29f2ae" sha1="85c45b196ebf8916a0bc753f78bfe1ded04a5e7d">
+				<source type="AUDIO" frames="11954" omitted_pregap="150" duration="02:39:29" size="28115808" crc="c1fbdfb1" md5="ca2a39b6c52faa0478925a124fa3f11e" sha1="465611135fbc2ef89402b1ee7d26d1717357c683" in_zeros="7192" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 23).ogg" size="3628742" crc="814b9cef" md5="148fcbf2157278f98e7b55d7b27ad044" sha1="47a298a007686abf8a7ef7dac02d485f99246a67">
+				<source type="AUDIO" frames="8460" omitted_pregap="150" duration="01:52:60" size="19897920" crc="a3b9b998" md5="b86a82cdb87f918d961b85633b47150a" sha1="7565702b0b3e183e8b22eb6a71586e4cbeaa167e" in_zeros="7212" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 24).ogg" size="4901831" crc="2ce5cb80" md5="1d074b3b8cca7d5ab8091bfac6c23d39" sha1="0f3c14d413889671921d331d5f7347e0895778bc">
+				<source type="AUDIO" frames="10354" omitted_pregap="150" duration="02:18:04" size="24352608" crc="639995d6" md5="fe21b8bdcc4fcfd67d86b1c1a4d42d40" sha1="6a4ae340b3e8fd321b3b2e8fd246f51dacdf0b59" in_zeros="7184" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 25).ogg" size="4844759" crc="f28d891a" md5="658c190c95d8a98fd84157cf4630f886" sha1="886170c2f5fbf44241fd5a1fd90d947396c0f00a">
+				<source type="AUDIO" frames="10123" omitted_pregap="150" duration="02:14:73" size="23809296" crc="cea60edb" md5="55e4d6ea07dbe6283f4f2bdf2401a9cf" sha1="87cd3cbde5ae5dd55a49e978fcbff14913a5414b" in_zeros="7188" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 26).ogg" size="4291276" crc="fb6721d8" md5="65b66db35bf86124aa1bef53dd663080" sha1="d5bf19e6d767d3411192fbcd4069d790f641f84f">
+				<source type="AUDIO" frames="10116" omitted_pregap="150" duration="02:14:66" size="23792832" crc="d0e1ce7e" md5="955810dcefc1dbab4d1e23f59bdd171f" sha1="ceca11518652d86f980b51201fcc5631660041ff" in_zeros="7212" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 27).ogg" size="10540061" crc="57b8a5c7" md5="83c9ae804615a2ac6eb03a8e5acd6680" sha1="69e26f4395bdeb3fd5f25d7a31846cb2d2995728">
+				<source type="AUDIO" frames="19343" omitted_pregap="150" duration="04:17:68" size="45494736" crc="d2007cae" md5="bdabf0c6d071f9133639c927090beab1" sha1="614441922d9b9f855dabebcee9c8e6fa3a3de621" in_zeros="7188" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 28).ogg" size="162987" crc="ba1a40d3" md5="f83e7259852cc8afa73fa1e8a5769ecf" sha1="d8ab760692f6c8637b51ddc33151e09978359d33">
+				<source type="AUDIO" frames="391" omitted_pregap="150" duration="00:05:16" size="919632" crc="33d85341" md5="48a53ee04382f7ec44fe181cab2ff5e4" sha1="c083cebc86e0934dd520822b9e9ae3d6bde3ef51" in_zeros="7188" out_zeros="1150" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 29).ogg" size="172361" crc="d0216b27" md5="c84490b07e852d2463a717e8bfc74a3e" sha1="5e5fab8cfe415f69d62b0b7a77182907a7aadf8d">
+				<source type="AUDIO" frames="420" omitted_pregap="150" duration="00:05:45" size="987840" crc="4568a273" md5="160c3a3f4386c12073a092f5a241cdf4" sha1="4cc6460ebdf357fda523767df347779891a66e2d" in_zeros="7208" out_zeros="1149" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 30).ogg" size="1346890" crc="7c7195ee" md5="332d852d19c7001f80047d761963f4a1" sha1="c7e5eec080e218ed6280437422161912bdb8154e">
+				<source type="AUDIO" frames="2531" omitted_pregap="150" duration="00:33:56" size="5952912" crc="b5a0e650" md5="b8dfc6182829e7cdb77aa08e106dd37b" sha1="314106758c3c32b1062349ceb1b319fb51a5c923" in_zeros="7180" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 31).ogg" size="158893" crc="d1f58241" md5="25bfca6b02163b33a5a3a97c6d52130a" sha1="3c2e0e8515933a033504cd10f4e9908e4eeaf0d3">
+				<source type="AUDIO" frames="364" omitted_pregap="150" duration="00:04:64" size="856128" crc="70cc9376" md5="7c180385cc4d38f567c44c7bc3f36340" sha1="b7aa7ca7a93dae39c12cdce16608e95652897402" in_zeros="7188" out_zeros="1148" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 32).ogg" size="196180" crc="9884bd7e" md5="3c9597587d0941f86d17d70e8e1fb3f5" sha1="ea98eafa1e1947cff85baf333d544c70571d072f">
+				<source type="AUDIO" frames="463" omitted_pregap="150" duration="00:06:13" size="1088976" crc="a95fdf8f" md5="03a5cd085809a8e6d4c457a304a01cad" sha1="c09f965f108d02a47afec1821a75b3730bfac0a1" in_zeros="7188" out_zeros="1150" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP (Track 33).ogg" size="413464" crc="53f4f84d" md5="cfe1427b2245f845f40861a769dfb646" sha1="4d49a78d7efdab6af8702b0b9f1aca5637271a19">
+				<source type="AUDIO" frames="1192" omitted_pregap="150" duration="00:15:67" size="2803584" crc="0d91ba58" md5="1c469a2cb91497a2993c9ed9b750f314" sha1="55f8e58ade0f5c011048cb2f1e551ff9191896e2" in_zeros="7196" out_zeros="353948" quality="8"/>
+		</rom>
+		<rom name="CD/LOLLYPOP.cue" size="3212" crc="a3596836" md5="23396bf2591d88553c683742767a9896" sha1="1d2496bb0506405e86e1c6a565b45a78f641adab"/>
+		<rom name="LOLL.DAT" size="2108452" crc="2b139fe2" md5="f9e570e02a610f4559411e29c587b517" sha1="b909af0e92936aff9dd4ada6b8ca011935497564"/>
+		<rom name="LOLLY.001" size="1413120" crc="4c5c80c6" md5="53d19fcdcb08f7db34f2dbe4fbc34be2" sha1="9cc6e39400436df645e83f39b626fb9840c0c9c1"/>
+		<rom name="LOLLY.002" size="1147820" crc="97733f43" md5="6024e443e9e2ae2a5eea15a65ab4a5f3" sha1="75678bfdb984b0632c3c056145a8e81f602ea4fb"/>
+		<rom name="LOLLY.BAT" size="45" crc="efe46311" md5="18690dc5dbaafc1b37b3ab12a4dd35cd" sha1="a1077d8ada8e1435bb77f9a8372c24809b19d29f"/>
+		<rom name="LOLLY.DIR" size="8730" crc="0a4ddddc" md5="ef02154b55445532e722e3da3e1378d8" sha1="8fef91638b3562904df14ce17d0234a61cee0555"/>
+		<rom name="LOLLY_CD.EXE" size="132288" crc="bec07dd2" md5="5fe0dfbb03171669892115c717521d9e" sha1="18c2ca5398a9c6308d535e19cd5e3141c37a86d2"/>
+		<rom name="LOLRUN.EXE" size="1792" crc="6b185565" md5="5ef0bfbb69fdc83a77f48d2c114b394e" sha1="8fd4af8458b9c95c3509fe21cb2952c5df35d46f"/>
+		<rom name="P.EXE" size="74281" crc="59041d9b" md5="a395ff0d332c3a5405bfbda267e384cb" sha1="5493595cae05309c4b90f87d280289cfeae38dfa"/>
+		<rom name="SETUP.EXE" size="22850" crc="837a552d" md5="5089e3e65f676d6c0203d7cbeac4a3e6" sha1="056089f3678aa78a5c32fce9e2385f5f2d410fb9"/>
+	</game>
 	<game name="Lords of the Realm (1994) (Impressions Software) (GOG).dosz">
 		<description>Lords of the Realm</description>
 		<year>1994</year>
