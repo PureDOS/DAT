@@ -57140,11 +57140,13 @@
 		<rom name="TROUBLE.TXT" size="1763" crc="ecb4d7f5" md5="6208414afc59f326d8ec609b77b9812d" sha1="582ab23fb4510299d340e73cccbd01c3ec7ad7a8" date="1994-10-21 14:23:32"/>
 	</game>
 	<game name="Star Trek - 25th Anniversary (1992) (Interplay).dosz">
-		<description>Star Trek - 25th Anniversary</description>
-		<comment>Installed from Redump-verified CD-ROM: Interplay's 10 Year Anthology - Classic Collection</comment>
-		<comment_dosc>Auto-starts</comment_dosc>
+		<description>Star Trek: 25th Anniversary</description>
 		<year>1992</year>
 		<developer>Interplay</developer>
+		<comment>Installed from Interplay's 10 Year Anthology: Classic Collection CD-ROM (USA, Rev. 1). DoDAT can build this directly from the disc image</comment>
+		<comment_dosc>Auto-starts, config and MT-32 option</comment_dosc>
+		<link type="media">https://redump.info/disc/14847</link>
+		<link type="media">https://puredos.github.io/dat-browser/?/Interplay%27s+10+Year+Anthology+(1994)(Interplay+Productions,+Inc.)+%5Bbin-cue%5D</link>
 		<rom name="DATA.001" size="7222652" crc="fb4803b5" md5="f7d0c4bd217ec7f80bff8e3224fe546d" sha1="fc60e536bf9edd343707ae228df9d9f1af6643fd" date="1993-06-29 12:41:46"/>
 		<rom name="DATA.DIR" size="25648" crc="0b13cfce" md5="2d2e667b90cd43867d2d805c96b81efe" sha1="080efa4edbea8ac13365a2437a7c071c4bb27471" date="1993-06-29 12:32:38"/>
 		<rom name="DATA.RUN" size="13772" crc="87b4fe63" md5="04953125341b3b1d9787a9ac4f8d929f" sha1="ebb73156539500413f7cd32a990e509e1f90658d" date="1993-06-29 12:32:38"/>
