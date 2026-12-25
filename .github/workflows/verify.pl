@@ -32,14 +32,14 @@ foreach my $m (@files)
 	{
 		my ($dat, $i, $cut_r, $unverified) = ($mcontents, 0, (index($mcontents, "\r") == -1 ? 0 : 1), ($mname =~ /PureDOSDAT_Unverified/));
 		my $XMLErr = sub { my ($ln, $p) = (1, -1); $ln++ while (($p = index($dat, "\n", $p+1)) >= 0 && $p < $i); Err($_[0], $ln); };
-		for (my ($iNext, $iEnd, $lastingame, $inheader, $inrom, $rommeta, $tab, $x, $y, $z, $g, @filearr) = (0, length($dat)); $i < $iEnd; $i = ($iNext == -1 ? $iEnd : $iNext + 1))
+		for (my ($iNext, $iEnd, $lastingame, $inheader, $inrom, $rommeta, $tab, $wanttab, $x, $y, $z, $g, @filearr) = (0, length($dat)); $i < $iEnd; $i = ($iNext == -1 ? $iEnd : $iNext + 1))
 		{
 			$iNext = index($dat, "\n", $i);
-			for ($tab = 0; vec($dat, $i, 8) == 9; $tab++, $i++) { }
+			for ($tab = 0, $wanttab = -1; vec($dat, $i, 8) == 9; $tab++, $i++) { }
 			my $ln = substr($dat, $i, ($iNext == -1 ? $iEnd : ($iNext - $cut_r)) - $i);
 			if ($ingame)
 			{
-				if ($tab == 2 && $ln =~ /^<rom name="([^\"]+)" size="(\d+)" crc="([0-9a-f]{8})" md5="([0-9a-f]{32})" sha1="([0-9a-f]{40})"(?: date="(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d):(\d\d)"|)(?: data="([^\"]+)"|)(\/?)>$/)
+				if (!$inrom && $ln =~ /^<rom name="([^\"]+)" size="(\d+)" crc="([0-9a-f]{8})" md5="([0-9a-f]{32})" sha1="([0-9a-f]{40})"(?: date="(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d):(\d\d)"|)(?: data="([^\"]+)"|)(\/?)>$/ && $tab == ($wanttab = 2))
 				{
 					my ($fname, $fsize, $fcrc, $fmd5, $fsha1, $fyear,$fmon,$fday,$fhour,$fmin,$fsec, $fdata, $romslash) = ($1, int($2), $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13);
 					$fname =~ s/\\/\//g;$fname=~s/\&amp;/\&/g;$fname=~s/\&\#(\d+);/pack("C",$1)/eg;$fname=~s/\&lt;/</g;$fname=~s/\&quot;/\"/g;$fname=~s/\&gt;/>/g;$fname=~s/\&apos;/\'/g;
@@ -64,30 +64,30 @@ foreach my $m (@files)
 					push(@filearr, "\"$fname\",$fsize,\"$fsha1\"");
 					$inrom = ($romslash ? undef : $fname);
 				}
-				elsif ($tab == 3 && $ln =~ /^<source type="([^\"]+)" frames="([^\"]+)"(?: pregap="([^\"]+)"|)(?: omitted_pregap="([^\"]+)"|) duration="([^\"]+)"(?: size="([^\"]+)" crc="([^\"]+)" md5="([^\"]+)" sha1="([^\"]+)" in_zeros="([^\"]+)" out_zeros="([^\"]+)" quality="([^\"]+)"|)(?: non_silence_pregap="([^\"]+)"|)\/>$/ && $inrom)
+				elsif ($inrom && $ln =~ /^<source type="([^\"]+)" frames="([^\"]+)"(?: pregap="([^\"]+)"|)(?: omitted_pregap="([^\"]+)"|) duration="([^\"]+)"(?: size="([^\"]+)" crc="([^\"]+)" md5="([^\"]+)" sha1="([^\"]+)" in_zeros="([^\"]+)" out_zeros="([^\"]+)" quality="([^\"]+)"|)(?: non_silence_pregap="([^\"]+)"|)\/>$/ && $tab == ($wanttab = 3))
 				{
 					my ($stype, $sframes, $spregap, $somittedpregap, $sduration, $ssize, $scrc, $smd5, $ssha1, $sinzeros, $soutzeros, $squality, $snonsilencepregap) = ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13);
 					if (!$rommeta) { $rommeta = 'S'; } elsif (substr($rommeta, 0, 1) ne 'S') { $XMLErr->("Mixed child-tags in <rom> '$inrom'"); }
 					$rommeta .= "#$stype#$sframes#$spregap#$somittedpregap#$sduration#$ssize#$scrc#$smd5#$ssha1#$sinzeros#$soutzeros#$squality#$snonsilencepregap";
 				}
-				elsif ($tab == 3 && $ln =~ /^<track number="([^\"]+)" type="([^\"]+)" frames="([^\"]+)"(?: pregap="([^\"]+)"|)(?: omitted_pregap="([^\"]+)"|) duration="([^\"]+)" size="([^\"]+)" crc="([^\"]+)" md5="([^\"]+)" sha1="([^\"]+)"(?: in_zeros="([^\"]+)" out_zeros="([^\"]+)"|)(?: trimmed_crc="([^\"]+)"|)\/>$/ && $inrom)
+				elsif ($inrom && $ln =~ /^<track number="([^\"]+)" type="([^\"]+)" frames="([^\"]+)"(?: pregap="([^\"]+)"|)(?: omitted_pregap="([^\"]+)"|) duration="([^\"]+)" size="([^\"]+)" crc="([^\"]+)" md5="([^\"]+)" sha1="([^\"]+)"(?: in_zeros="([^\"]+)" out_zeros="([^\"]+)"|)(?: trimmed_crc="([^\"]+)"|)\/>$/ && $tab == ($wanttab = 3))
 				{
 					my ($tnumber, $ttype, $tframes, $tpregap, $tomittedpregap, $tduration, $tsize, $tcrc, $tmd5, $tsha1, $tinzeros, $toutzeros, $ttrimmedcrc) = ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13);
 					if (!$rommeta) { $rommeta = 'T'; } elsif (substr($rommeta, 0, 1) ne 'T') { $XMLErr->("Mixed child-tags in <rom> '$inrom'"); }
 					$rommeta .= "#$tnumber#$ttype#$tframes#$tpregap#$tomittedpregap#$tduration#$tsize#$tcrc#$tmd5#$tsha1#$tinzeros#$toutzeros#$ttrimmedcrc";
 				}
-				elsif ($tab == 3 && $ln =~ /^<patch data="([^\"]+)" size="([^\"]+)" crc="([^\"]+)" md5="([^\"]+)" sha1="([^\"]+)"\/>$/ && $inrom)
+				elsif ($inrom && $ln =~ /^<patch data="([^\"]+)" size="([^\"]+)" crc="([^\"]+)" md5="([^\"]+)" sha1="([^\"]+)"\/>$/ && $tab == ($wanttab = 3))
 				{
 					my ($pdata, $psize, $pcrc, $pmd5, $psha1) = ($1, $2, $3, $4, $5);
 					if (!$rommeta) { $rommeta = 'P'; } elsif (substr($rommeta, 0, 1) ne 'P') { $XMLErr->("Mixed child-tags in <rom> '$inrom'"); }
 					$rommeta .= "#$pdata#$psize#$pcrc#$pmd5#$psha1";
 				}
-				elsif ($tab == 2 && $ln =~ /^<\/rom>$/ && $inrom)
+				elsif ($inrom && $ln =~ /^<\/rom>$/ && $tab == ($wanttab = 2))
 				{
 					if ($rommeta) { $filearr[-1].= ",\"$rommeta\""; $rommeta = ''; }
 					$inrom = 0;
 				}
-				elsif ($tab == 1 && $ln =~ /^<\/game>$/)
+				elsif (!$inrom && $ln =~ /^<\/game>$/ && $tab == ($wanttab = 1))
 				{
 					my ($description, $year, $developer) = ($g->{description}, $g->{year}, $g->{developer});
 					if (!$developer) { $XMLErr->("Missing <developer> element"); }
@@ -134,7 +134,7 @@ foreach my $m (@files)
 					$g->{files} = $filars || "-";
 					($ingame, $g, @filearr) = (0);
 				}
-				elsif ($tab == 2 && $ln =~ /^<(description|year|comment|comment_dosc|developer|parent|variant)>([^<]+)<\/\1>$/)
+				elsif (!$inrom && $ln =~ /^<(description|year|comment|comment_dosc|developer|parent|variant)>([^<]+)<\/\1>$/ && $tab == ($wanttab = 2))
 				{
 					($x, $y) = ($1, $2);
 					metafield:
@@ -147,20 +147,19 @@ foreach my $m (@files)
 						if ($y =~ /, (The|An|A|Der|Die|Das|Le|La|Les|Il|Lo|Del)\b/ && !$unverified) { $XMLErr->("In the <description> tag ('$y') the common article '$1' should be at the beginning not like ', $1'");  }
 					}
 				}
-				elsif ($tab == 2 && $ln eq "<comment>")      { my $j = index($dat, "</", $iNext); if (substr($dat, $j, 10) ne "</comment>"     ) { $XMLErr->("Bad <comment> tag");      next; } ($x, $y) = ("comment",      substr($dat, $iNext+1, $j-$iNext-1)); $iNext = $j + 10 + $cut_r; goto metafield; }
-				elsif ($tab == 2 && $ln eq "<comment_dosc>") { my $j = index($dat, "</", $iNext); if (substr($dat, $j, 15) ne "</comment_dosc>") { $XMLErr->("Bad <comment_desc> tag"); next; } ($x, $y) = ("comment_dosc", substr($dat, $iNext+1, $j-$iNext-1)); $iNext = $j + 15 + $cut_r; goto metafield; }
-				elsif ($tab == 2 && $ln =~ /^<media_link>([^<]+)<\/media_link>$/ && $unverified) { ($x, $y, $z) = ("media", "", $1); goto metalink; }
-				elsif ($tab == 2 && $ln =~ /^<link type="([^\"]+)"(?: name="([^\"]+)"|)>([^<]+)<\/link>$/)
+				elsif (!$inrom && $ln eq "<comment>"      && $tab == ($wanttab = 2)) { my $j = index($dat, "</", $iNext); if (substr($dat, $j, 10) ne "</comment>"     ) { $XMLErr->("Bad <comment> tag");      next; } ($x, $y) = ("comment",      substr($dat, $iNext+1, $j-$iNext-1)); $iNext = $j + 10 + $cut_r; goto metafield; }
+				elsif (!$inrom && $ln eq "<comment_dosc>" && $tab == ($wanttab = 2)) { my $j = index($dat, "</", $iNext); if (substr($dat, $j, 15) ne "</comment_dosc>") { $XMLErr->("Bad <comment_desc> tag"); next; } ($x, $y) = ("comment_dosc", substr($dat, $iNext+1, $j-$iNext-1)); $iNext = $j + 15 + $cut_r; goto metafield; }
+				elsif (!$inrom && $ln =~ /^<link type="([^\"]+)"(?: name="([^\"]+)"|)>([^<]+)<\/link>$/ && $tab == ($wanttab = 2))
 				{
 					($x, $y, $z) = ($1, $2, $3);
 					metalink:
 					$z=~s/\&amp;/\&/g;$z=~s/\&\#(\d+);/pack("C",$1)/eg;$z=~s/\&lt;/</g;$z=~s/\&quot;/\"/g;$z=~s/\&gt;/>/g;$z=~s/\&apos;/\'/g;
 					$z =~ s/\"/\\\"/g;
 				}
-				elsif ($ln eq '') { $XMLErr->("Unexpected empty line"); }
-				else { $XMLErr->("Unknown XML game line [$ln]"); }
+				elsif (!$inrom && $ln =~ /^<media_link>([^<]+)<\/media_link>$/ && $unverified && $tab == ($wanttab = 2)) { ($x, $y, $z) = ("media", "", $1); goto metalink; }
+				else { goto xmlerr; }
 			}
-			elsif ($tab == 1 && $ln =~ /^<game name="([^\"]+)\.(dosz|dosx|chd)">$/ && !$ingame)
+			elsif ($ln =~ /^<game name="([^\"]+)\.(dosz|dosx|chd)">$/ && $inheader != 1 && $tab == ($wanttab = 1))
 			{
 				($ingame, @filearr) = ($1);
 				$ingame=~s/\&amp;/\&/g;$ingame=~s/\&\#(\d+);/pack("C",$1)/eg;$ingame=~s/\&lt;/</g;$ingame=~s/\&quot;/\"/g;$ingame=~s/\&gt;/>/g;$ingame=~s/\&apos;/\'/g;
@@ -180,17 +179,25 @@ foreach my $m (@files)
 			}
 			elsif ($inheader == 1)
 			{
-				if ($tab == 1 && $ln eq "</header>") { $inheader = 2; }
-				elsif ($tab == 2 && $ln =~ /^<(name|description|version|date|author|homepage|url)>([^<]+)<\/\1>$/) { }
-				else { $XMLErr->("Unknown XML header line [$ln]"); $inheader = 2; }
+				if ($ln eq "</header>" && $tab == ($wanttab = 1)) { $inheader = 2; }
+				elsif ($ln =~ /^<(name|description|version|date|author|homepage|url)>([^<]+)<\/\1>$/ && $tab == ($wanttab = 2)) { }
+				else { goto xmlerr; }
 			}
-			elsif ($tab == 1 && $ln eq "<header>" && !$inheader) { $inheader = 1; }
-			elsif ($tab == 0 && $ln eq '<datafile>') {}
-			elsif ($tab == 0 && $ln eq '</datafile>') { $inheader = 0; }
-			elsif ($tab == 0 && $ln eq '<?xml version="1.0"?>') {}
-			elsif ($tab == 0 && $ln eq '<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">') {}
-			elsif ($ln eq '') { $XMLErr->("Unexpected empty line"); }
-			else { $XMLErr->("Unknown XML root line [$ln]"); }
+			elsif ($ln eq "<header>" && !$inheader && $tab == ($wanttab = 1)) { $inheader = 1; }
+			elsif ($ln eq '<datafile>' && $tab == ($wanttab = 0)) {}
+			elsif ($ln eq '</datafile>' && $tab == ($wanttab = 0)) { $inheader = 0; }
+			elsif ($ln eq '<?xml version="1.0"?>' && $tab == ($wanttab = 0)) {}
+			elsif ($ln eq '<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">' && $tab == ($wanttab = 0)) {}
+			else
+			{
+				xmlerr:
+				my $errparent = ($inrom ? "rom" : $ingame ? "game" : $inheader == 1 ? "header" : 0);
+				my $errin = ($errparent ? "inside <$errparent>..</$errparent> element" : "outside of <game> element");
+				if ($ln eq '') { $XMLErr->("Unexpected empty line $errin"); }
+				elsif ($wanttab != -1) { $XMLErr->("Expected exactly $wanttab TABs at the beginning of the line but got $tab instead\n".("\t"x$tab).$ln); }
+				elsif ($ln =~ /^[^<]{1,10}</) { my $indnt = substr($dat, $i - $tab, $tab).substr($&,0,-1); $indnt =~ s/ /<SPACE>/g; $indnt =~ s/\t/<TAB>/g; $XMLErr->("Line begins with [$indnt], it should only consist of <TAB> characters\n".("\t"x$tab).$ln); }
+				else { $XMLErr->("Unknown line $errin (check for proper opening '<' and closing tags '>', tag ends '/', spelling and field order)\n".("\t"x$tab).$ln); }
+			}
 		}
 		$numxml++;
 	}
