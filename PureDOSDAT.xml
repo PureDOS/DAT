@@ -26601,16 +26601,23 @@
 		<description>Star Trek: 25th Anniversary</description>
 		<year>1992</year>
 		<developer>Interplay</developer>
-		<comment>Installed from Interplay's 10 Year Anthology: Classic Collection CD-ROM (USA, Rev. 1). DoDAT can build this directly from the disc image</comment>
-		<comment_dosc>Auto-starts, config and MT-32 option</comment_dosc>
-		<link type="media">https://redump.info/disc/14847</link>
-		<link type="media">https://puredos.github.io/dat-browser/?/Interplay%27s+10+Year+Anthology+(1994)(Interplay+Productions,+Inc.)+%5Bbin-cue%5D</link>
-		<rom name="DATA.001" size="7222652" crc="fb4803b5" md5="f7d0c4bd217ec7f80bff8e3224fe546d" sha1="fc60e536bf9edd343707ae228df9d9f1af6643fd" date="1993-06-29 12:41:46"/>
-		<rom name="DATA.DIR" size="25648" crc="0b13cfce" md5="2d2e667b90cd43867d2d805c96b81efe" sha1="080efa4edbea8ac13365a2437a7c071c4bb27471" date="1993-06-29 12:32:38"/>
-		<rom name="DATA.RUN" size="13772" crc="87b4fe63" md5="04953125341b3b1d9787a9ac4f8d929f" sha1="ebb73156539500413f7cd32a990e509e1f90658d" date="1993-06-29 12:32:38"/>
-		<rom name="README" size="2922" crc="7e2102fc" md5="04c91bfc5a0a0e24301e068233cf27a0" sha1="8c5a0747091c4ec277855db65b15297187de1be3" date="1993-06-29 12:32:38"/>
-		<rom name="SETUP.EXE" size="38476" crc="5041b791" md5="db37422f6b018990062cfbf7b1453bd3" sha1="069078e73a825951d4586d3576784d0b9ae9c1e9" date="1993-06-29 12:32:38"/>
-		<rom name="STARTREK.EXE" size="174568" crc="61673e57" md5="7f11bed01529be22b37cb895e7fc0887" sha1="721291aec29f2a5143121c37b122e0fcce1dfdf8" date="1993-06-29 12:41:58"/>
+		<comment>
+			Installed from the European 3 language release Star Trek: 25th Anniversary Enhanced CD-ROM.
+			DoDAT can build this directly from the disc image.
+			Also matches with GOG and Steam, though, unless using DoDAT, "TREK.cfg" needs to be renamed to "TREK.cue" to use chdman to create the CHD file.
+		</comment>
+		<comment_dosc>Auto-starts, sound config and MT-32 option</comment_dosc>
+		<link type="media">https://redump.info/disc/2431</link>
+		<link type="store">https://www.gog.com/en/game/star_trek_25th_anniversary</link>
+		<link type="store">https://store.steampowered.com/app/359650/Star_Trek_25th_Anniversary/</link>
+		<rom name="Star Trek - 25th Anniversary Enhanced CD-ROM (Europe) (En,Fr,De).chd" size="614663424" crc="25f8de26" md5="67bf17104a61ec05d86f2468681d77a7" sha1="7041171b74037eb8807e92129b249e8622bbfda5">
+			<track number="1" type="MODE1_RAW" frames="251030" duration="55:47:05" size="590422560" crc="9176b0f1" md5="9d938476df75e5bf31d77c543079b5a9" sha1="609671b2f8182eb1f9edd986d5a6f36147c034e1"/>
+		</rom>
+		<rom name="DATA.001" size="7793814" crc="6543c536" md5="529a1a4afa79749636a95346292e7caa" sha1="1f40632ddefacd06be9abeef51f1cfee86f7f898" date="1994-01-12 18:19:34"/>
+		<rom name="DATA.DIR" size="28238" crc="29d259fc" md5="50327670a3768bccc548b26b7b8ae08a" sha1="00447625ba0ee810501c125740aab7a3d06f75b9" date="1994-01-12 18:19:34"/>
+		<rom name="DATA.RUN" size="14722" crc="2520929f" md5="654bfc5969401c2ccc5102ebbb304e59" sha1="23842c8b33142eec39cee5639199f2374c79eea6" date="1994-01-12 18:19:34"/>
+		<rom name="SETUP.EXE" size="40915" crc="f4d5531a" md5="618611c3d73bfd60d04ef50570e3cec7" sha1="866a9992b1330efded63fa287ee5be10fce2a62e" date="1993-12-31 13:39:02"/>
+		<rom name="STARTREK.EXE" size="240396" crc="783e3579" md5="e378a17f5edc5c411fe6c947a6e3add5" sha1="a152ca34a2d7ba189c082b691b84765d017f5f51" date="1994-01-12 12:23:20"/>
 	</game>
 	<game name="Star Wars - Dark Forces (1995) (LucasArts).dosz">
 		<description>Star Wars: Dark Forces</description>
