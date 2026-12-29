@@ -620,6 +620,34 @@
 		<rom name="GOTRES.DAT" size="739710" crc="0208ec9d" md5="8c84e7af910e4f1b186e5336bacfea4b" sha1="344982e1956fdc3fe4bc269b16498eb5acb08b95"/>
 		<rom name="VERSION.GOT" size="9" crc="0d5b1ea9" md5="edf9e54bca539c5c631cdf984dacb500" sha1="2e9aa77bf0a08473b528c245ecae4e3ae3289e6b"/>
 	</game>
+	<game name="Happyland Adventures - X-mas Edition (2000) (Free Lunch Design).dosz">
+		<description>Happyland Adventures - X-mas Edition</description>
+		<comment>
+			Matches with TDC #23 entry: Happyland Adventures - Xmas Edition v1.2 (2000)(Free Lunch Design) [Action, Adventure]
+			Removed the .TXT file for the Editor, since the Editor cannot be run in DOS, alongside all non-DOS files
+		</comment>
+		<comment_dosc>auto start and cpu_max_year set to 1996, setting it lower slightly effects load times</comment_dosc>
+		<year>2000</year>
+		<developer>Free Lunch Design</developer>
+		<link type="media">https://puredos.github.io/tdc-browser/?/Happyland+Adventures+v1.1+%5BFW%5D+(2000)(Free+Lunch+Design)+%5BAction,+Adventure%5D</link>
+		<rom name="CWSDPMI.EXE" size="20165" crc="dac82370" md5="1fccc96721be8bdea6834384749059d0" sha1="fb8a5702ebf1d65ba509e0de994541f8b33bc359" date="1998-12-09 23:48:20"/>
+		<rom name="data/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="2014-11-22 22:44:24"/>
+		<rom name="data/LEVELS.DAT" size="43521" crc="9583eb17" md5="ed5c616e7ce10e889dcdd8190fd1eb9e" sha1="35ed99856ae1615a1ec8c0516adeb71bfd340fae" date="2000-10-23 02:32:46"/>
+		<rom name="data/misc.dat" size="416045" crc="4e645c1e" md5="ac23c52b3a6edfdd26abb535083397c7" sha1="49c21f4143410d5b30571022d75f2e20ce9a14c2" date="2000-11-15 01:09:46"/>
+		<rom name="data/SPRITES.DAT" size="16801" crc="67a007fd" md5="e4806cf96018b9951de2dc9139924b15" sha1="dc2734230d7791ab77132b5ca3dfde88f9ab6ea7" date="2000-10-26 08:07:32"/>
+		<rom name="data/tiles.DAT" size="17835" crc="941caa48" md5="7c3796f259dcaaf4c8242a5bf96f6d93" sha1="c066c3bd19989f74811a5155593b55d31650467c" date="2000-10-23 09:16:36"/>
+		<rom name="data/xlevels.dat" size="107075" crc="b4c6eac4" md5="d46efb089b8f552ceda2dd9b1ac67744" sha1="448798c32526761f9ad11f0c59e755e79f77feb6" date="2000-12-19 01:25:52"/>
+		<rom name="data/XSPRITES.DAT" size="19474" crc="92161890" md5="9f72ad4abdd930c4a58881f6fa140900" sha1="584b4f54aa929b80a36ff6d481f24dac5c9a428b" date="2000-12-17 00:40:42"/>
+		<rom name="data/xtiles.dat" size="18540" crc="89c20671" md5="d258fb9bad05dbd79cb703fb39614523" sha1="342de44633c3804aee44d4c13fbf8a087f1e3521" date="2000-12-11 22:10:22"/>
+		<rom name="happydos.exe" size="218900" crc="de3448e4" md5="06e64ba1176b8570dc5899aa61d2e0a5" sha1="983dab52e363d1751056dff70539ac5e96341e46" date="2013-04-04 16:09:16"/>
+		<rom name="maps/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="2014-11-22 22:44:24"/>
+		<rom name="maps/BONUS2.MAP" size="9385" crc="92585e1c" md5="6b3c236aeb31dc7fff2f62621e17877d" sha1="1ff76b97ca72d0912bdf7ab6e0163558a3094745" date="2000-11-14 01:25:36"/>
+		<rom name="maps/BONUS3.MAP" size="8345" crc="ec1c5e77" md5="155b59777aafb311b257a2b5aa0ecbf3" sha1="262033a0a13d4ad8e989a6ad14329b9879a638fb" date="2000-11-14 01:33:12"/>
+		<rom name="maps/Jungle.MAP" size="27065" crc="2837815f" md5="0bd8bf036b16cfc729b81bca29f10b92" sha1="5a0b438efbadc489e1b0fad80184905e0bae05a4" date="2000-12-11 20:12:34"/>
+		<rom name="maps/STIX.MAP" size="16945" crc="f58f5f1a" md5="b4199dd028c6acbf3ca6719f0bfeee00" sha1="e3f3e5271fe2494e8ae76681c2ca8cbc2a2be701" date="2000-12-09 19:07:44"/>
+		<rom name="maps/winter.map" size="34405" crc="bbd7eae8" md5="bc181f07d84b18a471d0766731813b51" sha1="fb33a24f4a6c4b0bc48791f02df3b34b6a5124fc" date="2000-11-19 20:22:42"/>
+		<rom name="README.TXT" size="9288" crc="db94cee1" md5="5ec79904aebcff26be8b92f7eba0f4a9" sha1="2760b30ff40fb8eef57f9e79d3d0c3597f6e2bab" date="2001-12-20 18:01:02"/>
+	</game>
 	<game name="Little Fighter (1997) (Marti Wong).dosz">
 		<description>Little Fighter</description>
 		<year>1997</year>
