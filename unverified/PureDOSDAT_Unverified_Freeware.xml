@@ -620,6 +620,27 @@
 		<rom name="GOTRES.DAT" size="739710" crc="0208ec9d" md5="8c84e7af910e4f1b186e5336bacfea4b" sha1="344982e1956fdc3fe4bc269b16498eb5acb08b95"/>
 		<rom name="VERSION.GOT" size="9" crc="0d5b1ea9" md5="edf9e54bca539c5c631cdf984dacb500" sha1="2e9aa77bf0a08473b528c245ecae4e3ae3289e6b"/>
 	</game>
+	<game name="Happyland Adventures (2000) (Free Lunch Design)">
+		<description>Happyland Adventures</description>
+		<comment>Matches with TDC #23 entry: Happyland Adventures v1.1 [FW] (2000)(Free Lunch Design) [Action, Adventure]</comment>
+		<comment_dosc>auto start and cpu_max_year set to 1996, setting it lower slightly effects load times</comment_dosc>
+		<year>2000</year>
+		<developer>Free Lunch Design</developer>
+		<link type="media">https://dosgames.com/game/happyland-adventures/</link>
+		<link type="media">https://puredos.github.io/tdc-browser/?/Happyland+Adventures+v1.1+%5BFW%5D+(2000)(Free+Lunch+Design)+%5BAction,+Adventure%5D</link>
+		<rom name="CWSDPMI.EXE" size="20473" crc="80fa6999" md5="da922d33e83c4ca711a92e59f2c6a9fc" sha1="3de2eb058ed95a0bbe7f19eae24f77a025b2e3bb" date="1997-10-19 20:48:14"/>
+		<rom name="FILE_ID.DIZ" size="466" crc="d250ee12" md5="0875ed58a3a12614b0f4d5d213ea8dcc" sha1="b757fae3ade4144c12a057711e03aa6630118a31" date="2000-04-26 22:59:54"/>
+		<rom name="HAPPY.EXE" size="496128" crc="9d185172" md5="7f2d8c9645c302927ff606ccd3402a6d" sha1="9ab965e7d8122054ab3cd1d286ee96d10b54d0b0" date="2000-06-27 21:28:10"/>
+		<rom name="LEVELS.DAT" size="43519" crc="84c19f64" md5="0a768f3fbadafe27c39c0d61ace6685e" sha1="534b4eadc7c480cbca00a7b2c0c0d8a970cafb2c" date="2000-06-21 16:26:56"/>
+		<rom name="MAPED.EXE" size="338944" crc="9a0e4c59" md5="ff99f131988045b50500b3ab14df03c4" sha1="08285f8472ab76c2f8f92a5a1bee38f38c3b3704" date="2000-06-27 21:24:22"/>
+		<rom name="MAPED.TXT" size="6231" crc="4d7e91ed" md5="d30ad57a2dd2f4ee79dedca5fc11f1de" sha1="8f9d5d48384a6073a4af9db34d6f4ebd10c475ef" date="2000-06-02 12:27:34"/>
+		<rom name="MAPS/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="2000-06-27 21:46:14"/>
+		<rom name="MAPS/EXAMPLE.MAP" size="12943" crc="f758a9e6" md5="7b419e3638045277f277be19e87bf20f" sha1="f60c3dd56c91d24a9cd3be424415a8418c4b009a" date="2000-06-02 13:12:56"/>
+		<rom name="MISC.DAT" size="234584" crc="13c3fb25" md5="6b249e99c1bce29dd602aad87ad93a52" sha1="43836f2e341b4747d3b5d16f3647ac4e5dd91996" date="2000-06-02 13:15:50"/>
+		<rom name="README.TXT" size="8333" crc="923923d0" md5="2e995702401b4d601b825b50b5a5abce" sha1="e0c5a608f5ab7a7975196baf6ddd3b430552e6d5" date="2000-06-27 21:46:10"/>
+		<rom name="SPRITES.DAT" size="16555" crc="dcc2b27f" md5="88cae2db7cde87ac123a36977c6fe974" sha1="0b2cac4d43f146c392f3ffc5e18c8636d682d87f" date="2000-03-13 22:29:26"/>
+		<rom name="TILES.DAT" size="16842" crc="e344e499" md5="63be0e3e2f6444c6a1f8f14b1a54ab95" sha1="0c74a0b63d36559f401298af705159346f61687c" date="2000-03-13 22:29:40"/>
+	</game>
 	<game name="Little Fighter (1997) (Marti Wong).dosz">
 		<description>Little Fighter</description>
 		<year>1997</year>
