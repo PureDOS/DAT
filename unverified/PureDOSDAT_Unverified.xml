@@ -62664,6 +62664,155 @@
 		<rom name="WTR2S.PAC" size="8491" crc="3e4df6c2" md5="89bf919e26a72d98fac2d864d777217d" sha1="55c2f7b8b000b3382fb3849e8de7e24211804210" date="1989-08-28 15:36:42"/>
 		<rom name="WTRFX1S.PAC" size="11042" crc="2753ddd1" md5="ffe953339a5599737ad1a7474b28cec0" sha1="2f3c753f44595f13255e7d3b249e9cddce139a9f" date="1989-05-25 17:48:08"/>
 	</game>
+	<game name="Theme Park (1994) (Electronic Arts).dosz">
+		<description>Theme Park</description>
+		<year>1994</year>
+		<developer>Electronic Arts</developer>
+		<comment>
+			Installed from the 1996 USA CD-ROM rerelease.
+			After installation, copy the \GAME and \CONFIG folders and the file SETUP.BAT from the CD to the install directory.
+			DoDAT can build this directly from the disc image or the GOG release.
+		</comment>
+		<comment_dosc>Auto start, mouse fix patch, language options</comment_dosc>
+		<rom name="CONFIG/DATA/INPAL.DAT" size="722" crc="beae1a8d" md5="fe3790837295bbe21d911570db806d2b" sha1="6044c8709384a290c1c841667fb8e4585e5e4958" date="1994-03-30 05:56:48"/>
+		<rom name="CONFIG/DATA/INTIT.DAT" size="9584" crc="6f632c17" md5="e9c06370dd4145920eaa4cf4d7dd8376" sha1="16f7883a4b063760bececd35e7b008e6443c8238" date="1994-05-16 13:43:04"/>
+		<rom name="CONFIG/DATA/MFONT-0.DAT" size="12472" crc="d9dc4ef1" md5="897d856badd488444ea433d14e3b53d2" sha1="5a73f47212bc5052cc2583f3ea3bb05792d20807" date="1994-06-02 15:02:48"/>
+		<rom name="CONFIG/DATA/MFONT-0.TAB" size="630" crc="7e62fb20" md5="e02001489a8b886b1f25173ba431d257" sha1="bad101d2de38d75f8560b2ccb5b2a3666a2183fd" date="1994-06-02 15:02:48"/>
+		<rom name="CONFIG/DATA/MMAP-0.DAT" size="64000" crc="906c2a3d" md5="d1729b4fb66e319b02c04b0d1ef12169" sha1="ae1e86c45f9676ed24138752f90b15bef728ce84" date="1994-06-03 15:24:00"/>
+		<rom name="CONFIG/DATA/MUS.DAT" size="2800" crc="a18ca996" md5="292d072493488d6b2a6e128591c514b7" sha1="de58157a7000f032d6e83036381ab97efd66f513" date="1994-03-30 05:56:06"/>
+		<rom name="CONFIG/DATA/MUS.TAB" size="262" crc="039a63e2" md5="92d9f92609ff0f7b8aaaf5c79302242d" sha1="109e1bf16fa247fa1711be9932277df47127d570" date="1994-03-30 05:56:08"/>
+		<rom name="CONFIG/DATA/MUSELE.ANI" size="169" crc="880bcc2f" md5="5719ac9e3698ad1bb065b353ceab6a29" sha1="89fc8793d1ad21915c9ebd7016bba70bb12db905" date="1994-03-30 05:56:08"/>
+		<rom name="CONFIG/DATA/MUSFRA.ANI" size="334" crc="243714b1" md5="f1ee44fa6746d5259ae7831a1568e101" sha1="8ed73d7627e0ac94d20d7c6efa4b9a1887fc2d1b" date="1994-03-30 05:56:06"/>
+		<rom name="CONFIG/DATA/MUSSTA.ANI" size="10" crc="90852ba2" md5="7f93b325e31d018ac4d1dc4e18f90ca0" sha1="7f350eca3178a02d974094d6cfa62f5945eabd56" date="1994-01-20 11:19:28"/>
+		<rom name="CONFIG/DOS4GW.EXE" size="265396" crc="5cc34b0f" md5="006211ca60fa3d4b38a9a8da2ade1056" sha1="c489f83dc15a9ffc3c502707da40e581ec79bfe6" date="1994-05-31 17:00:32"/>
+		<rom name="CONFIG/MAIN.EXE" size="90758" crc="64c3e21b" md5="355c483738ffcebac63c2c9f78230d0c" sha1="47c3834f0f73e82f42f1648912c0d8d94b57d821" date="1994-06-14 08:02:00">
+			<patch data="UEFUQ0gBJRsABUBjZCBcRU9G" size="90758" crc="2c7b7885" md5="1b1a819c7b6d29b93f7c1a3d1516a340" sha1="c3b3c2e45d3008a9895aba26f438981dc01d9d03"/>
+		</rom>
+		<rom name="DATA/HPANEL-0.DAT" size="96988" crc="b53bca89" md5="c3d9035d703f59ec01f6832baa6ca3aa" sha1="53d419cb574804d54ddac4637a4fe1ba771c1302" date="1994-06-03 15:25:04"/>
+		<rom name="DATA/HPANEL-0.TAB" size="504" crc="ea84f680" md5="9ef8ee7f07353aef2f03d5d8f17d8614" sha1="7286137d1e39d71b5d790eb6ec660556ab5c5e01" date="1994-06-03 15:25:04"/>
+		<rom name="DATA/MAWAR0-0.DAT" size="64000" crc="2f7d7c58" md5="de87a93ef3251e696ebf1af85e44ce3c" sha1="9bfc622038a9b120b154c075df899931f205e0cc" date="1994-06-03 15:24:14"/>
+		<rom name="DATA/MAWAR1-0.DAT" size="64000" crc="44fb84c3" md5="99e75c270e4ab03882bb2d64081e7fbb" sha1="aa94e9dcc9fa067e91b78ff727956749b90f0623" date="1994-06-03 15:24:14"/>
+		<rom name="DATA/MAWPAL-0.DAT" size="768" crc="4997ef54" md5="447fc20471245010ea274f106b1af28c" sha1="e093a64326e6a77ece0ed533cfdd5eb344e73ae8" date="1994-06-03 15:24:14"/>
+		<rom name="DATA/MBLK-0.DAT" size="104623" crc="7e898e12" md5="89f3514403ff04594b6a331fc275affd" sha1="5a4fa55d363cfc67ff3810dd112968fd02bcc022" date="1994-06-03 15:25:02"/>
+		<rom name="DATA/MBLK-0.TAB" size="1464" crc="4da27c09" md5="7c5af9d4f5053588632491f74a051b04" sha1="93593a27393eb663b034eea953467851feb6c93f" date="1994-06-03 15:25:02"/>
+		<rom name="DATA/MCUP-0.DAT" size="23781" crc="39817637" md5="d725f662bb62467fad5a32220508c61d" sha1="b8ba2f6c240654862dd175992b1b4b2e96958c82" date="1994-06-03 15:24:12"/>
+		<rom name="DATA/MCUP-0.TAB" size="168" crc="5d1d6df8" md5="deb5ec71a8f138ce048df165ec12af08" sha1="8d79b19f74f4fcadb72d63b70e57cce8d7894a59" date="1994-06-03 15:24:12"/>
+		<rom name="DATA/MHAND-0.DAT" size="119573" crc="2bcd5540" md5="3c6a62ce4a9d9a77a3b3295a210c9d13" sha1="765678379141bb425d2137453e87f89d34772af5" date="1994-06-03 15:24:12"/>
+		<rom name="DATA/MHAND-0.TAB" size="360" crc="032102fc" md5="19dd2e0d917546a81e52f21dd7a0d201" sha1="4ae344b43baa47ad5a12a3bd461a51b43b586215" date="1994-06-03 15:24:12"/>
+		<rom name="DATA/MMAP-0.DAT" size="64000" crc="906c2a3d" md5="d1729b4fb66e319b02c04b0d1ef12169" sha1="ae1e86c45f9676ed24138752f90b15bef728ce84" date="1994-06-03 15:24:00"/>
+		<rom name="DATA/MMENU-0.DAT" size="64000" crc="7018ef52" md5="9554559ae70751fcb53a2498134253a6" sha1="10d0aaf296440f8548c5a2710b6f924b9cdc2184" date="1994-06-03 15:24:08"/>
+		<rom name="DATA/MMENU-1.DAT" size="64000" crc="49d6b4cf" md5="da8f284e18a98d27e83bd17539e37d6a" sha1="349341edac0bf2f7a66ff0ec4f3980404f527c19" date="1994-06-03 15:24:08"/>
+		<rom name="DATA/MNEG-0.DAT" size="64000" crc="cd1ef435" md5="dd52bd09f4e858abeb4f2961f4d59bf9" sha1="066239e0b845b1ded6a731d454b28852043ce1b6" date="1994-06-03 15:24:10"/>
+		<rom name="DATA/MNGPAL-0.DAT" size="768" crc="e1bab599" md5="dedf43bd426fdedf94630b7cdb81b90d" sha1="a69c73140b168c829ac232c40ecd2076150d4e98" date="1994-06-03 15:24:10"/>
+		<rom name="DATA/MPALETTE.DAT" size="768" crc="55a0e026" md5="945e39f7ecec282c6ea4e1ff085025dd" sha1="68ba3051fde9995ed77a34287510b3ceb8933680" date="1994-06-03 15:25:16"/>
+		<rom name="DATA/MPANEL-0.DAT" size="26522" crc="885ad553" md5="761e32e8cd84833e52cb7baa0d2923e1" sha1="a8ea909e5e5a5d95de8be036947bc71742849d8d" date="1994-06-03 15:25:02"/>
+		<rom name="DATA/MPANEL-0.TAB" size="504" crc="52b9306d" md5="fd3024307d2adf04ccfb3428adac8611" sha1="f91d0641e634a9788939aab76c93a1c9f8229495" date="1994-06-03 15:25:02"/>
+		<rom name="DATA/MRES-0.DAT" size="64000" crc="7110b69d" md5="eb21cb37941c777a920c5aff4885d682" sha1="db26371cb6756ed2180aa4eab5882d27c4773da5" date="1994-06-03 15:24:06"/>
+		<rom name="DATA/MRSPAL-0.DAT" size="768" crc="1d066fec" md5="0d2d31810df61a97e3e91328b904615f" sha1="143a1dcff91a36284bf127082cb09cf92c41d31d" date="1994-06-03 15:24:06"/>
+		<rom name="DATA/MRSSPR-0.DAT" size="8441" crc="068cae2e" md5="193538057d9cc03360bb44387efa34c2" sha1="bc49b26c9d54e8968fb61b05bc6aff81212d3620" date="1994-06-03 15:24:06"/>
+		<rom name="DATA/MRSSPR-0.TAB" size="156" crc="2655212b" md5="80a29d955c7c55eee81ba856490e25be" sha1="40bc7275509d6451703d6c9ede0c2c4fcc7a96a4" date="1994-06-03 15:24:06"/>
+		<rom name="DATA/MSHARE-0.DAT" size="64000" crc="bf2ec364" md5="94b95a9fa8c0d97285d38b6916c5f1ce" sha1="191d42dd71a182fb05bc55633837656cfb9f3095" date="1994-06-03 15:24:14"/>
+		<rom name="DATA/MSPR-0.DAT" size="989499" crc="f28532e4" md5="eb173c362d303d0dc829a84c62330e06" sha1="9dfdfdc9d53f3c1a6567cc654f451aadc290972a" date="1994-06-03 16:23:20"/>
+		<rom name="DATA/MSPR-0.TAB" size="19806" crc="ee4a6059" md5="075ffca79ef3d26bc43773296cd711c5" sha1="9ad8ee8b1f330cee9e9779e24d3e3a24d63518f1" date="1994-06-03 16:23:20"/>
+		<rom name="DATA/MSTAP-0.DAT" size="768" crc="944f94e2" md5="f80e3640dddb2dfa941ec8d7d300a8aa" sha1="7b12ad32ab5fe41f7d276d23d629002b5df92811" date="1994-06-03 15:24:06"/>
+		<rom name="DATA/MSTATE-0.DAT" size="64000" crc="3797d1b2" md5="b3b9e05c80b28cb3cfc1e0d0665b0f0c" sha1="5417a7463f65f15ab992a69d5d28e91c78533fc2" date="1994-06-11 14:38:54"/>
+		<rom name="DATA/MSTOCK-0.DAT" size="64000" crc="9508cb3d" md5="f094e431a58162515a010adb5dad88a1" sha1="bdb6e673851a2da0f1e51c2a2ab54e10354969fd" date="1994-06-03 15:24:10"/>
+		<rom name="DATA/MSTPAL-0.DAT" size="768" crc="7e61e3c8" md5="4ebe34a0b66a7855dfd3aa535b4ee994" sha1="d490cae13bd47b387d654582c9ae96287b22ea78" date="1994-06-03 15:24:10"/>
+		<rom name="DATA/MSTSPR-0.DAT" size="7411" crc="6403b3de" md5="316bb837c3be90c6df516f4b7512c492" sha1="3d319e6c80db19479e6e4dbe86775e67530f72d0" date="1994-06-03 15:24:10"/>
+		<rom name="DATA/MSTSPR-0.TAB" size="180" crc="c5dbbd12" md5="28d9d21ea5bfe76474a46d7d047baecf" sha1="936e089801168b9942d528193febc217077cbc75" date="1994-06-03 15:24:10"/>
+		<rom name="GAME/DATA/BUSPAL.DAT" size="768" crc="78e35d51" md5="359bd677ad9f85bd9e0d49b075ab6c52" sha1="f422e7dacfc57786b7e3d60763687f959a1a7f10" date="1994-05-14 14:03:30"/>
+		<rom name="GAME/DATA/BUSTED.ANM" size="112582" crc="1e9b27fc" md5="c9c3a85cb0accb5259043bd6a4c4b593" sha1="a2fd01e55c6781780dc71aa897679ce7ebc972f5" date="1994-05-14 14:03:26"/>
+		<rom name="GAME/DATA/BUSTED.DAT" size="64033" crc="ec26a6d6" md5="df958486e7a2c1055a6ed43a7565dfc4" sha1="78d7c071cc558ceed2c3d902db83dac80c9a69b3" date="1994-05-14 14:03:26"/>
+		<rom name="GAME/DATA/DRUM.BNK" size="5404" crc="be74933b" md5="31778728525b1a14cc6cc77a01d53ff9" sha1="7b76b50cd5be3ad91c5b5c9f5cbff29693d5e104" date="1994-04-20 07:12:14"/>
+		<rom name="GAME/DATA/INST.BNK" size="5404" crc="62cb2b70" md5="b3e651e5acf9138783faef880cefefa4" sha1="f772c2e158a6988ca44248e1b59a580cc91bde04" date="1994-04-20 07:12:14"/>
+		<rom name="GAME/DATA/INTRO.DAT" size="16666528" crc="d6d42f41" md5="831fab599e5f0ef3f169d02e287cd8ec" sha1="7569fbdedce1edc3b95ff601e05988ab3f0ab3d2" date="1994-04-25 10:11:34"/>
+		<rom name="GAME/DATA/LANG0-0.DAT" size="30912" crc="23e52eb4" md5="98ab0f16cb419a574e4757ea144b116f" sha1="ffa13d697bfb7a63d50f5cc618d53e84a0c287a2" date="1994-06-17 14:34:00"/>
+		<rom name="GAME/DATA/LANG1-0.DAT" size="36592" crc="37267eab" md5="ecca5b9307d7546440cec7110811a348" sha1="1cebc0e68ca50361b649bf2fffb604edc334d37c" date="1994-06-13 12:07:54"/>
+		<rom name="GAME/DATA/LANG2-0.DAT" size="30531" crc="143f572a" md5="9c21565cb3693307c8a865eba578ef9e" sha1="2bba03313106bfa25e9e041a716c9dcee83a81eb" date="1994-06-13 12:08:18"/>
+		<rom name="GAME/DATA/LANG3-0.DAT" size="33895" crc="58499673" md5="de025be97e4773cee25806da08ba10be" sha1="2edb30b06fe37710d947f26ed2a27289183e2880" date="1994-06-14 05:54:06"/>
+		<rom name="GAME/DATA/LANG4-0.DAT" size="35245" crc="7be2b276" md5="73dde7042ceaaca49b7ec7d787ee3ac3" sha1="b07fb7779e9b5419d4b9feeb314a3ee0cd34aceb" date="1994-06-13 12:08:10"/>
+		<rom name="GAME/DATA/MAUCT-0.DAT" size="64000" crc="9740b665" md5="6cbc1ba247810f15b5d992e32368becd" sha1="cbdbb1f19055376e7f45c15e6e887556675c8817" date="1994-06-03 15:24:08"/>
+		<rom name="GAME/DATA/MAUSPR-0.DAT" size="21842" crc="bf21edc3" md5="7cf4c9d699a1863b9d11a00cd1d09732" sha1="1afefad60912bab2a3447ae7ecbc7f98d6cf2be6" date="1994-06-03 15:24:10"/>
+		<rom name="GAME/DATA/MAUSPR-0.TAB" size="102" crc="2ea9718e" md5="d27f8d97ad10d87f02d2d8c3f2fd17af" sha1="5469295833d4145a04a4c68aca4200d8d0bbff6c" date="1994-06-03 15:24:10"/>
+		<rom name="GAME/DATA/MDEDIT-0.ANI" size="246187" crc="8c4ca9c3" md5="1d7004994cb43cf50f6121100062cd25" sha1="48994c2c8127532868c85f54c7cd8751ba31e1ae" date="1994-04-18 08:24:28"/>
+		<rom name="GAME/DATA/MDELE-0.ANI" size="19580" crc="5f4d1560" md5="9cd681b85ddcee220fc58fd91b9118cf" sha1="d91e9a31c9b4168daaa5550e3c17cabe2d02c5f1" date="1994-04-18 08:24:34"/>
+		<rom name="GAME/DATA/MDFRA-0.ANI" size="45640" crc="56b32e83" md5="763cdb1af0ae9766425615826f612d57" sha1="d287d2c1920093530759bbe27dff5aba376fcdd0" date="1994-04-18 08:24:34"/>
+		<rom name="GAME/DATA/MDSTA-0.ANI" size="1372" crc="34838116" md5="f3cca2d470736725a922893ec878340c" sha1="7e3e891569eab76929a8e61f115c6045fe90f19d" date="1994-04-18 08:24:34"/>
+		<rom name="GAME/DATA/MEDIT-0.ANI" size="246187" crc="90456c1d" md5="df2ed280376b1ba071a0e6e753043ecb" sha1="5d7620c37de9c76e6cfeed30c08c96dbedbf1273" date="1994-06-03 16:22:04"/>
+		<rom name="GAME/DATA/MELE-0.ANI" size="74120" crc="91b59172" md5="103ca16d81b1ad8c1a1813b8d57ccfdf" sha1="3cd32639e275d03203469a0c8b873e283b7928e7" date="1994-06-03 16:22:12"/>
+		<rom name="GAME/DATA/MFONT-0.DAT" size="11826" crc="c34d9de1" md5="741580e04071c5edb9f609421de4e2a3" sha1="6bb08404001bbf600c8f3404e842b0303e187e15" date="1994-06-03 15:24:58"/>
+		<rom name="GAME/DATA/MFONT-0.TAB" size="630" crc="f8e25bfc" md5="9366f550bafba3ee5fe724cb3dda8336" sha1="9cf2a65bae891dc4c7e3899e40467440c9e42d86" date="1994-06-03 15:24:58"/>
+		<rom name="GAME/DATA/MFRA-0.ANI" size="45640" crc="104c967f" md5="a90f4e6abe0a13a77fd75d87aa4a4c5a" sha1="158ea2cf7ff2b1be6d59f47788e069c75e7756f9" date="1994-06-03 16:22:12"/>
+		<rom name="GAME/DATA/MGLOBE-0.DAT" size="64000" crc="2419c2bb" md5="4aac151e9b694268d8731fc6bf4b586e" sha1="1384abfee7b89e1d1daaae118afe73fa624e0038" date="1994-06-03 15:24:08"/>
+		<rom name="GAME/DATA/MGLPAL-0.DAT" size="768" crc="275083ec" md5="b3b5e70a63ff3712d8bbc99a8c34e30b" sha1="fb55fa8933599a2fcdf8b33fb8a5152da0bf0da9" date="1994-06-03 15:24:08"/>
+		<rom name="GAME/DATA/MIDLAND.DAT" size="64000" crc="28505529" md5="e604d51d816b2475addb8c4f31885b21" sha1="ef2868258e24a63ed59be64a65d0dab6030a4f84" date="1994-03-04 07:09:26"/>
+		<rom name="GAME/DATA/MPLAY-0.DAT" size="4999" crc="d3a3b3bf" md5="8acf1519adfb6f48ea2818af9b3c14f5" sha1="f0b669ee55f9ffe22e112550228b4e601996b88a" date="1994-06-03 15:24:08"/>
+		<rom name="GAME/DATA/MPLAY-0.TAB" size="66" crc="9a7109b5" md5="721b4f0ef881666e60e98c50a2b47e2d" sha1="8e4f3a8d4db3586403f92db50668933546fb4ebd" date="1994-06-03 15:24:08"/>
+		<rom name="GAME/DATA/MPOINTER.DAT" size="3421" crc="fb1d8aaa" md5="485c77cabbc317c6f32326963cbc5eab" sha1="0ed0b1f1e1c04ca0bf58068ca5607f8d97df54c1" date="1994-06-03 15:25:06"/>
+		<rom name="GAME/DATA/MPOINTER.TAB" size="126" crc="979936ca" md5="ab32b3ad92eb8a74113c6f36e2a6749c" sha1="9d7e0bdc40a80d21819eae57ac639ab611237792" date="1994-06-03 15:25:06"/>
+		<rom name="GAME/DATA/MREQ-0.DAT" size="27149" crc="c44a2f8e" md5="330b72eec01741c8c560960334bcbfee" sha1="6481c0ced6a31098163c69754ff7bc48951fe85c" date="1994-06-03 15:25:14"/>
+		<rom name="GAME/DATA/MREQ-0.INF" size="8" crc="cc81221c" md5="6775375bd4281eafd1c10315a3a1cbfd" sha1="a04d83f7d920ed0649482ea850e45a833532308a" date="1994-06-03 15:25:14"/>
+		<rom name="GAME/DATA/MREQ-0.TAB" size="1554" crc="9363d6fa" md5="77e14723d6ac8fff8874db1fd52d5972" sha1="085de5a254f18b6844375c2bbbd50484405cd711" date="1994-06-03 15:25:14"/>
+		<rom name="GAME/DATA/MSELE-0.ANI" size="74120" crc="fdb0f775" md5="ed928295769d517c4a0c18d01939ff74" sha1="c9ae5e92a388af672daa3ffb432c60977a8e9625" date="1994-06-02 05:48:56"/>
+		<rom name="GAME/DATA/MSPR-0.INF" size="112" crc="354ebe71" md5="d8f86bbc271a706bcb4090d40d098909" sha1="d8bd449f6e37436b45ad9d3e5e8748b9b47c2dcb" date="1994-06-03 15:25:14"/>
+		<rom name="GAME/DATA/MSTA-0.ANI" size="1388" crc="a24ef52f" md5="fd366b79f646c7c149d8b99ca2ca1091" sha1="742b1ca930e3550372d9af087c52fd8d8f445293" date="1994-06-03 16:22:12"/>
+		<rom name="GAME/DATA/MSTAPAL-.DAT" size="131920" crc="d6417287" md5="f281921973899d72344b9d4f9e9e1674" sha1="f22450921b8559d0bb1188d125bfac66c8b4c9a8" date="1994-06-03 10:57:16"/>
+		<rom name="GAME/DATA/MUSIC0-0.DAT" size="107424" crc="d5dc3457" md5="27b6990902670b3432a443d1a333b7a9" sha1="d83200561c5a1e19845a37edeedf1d797981a837" date="1994-06-10 11:31:38"/>
+		<rom name="GAME/DATA/MUSIC0-0.TAB" size="736" crc="4c15af75" md5="53aa90b2d9b5acd25a361ccfd7eb98a1" sha1="26803b8d2d05093d1bb3c7b72eda5f00a61e8978" date="1994-06-10 11:31:38"/>
+		<rom name="GAME/DATA/MUSIC0-1.DAT" size="103888" crc="43ac1983" md5="ec363c4b1300044119aeec129b0eb22e" sha1="76733506faf793a3e514612a0ae24896db1adf1d" date="1994-06-10 11:31:48"/>
+		<rom name="GAME/DATA/MUSIC0-1.TAB" size="736" crc="0a595cfb" md5="476988450d1e986f036a9eb09f49ecfd" sha1="9164348f68f440e04ada04c5bf1895e203fbd512" date="1994-06-10 11:31:48"/>
+		<rom name="GAME/DATA/MUSIC0-2.DAT" size="108976" crc="0d5db53a" md5="bb32d240c63fe68e12226d1bab6e24c2" sha1="3f71427123422ae5d221341806eef17aa5e77b04" date="1994-06-10 10:49:38"/>
+		<rom name="GAME/DATA/MUSIC0-2.TAB" size="736" crc="a4f1c79d" md5="a6e2cf57a6d655096ae25c10673de597" sha1="cf7c0631a2a69fc789c641041718bf51718fae23" date="1994-06-10 10:49:38"/>
+		<rom name="GAME/DATA/MUSIC1-0.DAT" size="26128" crc="c89a80f4" md5="42379d2d9a59d42ba30ab36d422d2bff" sha1="226b174c56cb207c2aa5dad16fec9a3c7980e8cd" date="1994-04-15 08:41:22"/>
+		<rom name="GAME/DATA/MUSIC1-0.TAB" size="192" crc="37fd83c6" md5="514a4942dd594291038d5d2b1c16493d" sha1="f448fda6ad0c00a7aa1883ad7dd0a83bd0a747a0" date="1994-04-15 08:41:22"/>
+		<rom name="GAME/DATA/MUSIC1-1.DAT" size="25760" crc="825ea131" md5="294f14384e010695f62e53997cd3d292" sha1="a6d1aa24ace8578166e45fbe2305f1d7baca88b7" date="1994-04-11 07:57:04"/>
+		<rom name="GAME/DATA/MUSIC1-1.TAB" size="192" crc="c7b26be1" md5="9a1732ba2681e6233dc137efbf6538c1" sha1="cc39f118aa6237af6e803e47f2ca2d49b0c81e77" date="1994-04-11 07:57:04"/>
+		<rom name="GAME/DATA/MUSIC1-2.DAT" size="25536" crc="1011cda4" md5="8fb7815d58f5dc8fce2848f09dc333a2" sha1="29228455d8c41c2191f0f7767df6f0dcc91c8769" date="1994-04-18 09:05:32"/>
+		<rom name="GAME/DATA/MUSIC1-2.TAB" size="192" crc="40d50161" md5="14ea57c0331fa3efa14ce2599a9b56cb" sha1="589f16690fbe356da17c2866172c23f05d238c30" date="1994-04-18 09:05:32"/>
+		<rom name="GAME/DATA/RIDEANI.000" size="6782968" crc="d6ad55d0" md5="bc07710cbfcf440c83a515c38261ec0f" sha1="0b1497c0b1e456383d952095db4d4cf0ccc4925b" date="1994-06-10 14:33:02"/>
+		<rom name="GAME/DATA/RIDEANI.002" size="7429352" crc="b793c756" md5="61319e4fba8101d0d8e173bf13869d42" sha1="5460774d219d53b70cc149996521512cd18abb8e" date="1994-06-10 15:21:24"/>
+		<rom name="GAME/DATA/RIDEANI.003" size="2512644" crc="3c073023" md5="a64bdca25fdd95d38df880590e301f32" sha1="d3aca57a5daee13cda1e5c67b483cbb77593ae36" date="1994-06-10 14:47:16"/>
+		<rom name="GAME/DATA/RIDEANI.004" size="18779510" crc="ae1c9abe" md5="fe0dd8e57034ef3a437f34fa8474ab70" sha1="ee6a4e15dee700124624d79c3eeab5db9b0cfbd8" date="1994-06-11 09:46:06"/>
+		<rom name="GAME/DATA/RIDEANI.006" size="10788640" crc="a09fc09b" md5="25bb1ae7ef73573d7b996f3853f2658d" sha1="118d21f6542145517ca38528a5bebdc2ba01ed81" date="1994-06-10 15:39:36"/>
+		<rom name="GAME/DATA/RIDEANI.007" size="8592740" crc="d0bb2ff9" md5="a61fd4f5af5a8259de5baa33177e8156" sha1="7ff657f40f68bb0ef6ecc79c7fcedee34189cb6e" date="1994-06-10 15:46:36"/>
+		<rom name="GAME/DATA/RIDEANI.008" size="10706944" crc="a22b79c6" md5="60bfeda9200d697ba8571d5b7f276558" sha1="f7edba9d5664771a027bcc6df76a616a1563350b" date="1994-06-10 15:25:28"/>
+		<rom name="GAME/DATA/RIDEANI.009" size="6994068" crc="641b7779" md5="4fbd2b72a36a134330e79cd7adc1189a" sha1="8c0b9e39bb2e5172af8dade22225048667ec5269" date="1994-06-11 09:16:10"/>
+		<rom name="GAME/DATA/RIDEANI.012" size="5836494" crc="47eb65e1" md5="98257c79302e14cbfeff0c8b1be4ea76" sha1="275b8a3567f0b57fe422ea0961d209e51c4b685a" date="1994-06-10 15:47:56"/>
+		<rom name="GAME/DATA/RIDEANI.013" size="2771272" crc="be073db6" md5="93ec40a42b23d38b873ce41e90c22146" sha1="dacab88d0594064c37bd053bf6e3cf743d29ce5a" date="1994-06-10 13:23:50"/>
+		<rom name="GAME/DATA/RIDEANI.014" size="12683342" crc="8c4d0cfa" md5="be24525fd9932afe6785bdf56ea2a2a7" sha1="03fa40c24dab7dfc7a1eafaca4c256a7864ebba9" date="1994-06-10 14:35:10"/>
+		<rom name="GAME/DATA/RIDEANI.019" size="11853398" crc="f3be4b0a" md5="b8a59ebd8c59dbc6be1b5b19e18d7970" sha1="6c163082dafa5eba0220a76325d6578d36bfb452" date="1994-06-10 15:44:20"/>
+		<rom name="GAME/DATA/RIDEANI.021" size="10737348" crc="4f1f653d" md5="96035412803783cf0656438f3dd43456" sha1="b514d3ce47a8ff34f748758361c825c5c4480bec" date="1994-06-10 15:42:00"/>
+		<rom name="GAME/DATA/RIDEANI.026" size="987204" crc="f09a9742" md5="7209566524bc019cf63dabf495392f5e" sha1="5ff126327330b0806cffaa71c49e1dead29111c3" date="1994-06-11 09:43:48"/>
+		<rom name="GAME/DATA/RIDEANI.028" size="9347584" crc="af12699e" md5="fe6491232adf9f501397ff25d6e9357c" sha1="36837df8f68f23e1958470673d51b7784f8e2eb4" date="1994-06-10 13:25:16"/>
+		<rom name="GAME/DATA/SNDS0-0.DAT" size="625472" crc="0eacb3a6" md5="de3563d7e28d63c4c3e6362d31489246" sha1="65237e807656fad6c7f0d41b3868c693ffeaaac0" date="1994-05-23 07:17:28"/>
+		<rom name="GAME/DATA/SNDS0-0.TAB" size="1568" crc="bb4fc71c" md5="8b4cbe1289860c039edae80eb3b46746" sha1="e7124fabc1dd0e7ab6cf3e112309cf6bdfa39d8f" date="1994-05-23 07:17:28"/>
+		<rom name="GAME/DATA/SNDS0-1.DAT" size="1282560" crc="2e9e7210" md5="6d3a02ac5afc61bdc715822baeae1a81" sha1="2d65c2ede4f494cf32edc85235fd28ce083df676" date="1994-05-23 07:16:54"/>
+		<rom name="GAME/DATA/SNDS0-1.TAB" size="1568" crc="fc9af140" md5="0b35ac03c5aa4bf533ac229fcc3f17fc" sha1="eeb18417f6285c315eb5ee65d4494d7097df4d2d" date="1994-05-23 07:16:54"/>
+		<rom name="GAME/DATA/SNDS0-2.DAT" size="5056960" crc="10c670b7" md5="203e51733ce0199d1f9dc97c0d98ad89" sha1="25c13cbf3066f41a038679ae80fb326ee60508fb" date="1994-05-23 07:16:08"/>
+		<rom name="GAME/DATA/SNDS0-2.TAB" size="1568" crc="86727808" md5="6bcb888cebd68d0f577dcf1f1d80d752" sha1="0056cbe1418e77cb4fdb786454a6027bce70ae21" date="1994-05-23 07:16:08"/>
+		<rom name="GAME/DATA/SNDS1-0.DAT" size="622624" crc="0f380ddc" md5="642422f5ac39e44e99cde1efaa8b8138" sha1="b3f0bdfabfab5fbe31d9991de409fd06d0dd62c5" date="1994-05-23 07:17:56"/>
+		<rom name="GAME/DATA/SNDS1-0.TAB" size="1312" crc="6df81061" md5="ea72d56df0aa71b46244d50ec92cc7b4" sha1="18a348bec7cff30cf08b924cfc02d2a016173ff5" date="1994-05-23 07:17:56"/>
+		<rom name="GAME/DATA/SNDS1-1.DAT" size="1276560" crc="1c9f3fc5" md5="65c5179ed23becbc2575b4e661a1445d" sha1="a6336aebed0fca7be1881d87d3e9ef287a311847" date="1994-05-23 07:17:06"/>
+		<rom name="GAME/DATA/SNDS1-1.TAB" size="1312" crc="8a7b4b3a" md5="c6274cef4cfdb752daca0902ff0e9154" sha1="cb40c8758d7057d19fcdffc6e02a0f7b0a8d98ce" date="1994-05-23 07:17:06"/>
+		<rom name="GAME/DATA/SNDS1-2.DAT" size="5031488" crc="a94c1243" md5="6950c9d5758a935ec44c280f6518911f" sha1="f39a0654ce9ee7e420ef6c792527900945e2d937" date="1994-05-23 07:16:34"/>
+		<rom name="GAME/DATA/SNDS1-2.TAB" size="1312" crc="ef3297c4" md5="61e9a22879790810a798ff43f33c6c4f" sha1="3eb74ccb5723406d3f904f7157f30babb1930019" date="1994-05-23 07:16:34"/>
+		<rom name="GAME/DATA/TAKOVER.ANM" size="200996" crc="701cd564" md5="bf5bd075f232fbe1f6b747930598bd63" sha1="b5d4356891733e323c45c8797507cd29ee983eb7" date="1994-05-14 14:03:28"/>
+		<rom name="GAME/DATA/TAKOVER.DAT" size="64034" crc="398164a3" md5="6aea36c8f4e8102ec27bc9a8a8076140" sha1="4d5f9df9ff91634a303ed684434f23aa28dac25c" date="1994-05-14 14:03:28"/>
+		<rom name="GAME/DATA/TAKPAL.DAT" size="768" crc="495ad2e6" md5="cd10329881f59492454e656acd612235" sha1="52af6c75c1cfa82ff464176f9afe99fcbc9dc738" date="1994-05-14 14:03:32"/>
+		<rom name="GAME/DATA/WINGAME.DAT" size="2225274" crc="24d3c975" md5="b15f7e574734270cdf35118a6c4a6d27" sha1="8c12021e13a0ce5119a2ae2b10d7654645c6c940" date="1994-06-10 10:11:18"/>
+		<rom name="GAME/DOS4GW.EXE" size="265396" crc="5cc34b0f" md5="006211ca60fa3d4b38a9a8da2ade1056" sha1="c489f83dc15a9ffc3c502707da40e581ec79bfe6" date="1994-05-31 17:00:32"/>
+		<rom name="GAME/HMIDET.386" size="42061" crc="531a76ad" md5="49f310ee01711b26903e4b09116900b4" sha1="afc0adda469aba454de993b5d77c1e23d1a015a4" date="1994-06-01 07:27:16"/>
+		<rom name="GAME/HMIDRV.386" size="186165" crc="741a64aa" md5="430290ad07123d85f2767d627fe06f2b" sha1="105e58ff3b86face5e78c8f4d6043cd4b0386118" date="1994-06-01 07:18:02"/>
+		<rom name="GAME/HMIMDRV.386" size="2617" crc="bb228f2b" md5="b29ba128ac71a5c97e44122e26977a9a" sha1="c9644ce4b18afc495e63960b0c6149ac071bba72" date="1994-06-02 09:21:18"/>
+		<rom name="GAME/INTRO.EXE" size="179303" crc="36d893a7" md5="73ee278d0952296229c6ec15bf1193a1" sha1="fdb4076efa432ae572be1968a663d2355f9b85c6" date="1994-06-11 14:35:02"/>
+		<rom name="GAME/MAIN.EXE" size="841223" crc="23dbfa96" md5="af31054f601bc54c5b515bf2713b4ae3" sha1="3d8354ef2c6f1cb2bd0d66163ea1cbe103b1c373" date="1994-06-14 09:58:14">
+			<patch data="UEFUQ0gJloAAAU0Jnf8AIoM9kOUCAAB0CYM9ZOUCAAB1AusJgz1U5QIAAHUF6bEAAABFT0Y=" size="841223" crc="3881e7d8" md5="2d9fb41ff420577c43aa8a14eccbac32" sha1="79678febe980b2fafd0aea96e83d4a6633449410"/>
+		</rom>
+		<rom name="SAVE/DEMO.GY" size="304668" crc="d628cb9f" md5="bf2d80923a098c314587bfed866ab811" sha1="0435b8c8a44105ca76af8659de9bc56d248f3ae5" date="1994-06-06 14:29:10"/>
+		<rom name="SETUP.BAT" size="30" crc="3287b74b" md5="beac8b7c77e57e63a9978dda35998bf3" sha1="14a4fc96b021cc155e3b117bb2a70ffb1402d426" date="1994-06-11 10:48:26">
+			<patch data="UEFUQ0hFT0YAAB4=" size="36" crc="f0edeac5" md5="1d408645ba3d2f7c9d81880194f0b35b" sha1="efbb712e3868ad2604cfc7469f60953a41510617"/>
+		</rom>
+	</game>
 	<game name="Thunder Offshore (1997) (NoriaWorks Entertainment).dosz">
 		<description>Thunder Offshore</description>
 		<year>1997</year>
