@@ -941,12 +941,12 @@
 		<variant>Installation</variant>
 		<rom name="disk1.img" size="737280" crc="62336557" md5="ee08b1ef95e55b8cec271ae6483af99c" sha1="adb0b10899baa7cb0e53b612e12e6ae7ac929400"/>
 	</game>
-	<game name="Prisoner of Ice (1995) (Infogrames) (Installation).chd">
+	<game name="Prisoner of Ice (1995) (Infogrames) (Installation, GOG).chd">
 		<description>Prisoner of Ice</description>
 		<year>1995</year>
 		<developer>Infogrames</developer>
-		<variant>Installation</variant>
-		<comment>Matches with the "CD" folder in GOG's release. Use DoDAT to build these files into a CHD file for the main game entry.</comment>
+		<variant>Installation, GOG</variant>
+		<comment>Matches with the "CD" folder in GOG's release. Use DoDAT to build these files into a CHD file for the digital variant game entry.</comment>
 		<link type="store">https://www.gog.com/en/game/call_of_cthulhu_prisoner_of_ice</link>
 		<rom name="__ice__.par" size="41" crc="8b2778f2" md5="9a733d4fb59a927155cab2fb42d3eddd" sha1="a8151795e43658587a7bf4d979f9c2b066b08b68" date="2017-12-13 15:42:10"/>
 		<rom name="a_klang.bin" size="561" crc="21fe276c" md5="f20001d885aee4e6320052a4368bf8cf" sha1="1dd6f729d09e41b70fade1d1060293970eeaea55" date="2017-12-13 15:42:08"/>
