@@ -32,6 +32,7 @@ foreach my $m (@files)
 	{
 		my ($dat, $i, $cut_r, $unverified) = ($mcontents, 0, (index($mcontents, "\r") == -1 ? 0 : 1), ($mname =~ /PureDOSDAT_Unverified/));
 		my $XMLErr = sub { my ($ln, $p) = (1, -1); $ln++ while (($p = index($dat, "\n", $p+1)) >= 0 && $p < $i); Err($_[0], $ln); };
+		while ($dat =~ /&(?!amp;|lt;|quot;|gt;|apos;)\w*/gm) { $i = $+[0]; $XMLErr->($& eq "&" ? "A lone '&' should be written in XML as &amp;" : "Unknown XML character entity '$&' (should be one of &amp;/&quot;/&apos;/&lt;/&gt;)"); $i = 0; }
 		for (my ($iNext, $iEnd, $lastingame, $inheader, $inrom, $rommeta, $tab, $wanttab, $x, $y, $z, $g, @filearr) = (0, length($dat)); $i < $iEnd; $i = ($iNext == -1 ? $iEnd : $iNext + 1))
 		{
 			$iNext = index($dat, "\n", $i);
@@ -42,7 +43,7 @@ foreach my $m (@files)
 				if (!$inrom && $ln =~ /^<rom name="([^\"]+)" size="(\d+)" crc="([0-9a-f]{8})" md5="([0-9a-f]{32})" sha1="([0-9a-f]{40})"(?: date="(\d{4})-(\d\d)-(\d\d) (\d\d):(\d\d):(\d\d)"|)(?: data="([^\"]+)"|)(\/?)>$/ && $tab == ($wanttab = 2))
 				{
 					my ($fname, $fsize, $fcrc, $fmd5, $fsha1, $fyear,$fmon,$fday,$fhour,$fmin,$fsec, $fdata, $romslash) = ($1, int($2), $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13);
-					$fname =~ s/\\/\//g;$fname=~s/\&amp;/\&/g;$fname=~s/\&\#(\d+);/pack("C",$1)/eg;$fname=~s/\&lt;/</g;$fname=~s/\&quot;/\"/g;$fname=~s/\&gt;/>/g;$fname=~s/\&apos;/\'/g;
+					$fname =~ s/\\|\&amp;|\&quot;|\&apos;|\&lt;|\&gt;|\&\#(\d+);/($&eq'\\'?'\/':$&eq'&amp;'?'&':$&eq'&quot;'?'"':$&eq'&apos;'?"'":$&eq'&lt;'?'<':$&eq'&gt;'?'>':pack("C",$1))/eg;
 					if ($fname =~ /([\x7F-\xFF])/) { $XMLErr->("Bad character contained in file list (in '$fname')"); }
 					if ($fsize > 0xFFFFFFFF) { $XMLErr->("Size of file '$fname' exceeds maximum of 4GB"); }
 					if (index($fname, ".parent") >= 0)
@@ -139,7 +140,7 @@ foreach my $m (@files)
 					($x, $y) = ($1, $2);
 					metafield:
 					$XMLErr->("Multiple <$x> fields") if $g->{$x};
-					$y=~s/\&amp;/\&/g;$y=~s/\&\#(\d+);/pack("C",$1)/eg;$y=~s/\&lt;/</g;$y=~s/\&quot;/\"/g;$y=~s/\&gt;/>/g;$y=~s/\&apos;/\'/g;
+					$y =~ s/\&amp;|\&quot;|\&apos;|\&lt;|\&gt;|\&\#(\d+);/($&eq'&amp;'?'&':$&eq'&quot;'?'"':$&eq'&apos;'?"'":$&eq'&lt;'?'<':$&eq'&gt;'?'>':pack("C",$1))/eg;
 					$g->{$x} = $y;
 					if ($x eq 'description')
 					{
@@ -153,7 +154,7 @@ foreach my $m (@files)
 				{
 					($x, $y, $z) = ($1, $2, $3);
 					metalink:
-					$z=~s/\&amp;/\&/g;$z=~s/\&\#(\d+);/pack("C",$1)/eg;$z=~s/\&lt;/</g;$z=~s/\&quot;/\"/g;$z=~s/\&gt;/>/g;$z=~s/\&apos;/\'/g;
+					$z =~ s/\&amp;|\&quot;|\&apos;|\&lt;|\&gt;|\&\#(\d+);/($&eq'&amp;'?'&':$&eq'&quot;'?'"':$&eq'&apos;'?"'":$&eq'&lt;'?'<':$&eq'&gt;'?'>':pack("C",$1))/eg;
 					$z =~ s/\"/\\\"/g;
 				}
 				elsif (!$inrom && $ln =~ /^<media_link>([^<]+)<\/media_link>$/ && $unverified && $tab == ($wanttab = 2)) { ($x, $y, $z) = ("media", "", $1); goto metalink; }
@@ -162,7 +163,7 @@ foreach my $m (@files)
 			elsif ($ln =~ /^<game name="([^\"]+)\.(dosz|dosx|chd)">$/ && $inheader != 1 && $tab == ($wanttab = 1))
 			{
 				($ingame, @filearr) = ($1);
-				$ingame=~s/\&amp;/\&/g;$ingame=~s/\&\#(\d+);/pack("C",$1)/eg;$ingame=~s/\&lt;/</g;$ingame=~s/\&quot;/\"/g;$ingame=~s/\&gt;/>/g;$ingame=~s/\&apos;/\'/g;
+				$ingame =~ s/\&amp;|\&quot;|\&apos;|\&lt;|\&gt;|\&\#(\d+);/($&eq'&amp;'?'&':$&eq'&quot;'?'"':$&eq'&apos;'?"'":$&eq'&lt;'?'<':$&eq'&gt;'?'>':pack("C",$1))/eg;
 				$g = $gamedb{$ingame} || ($gamedb{$ingame} = {});
 				if (index($ingame, "\"")   != -1) { $XMLErr->("Double quote contained in game name"); }
 				if (index($ingame, "\\")   != -1) { $XMLErr->("Backslash contained in game name"); }
