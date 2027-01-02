@@ -1912,6 +1912,231 @@
 		<rom name="TITL_ANM.ICC" size="587201" crc="76155081" md5="cb5cbe80f7b6faefe798edb0f2742f55" sha1="89059229ec6494964e091f78683b8a1605e2046d" date="1996-10-10 06:13:32"/>
 		<rom name="WINA_ANM.ICC" size="294927" crc="ac111306" md5="15af5403b9b6b4bf4db6be8100bea62d" sha1="43b9680c2d8cf62336e6299e012cc5562bbd375c" date="1996-09-02 22:47:06"/>
 	</game>
+	<game name="Alpha Storm (1997) (TAG).dosz">
+		<description>Alpha Storm</description>
+		<year>1997</year>
+		<developer>TAG</developer>
+		<comment>
+			Installed from CD-ROM that is not recorded by Redump or TDC.
+			CD image converted using CHDtoOGG.
+			DoDAT can build this directly from the disc image.
+		</comment>
+		<comment_dosc>Auto start, sound config, General MIDI option, and an unofficial program to fix the opening movie in DOSBox</comment_dosc>
+		<rom name="CD/Alpha Storm (Track 1).bin" size="394618560" crc="e83d20c8" md5="70acfb7ccadc8a3484e70dcbd91d95b4" sha1="7f6d05a335aa553cf33fab25f5b32d9490924293">
+			<source type="MODE1_RAW" frames="167780" duration="37:17:05"/>
+		</rom>
+		<rom name="CD/Alpha Storm (Track 2).ogg" size="11372102" crc="ed9d1a71" md5="8452288642fac8452861256ec240d33f" sha1="eb5f5240dcd6cab74c8fe0a164d6dbd379010f7a">
+			<source type="AUDIO" frames="25426" duration="05:39:01" size="59801952" crc="c16e13ed" md5="aaed7760e746ae4bb675e1faf187ba71" sha1="3daad074520961508a843fdf02ccce400441a69d" in_zeros="452" out_zeros="357056" quality="8"/>
+		</rom>
+		<rom name="CD/Alpha Storm (Track 3).ogg" size="9922255" crc="4b545eda" md5="e0cae8319a6bce26588de07763fd628b" sha1="9b421f8e0620c2f463fc0edd19cc514ca8adbd61">
+			<source type="AUDIO" frames="25270" duration="05:36:70" size="59435040" crc="69b33b73" md5="431a46243b216046b635aec55b34bd35" sha1="1b1ff580a9f64a32b2bc8f1f3bbb9320e318728a" in_zeros="510" out_zeros="357006" quality="8"/>
+		</rom>
+		<rom name="CD/Alpha Storm (Track 4).ogg" size="11809680" crc="cec6856a" md5="b0639036c4529af2cfcfadc1277f9878" sha1="e0e689f0fdc0ed3a1d59d15af7136b84e80c7b8d">
+			<source type="AUDIO" frames="25833" duration="05:44:33" size="60759216" crc="55cb7744" md5="a8652669a1e4432a3114f0eab1c68a01" sha1="28390bbee28f1f760aa7556959239ddfbab92e94" in_zeros="500" out_zeros="357009" quality="8"/>
+		</rom>
+		<rom name="CD/Alpha Storm (Track 5).ogg" size="8816065" crc="22113259" md5="d51a81cbc39accd0bb992803efce64c7" sha1="848ff1173e88146f13bfed1ebc1f08f285a693ff">
+			<source type="AUDIO" frames="20941" duration="04:39:16" size="49253232" crc="c490d2eb" md5="1e06e9b0fed7daae391fbadae8e3d503" sha1="e00c0f041f1b77ba0ad84e8f0dcf29b6fe83d572" in_zeros="484" out_zeros="357049" quality="8"/>
+		</rom>
+		<rom name="CD/Alpha Storm (Track 6).ogg" size="9797234" crc="a61fa62a" md5="a4c3344ddbf592b108e2b82808c673d8" sha1="a9e95df36541134b80a071a753d46a14eb0baf30">
+			<source type="AUDIO" frames="25736" duration="05:43:11" size="60531072" crc="973be68b" md5="8ee6910c1bdb01fad9ebd3a4b0268f96" sha1="6cedb97c4ec069ec6758f8ce704f153b2fcd962d" in_zeros="496" out_zeros="357037" quality="8"/>
+		</rom>
+		<rom name="CD/Alpha Storm (Track 7).ogg" size="11851582" crc="c960b43a" md5="6e680cf9c58b425bd9bbf75373c16615" sha1="40290e2138896bd0c1c520ae4deaffbfd6070915">
+			<source type="AUDIO" frames="24594" duration="05:27:69" size="57845088" crc="56fb2d16" md5="78e6180aab5eaf0bc98c267d1ef84e14" sha1="b4c1dadb79381369e646a76ca56f77e8b4245895" in_zeros="464" out_zeros="357044" quality="8"/>
+		</rom>
+		<rom name="CD/Alpha Storm.cue" size="561" crc="aa6b40db" md5="90e990ecd301e3ce791f140e0ecc9958" sha1="354eadbf1fbf8afacc6b2b29454f40a83c0ccafd"/>
+		<rom name="DOS4GW.EXE" size="265396" crc="5cc34b0f" md5="006211ca60fa3d4b38a9a8da2ade1056" sha1="c489f83dc15a9ffc3c502707da40e581ec79bfe6" date="1997-01-10 16:31:48"/>
+		<rom name="MAP.ALF" size="202928" crc="755f7210" md5="20d582944d8f49e632b94d538da9127a" sha1="cfdc2dba1c9188867a100357af101931163a4819" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/D_DK.LIF" size="452165" crc="e1fd8210" md5="f55988550ed34fd7c69462e08c1e6f81" sha1="72fe8d06c6820cc3ac16caf489da03e4ef3f8b43" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/D_DL.LIF" size="624832" crc="e64406f4" md5="e6c7d4aa0b83e795cba83f5590f12066" sha1="06f0fd6a099e9948338bcd9d2d174a79a112cbd1" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/D_DLW.LIF" size="647756" crc="0531a71e" md5="04d35a997cbb5adb32f6e5d8569f7adb" sha1="6ae7838f17553b7dac9b57374fce857dbf01d4d9" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/D_SN.LIF" size="645542" crc="3ed66bf6" md5="291ee426d49a35d1f4a9528e571fe654" sha1="506b861f663f16d9e1231f5c1dabbb07bb9168b6" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/I_CENTL.LIF" size="384084" crc="262d89ba" md5="43e5641e02251436a7a366eabeb9f2ba" sha1="1e8629c7edff064dbb003069cd42389fba354ce6" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/I_CENTM.LIF" size="365531" crc="998a4b9e" md5="caf7ecfdc3514bee429404ada38a069d" sha1="5984c170e5076d2c911dce363c1a9807b4d2e85c" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/I_CENTR.LIF" size="369108" crc="980832c3" md5="8094a1eaba862042c39a78da216486b7" sha1="76104baa9fa767ecd92dbf7b51dbc496faa0e25d" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/I_IMC.LIF" size="375770" crc="feabfb02" md5="b7dba37314cee3254e242fea93bb7c27" sha1="e8abae9e1e18d8f0ea6ca9b23e4d1d043399a948" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/I_IMP.LIF" size="338586" crc="e02aa419" md5="758fe235503f15cac8fff30c8bbae87c" sha1="2a0e4d4d6fe54121ae6f206b89f94dbd4f6908db" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/I_MAR.LIF" size="297793" crc="0eb54003" md5="ec2c07c23d6e63f77ed6b8b09dd053aa" sha1="0d287ef575a3b36a746a56c2f0ffacb4f08a3cf2" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/P_CORL.LIF" size="372757" crc="660574d8" md5="8be9ed81d253889b6ed72b49645530ad" sha1="1c21ebdfed568651d10a3f91cad273b05369b5bf" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/P_CORM.LIF" size="357408" crc="210481f2" md5="028e28e12825c6b7626d17331c219e5d" sha1="a41d4f9ea84fc50ab1173b8f353576b95d292c65" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/P_CORR.LIF" size="360636" crc="5426df0f" md5="9df1749941a32c03d55a55de6e7dd239" sha1="b8a02a6be4928e806e9975b1cfb0a7835ae42b1d" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/P_CUT.LIF" size="355668" crc="79925133" md5="9cb4f933d90e7bfbac89dc02d7d6de9a" sha1="6a331821456854cd910f04fa0cd0eeac197e3810" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/P_PC.LIF" size="334200" crc="538dca03" md5="995f9fdc05fc1df92e194a0c3f7a58ba" sha1="7bc51544101d144883dd8e1d6c99e99870d4b013" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/P_PIR.LIF" size="289634" crc="e5e3db3d" md5="1e1f78201eefe045e485c18462323528" sha1="4b52afa638aced4439ad0a4150b8e66f6a05744d" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/V_GR.LIF" size="429642" crc="7ee59bf3" md5="e7291c39893deaea215a52e82b675579" sha1="b638cc4da0e382dc1e5d926219b788f9420c9542" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/V_NUT.LIF" size="470810" crc="d7d99d50" md5="6b255fbc432b28a31bd16eab8f9b3e35" sha1="5281df7d69d5e0b3a3063fed5d898b1451b1937e" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/V_VA.LIF" size="457921" crc="c0b6ae19" md5="8e81cc17e422fef5e30afeb70cb26f98" sha1="627ff3fa9a42200067889a7532740393f46db985" date="1997-01-10 16:31:48"/>
+		<rom name="MONS/V_VC.LIF" size="512930" crc="fdfdc220" md5="cac321a300981ebcbc3e3a16556f36e5" sha1="cdec19a3445ed25b52355aec68c3ff764a63328b" date="1997-01-10 16:31:48"/>
+		<rom name="OLD_ONES/" size="0" crc="00000000" md5="d41d8cd98f00b204e9800998ecf8427e" sha1="da39a3ee5e6b4b0d3255bfef95601890afd80709" date="1999-12-31 00:00:00"/>
+		<rom name="PACS/ALLHALF.BIF" size="87762" crc="14668581" md5="e87fa2771372a77ea41e47c9dca118f8" sha1="a19164df89b261ffa80aa98814b77a4888161c8c" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/ALLSHIPS.BIF" size="317402" crc="26056b33" md5="579158e949a0be32d5b44a7653fb53c9" sha1="adc8a448be3ea7d9873c2823ce10d3749eb7bad0" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/COMBASCR.PAC" size="44263" crc="b00ef2d3" md5="231344e76471614fc0d0767649d9e326" sha1="6a8219627ab80a306174326047be10ba6300a83a" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/DUM_SINE.BIN" size="17212" crc="6672d70a" md5="f39170c3352673dff260b199832d7ff8" sha1="ec602e64d46e0f85776dbe8ebb1d84ea89e727c6" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/F_12X22.PRF" size="21088" crc="d1b8acee" md5="ad7cc001e4ab82b5a0069f7d6db06b4d" sha1="d85c7a02a62b86dcd059e9c869a8566b9178597f" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/F_7X12.PRF" size="7394" crc="caab9c66" md5="4fd00b7dbb34e3a2107b4d0e2bbe4c12" sha1="50803f9dbab570796b5dc8213c0de695593511ed" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/F_SMALL.PRF" size="3930" crc="3e7f8e80" md5="2bba31c53719474a4e853c59dc60d0ed" sha1="04e4040b169bf3a91ed6243ad4dcd11a0d11e461" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/GALED.PAC" size="8122" crc="e6a18a00" md5="95bb96c5ff8d0f30f5e723ddab635eec" sha1="dc9292f4fc3f8514e8c92b6675e2ecf34b784841" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/GAMEIN.PAC" size="102260" crc="819e6e02" md5="d912f9d75b4f65f8931553be9be81652" sha1="6ddf910e6bab0c04eada41e033f0f8d4aba8321b" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/GAMELOSE.PAC" size="244610" crc="7cec4546" md5="6af600cbfeaac4f543b60ff00fb6722f" sha1="3d5a0bb05d177b7a9554547251650790f1e898d4" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/GNAV.PAC" size="47264" crc="1206e888" md5="c431da61b5259a61f1eb4ae2436604e4" sha1="c292deab5881584c3fe4e17c3c3097413aca7964" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/IMPOSHIP.BIF" size="124400" crc="80005c4e" md5="3d9fca2b104324c0185e6e75efd990a2" sha1="c46f6a37456b225a86cf790f8177d07b1a9c01bf" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/LNAV.PAC" size="47389" crc="ebecb229" md5="f9f549c8e4c7b33c86be5137c0975b18" sha1="87483b1b3a4a242b6823dcda7d8d135f233b5e29" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/MAPSIDES.WAC" size="44172" crc="d65340e6" md5="4f30e3c3623205fc1856f11c43ee1096" sha1="bcd1b57b1a286bfb62c05d80ed8500a6e5c7bbb3" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/OBJECTS.WSP" size="277452" crc="783d647d" md5="10906e4eb50ebaac7a35d441ea698b76" sha1="96cb923c346b4e6253f577f033bb43100e64213c" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/OBJI.WSP" size="390032" crc="2b10353d" md5="cd54541af25f2d70e369f65bbc8ee84b" sha1="4277c0e161444798443368725df6c7f367abaea8" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/OBJP.WSP" size="395824" crc="159a76a3" md5="b972c99da9023d2dd8651d64d2fa0a48" sha1="8916d9af76f28363cbfaee1eb93cc4a03ed099b6" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/OBJV.WSP" size="364940" crc="18b5eb94" md5="65796947f68a907fe44c5f3309106730" sha1="ab8de017a31d97fcd71167d714b9501795286ed3" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/OPTIONSC.PAC" size="55640" crc="bd4d578d" md5="d6c706b98978a4ae8d7ed836286aa964" sha1="e7210e2cc1cc07aab867f5cf4c4a9de1d0e37f9c" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/OVERLAYS.WSP" size="46620" crc="c23d4ce7" md5="35c901dcbbfa5b9315aad86dbd6de550" sha1="d3d7ec9f4898d8bccec3759a7f6592c529a44838" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/PLANETS.BIF" size="302206" crc="163150e4" md5="c96b60d26f07f486ba2211f96d748108" sha1="f0cdf097e6dff1b0a5116710481ef002f0aa9ece" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/PLAY_CON.PAC" size="16296" crc="236c590a" md5="3c45c8180f20d7ed807881ce4dd89d7d" sha1="4bef512cb7f590fe60dd53f22920a5f2329c4284" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/PLNTHALF.BIF" size="87482" crc="82c046bd" md5="dcd2c3098962a3cb6650d5df75f904d0" sha1="48b932f68ca6d719e211860461125e4d23da3269" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/PODSCRN.PAC" size="54432" crc="384329bb" md5="2bbe691cf75ad5efca64df2496c94fd7" sha1="8e776fee8aa00142d32788b82d628f325a8463b3" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/PODULES.BIF" size="80810" crc="44c4b6be" md5="85c09973ff60211e8f05f89c3a18b1d9" sha1="48e10514078e52fd33409b91e92147767760a4e4" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/SCANSCR.PAC" size="57631" crc="47ea4d58" md5="59105430089b0eb68ca3669fcc74437e" sha1="8aadf4d9f8e00056324263cc8bdb179e048f8f80" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/SPELSTUF.BIF" size="45166" crc="09555d7f" md5="e77b892edb51d1d9eb516b0c0e7d33d6" sha1="d700a9d6a2e1bf3ac7aa40e8ad637c6c82fee143" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/STARS.DAT" size="4184" crc="237b033c" md5="256094416317b27725b872a093014e08" sha1="ac4f42f3ca65d5732f8bc33d97f173a65cc1cc3c" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/TELEPORT.PAC" size="51326" crc="9be5e291" md5="18a4a9fb9473e5d1a196d05200d25bd4" sha1="8182478ef98f0c082a965efb817d7422aac8306f" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/TURNIES.WAC" size="984588" crc="1def0b1f" md5="9d544f473b064baa6b91f17fdfca879e" sha1="284ca91d2dc8ebed4feb8843c7e3a4612b0c72e3" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/UPLIFS.WIF" size="41132" crc="1ac0f7d3" md5="0c007049064e0d56d9930d37de756fd6" sha1="57291d955be9592df42264efad196f843dcecb53" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/VIC1.PAC" size="97322" crc="6c726d09" md5="9329f0e32f1665980639d20ac44e24c0" sha1="e83344690174fee2dd31cd70e76ee29bef6603f9" date="1997-01-10 16:31:48"/>
+		<rom name="PACS/VIC2.PAC" size="97820" crc="b839ddca" md5="bd692e9f6a85d38efa82b469d4bb0ef5" sha1="991e03cc96aac330f470314be1643437f2cf7918" date="1997-01-10 16:31:48"/>
+		<rom name="SETSOUND.EXE" size="222539" crc="52201fbf" md5="e65602f66afaaa9bc6eb4391d161f89e" sha1="13f130b2125bd14842dcc5d903c602c2ef1b73af" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/ALFOUT.XMI" size="3814" crc="855568aa" md5="53972ebe0b9ba567a2006d6931951801" sha1="5c81d52deeda2adbb94298d61da8613824ad55db" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/BEING.XMI" size="9414" crc="54134f1d" md5="3c8747418d1ac782b31138da29d9c243" sha1="f7a74a715e97be49d2b4642c002ae072a204b496" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/DARKIES.ASW" size="410916" crc="a05a3975" md5="8b2b53e89249c5a043356645ed18501f" sha1="d4883f42f1a983d2e81f1db47ba52e9a79daaab8" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/GOVER.XMI" size="956" crc="0c3b20fe" md5="ce4aeffe008cb0912ca5da42c41ce588" sha1="f1545e58ee2ec226fc87ad9c4840a1be0c68a5c3" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/I_EDIT1.XMI" size="1296" crc="af8b7687" md5="2aaee212f27ed300d5837768d717be88" sha1="ae449c692e538b01ea6a2708038b98bcfd64c7ed" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/I_EDIT2.XMI" size="3232" crc="368e7f61" md5="03e27e4b0fbbe6b865e6c1e372b7599e" sha1="496f35847f1eaeecff9254dddc8114a467d347d9" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/IMPERIAL.ASW" size="424852" crc="4047c87e" md5="03efe015365182f80b0b9488fa5fc643" sha1="1826e76d379774bcca5145b1fb6c958926a5229d" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/INTRO.XMI" size="16238" crc="ae6be0c9" md5="d12d31799e14de02df89131473e445f8" sha1="10a43ada2732616beb14be4f158a88087bb3a4dd" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/P_EDIT1.XMI" size="1010" crc="ae5e04eb" md5="88886ddd6534be3dec11d707bbbb5541" sha1="3f6a45f9d7e4154b9bf7b1d46eff710cdf1b395e" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/P_EDIT2.XMI" size="4922" crc="d3c888b0" md5="45d71fd64cabf94cd0104a85ee43655c" sha1="8128da65abba1df0adafc921c5ca4cd2ccb24a86" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/PIRATE.ASW" size="400000" crc="e22de1c0" md5="a12132b738ce15b368936617a5983455" sha1="35234bd88838c62efed4c1d0b046a02b8004fcea" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/PL_DARK.ASW" size="328328" crc="0c9b9bd2" md5="d0d03d997c7fbb72316d556d4ac778a5" sha1="5868b98f2e13e5d055b2d0a6a1eab09e64fe1f50" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/PL_HUMAN.ASW" size="326948" crc="41718a30" md5="2e7dca6868559e8ea50699a223ce7fcc" sha1="61de582e26674cfa9878623cc85eb4ddba8c7344" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/PL_VARG.ASW" size="330492" crc="9622dc9d" md5="2a053d83ee0af63fbc75024d30a5ab7c" sha1="2c013677e3865697df80f8efc53099e8b461bc83" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/UPTIME.ASW" size="271184" crc="36882331" md5="e81e6e68597115fdacb1f6108bb138ca" sha1="48717b2ba8e7efd5213e378f56d00d7f2696cae9" date="1997-01-10 16:31:48"/>
+		<rom name="SOUNDS/VARGS.ASW" size="403684" crc="9c2ca895" md5="201e330d4ff69fddf9c939397b0ed434" sha1="93b5ffbfea7022203a7f4d2d622d92ca0d3b2a8a" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/BASE1.ALF" size="77296" crc="f210e67e" md5="2712c7de9cbba10ba45e4ebdb5eb0e6d" sha1="fc7842a97b56cb6f6dd7b8a1e9f7a6f44ccc665e" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/BASE2.ALF" size="81656" crc="e4bb5314" md5="61c7b2a0b6d0be3f2202876cf34bb065" sha1="84dd5258bb6f05b032dd7beeee11741f25401178" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/BASE3.ALF" size="134168" crc="45064606" md5="da9085222b87bc9c90681819d7c76694" sha1="7bacd988afcc8659fc91af929f04f9d1d205c0b1" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/BASE4.ALF" size="118076" crc="60a2ab77" md5="d54283ed2ffd771ec52b383e1d917a95" sha1="1111d1f70d56bcf7c605d06345238c98902f1bdb" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/BASE5.ALF" size="89480" crc="01a4a4b3" md5="7162ffeffb5054df7faad6734deb8191" sha1="97bf7a2728d8225714e3bdca9b6f96c091a5af75" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/BASE6.ALF" size="75660" crc="838ba66f" md5="8fcb9728d6ebe1c3b078269d39848a56" sha1="782a0622654e229f24c1e8b0ae94299b24e384c4" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/BASE7.ALF" size="112212" crc="79016da6" md5="d3d0eefcd28121962d88bb587ee16426" sha1="204c34b18f42fb3a8d8392aead1b674bb0bee960" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/P_BASE1.ALF" size="86800" crc="f11d076b" md5="1b675a0f6ac1c9f0705c3d5814553d2f" sha1="0c59b5bdcc310b253968187f9176d4556002301d" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/P_BASE2.ALF" size="64992" crc="56c5db07" md5="ac7ab90e71fb849cbf8224a2b1c6166e" sha1="602304415f6777a193d80505d958fd94cb326e8b" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/P_BASE3.ALF" size="62908" crc="a8949c4c" md5="cc565cab3e0bd1adfc468dd19ecb389c" sha1="c20aec809cfccd9d3b53883de32dc2ed30c5fb84" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/P_BASE4.ALF" size="74884" crc="663a31df" md5="a9429651d01cc739ec4ebefb4bbf0588" sha1="17f52615f5d0752482ca6ff365cb3dd3ad4d0e99" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/P_BASE5.ALF" size="66024" crc="a070505f" md5="3399cd4d791cd4348e280acd98ca457e" sha1="df630479686873b13d63da4edd77356c7190dfe8" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/P_BASE6.ALF" size="77188" crc="f36583ee" md5="4b30c7b5276fc530124fd92e65d745a6" sha1="8adab633b0d8649358b536948c856843c3a0078f" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/PL4.ALF" size="202928" crc="addae7a7" md5="27e0c6a3e16c2ff45b8b28d1a53ed251" sha1="b78a54486a3133d6e16e54dc23461d6fb590c481" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/V_BASE1.ALF" size="60120" crc="90719294" md5="da91320e83eb3afe9f0a936f81a72700" sha1="f60a84445672238fd79230f9f91cf15686483a41" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/V_BASE2.ALF" size="73912" crc="8513fa2b" md5="18ad342e3a4db5b33b2dde3363eb50ba" sha1="a1ae3cf6cae4a8a3a84edad4eb93d204fa26f53e" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/V_BASE3.ALF" size="53084" crc="8bf6562e" md5="8694df00517ce78bf0a3f1b6bd17a6f2" sha1="72e3bc030f0d4b146515f2d33a70ca561247d96d" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/V_BASE4.ALF" size="63028" crc="f8efc9b0" md5="fc08904049eb4e83e4b96d73adc678ae" sha1="40039fbb9d493730840db8e32cbf80ad40fb9a53" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/BASE/V_BASE5.ALF" size="69664" crc="9ff6d3c2" md5="6856cdf0cc58ba89541363d73c9ed14d" sha1="dbefa4913bb4dc7def26d2065d848e5b619572b4" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/DARK/DARK_1.ALF" size="51256" crc="beff928f" md5="45722bbe837fade159ceb1d456e18827" sha1="0a527072be2c8d9f44dc86ea617c133889ed62cc" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/DARK/DARK_2.ALF" size="72588" crc="278c0300" md5="49b48f135a7d4080e5db6611216e6f8f" sha1="e7abacf2eff9d874064a2c0601d7e7a0d37b2e5f" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/DARK/DARK_3.ALF" size="68572" crc="417141d6" md5="ec45f780821fb2cb42c74e4dfecc2c74" sha1="9ca83dade8bb2e0da93e6bd2141f0b001334df1b" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/CRUISER1.ALF" size="223520" crc="e5b04c1e" md5="f226ab1cd9fb84228ff3fc1b6581c1f4" sha1="6e80cbaf369f5a489c19aa9cc499e11b3993fc1f" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/CRUISER2.ALF" size="224548" crc="54ed62ab" md5="f8c5be201d9c378d4c083f8a46d73116" sha1="e1662ef5a25b7e5c04f014ab7425e85cbb090321" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/CRUISER3.ALF" size="224548" crc="79bde191" md5="b96264b19b1d10e5196c66822bb08c23" sha1="77c26f687dda2cd70012c75554cc1c13892f1b26" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/CRUISER4.ALF" size="225476" crc="ebc8fefa" md5="7d3a962124910b6455b7aa185d9c950b" sha1="67eb69cfcd001c6df437349036d37b3c1f32db18" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/CRUISER5.ALF" size="225476" crc="8ab8d71c" md5="976c90810866c259fc7501ccf049516b" sha1="305e983c33c3cf5c7119dbc4f86969544891ab84" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/CRUISER6.ALF" size="225476" crc="bc8dc150" md5="7ce0e52e37c25d8ab897b1d21f04a0c9" sha1="7becb78dd20277e04fe617fbc8d84635c265a081" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/ENFORCE1.ALF" size="180364" crc="472c772c" md5="3157d8fb23b67f3f9dba0e4e3adc5d51" sha1="5725ce7dc15915809c5a429a9a07b5977e030a47" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/ENFORCE2.ALF" size="184392" crc="88aac45b" md5="2c687ce6dcdc9727fe761a151150b2ef" sha1="e9d07459104eaaa786a1834437bcac8e2780260b" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/ENFORCE3.ALF" size="184392" crc="7ebf1c96" md5="dd48874af5d520cb13c9f103db8a4c0c" sha1="5175195b366d4d099b86f29d009638ba460d1f4f" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/ENFORCE4.ALF" size="184392" crc="841c0197" md5="cf0ec167dafa0732a2a28a9cc7c39ba4" sha1="6bd710f06930162730b2a2a53dcc410d8e40822c" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/SCOUT1.ALF" size="148612" crc="ec275b24" md5="cae4b1ed30048169fbff85c1f9b31e9c" sha1="bb3113b376925200b49178172ac0df1b8333ba36" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/SCOUT2.ALF" size="154720" crc="02faed7d" md5="98b7a556d6b4158379e2103b9ab37bfb" sha1="9f35c1af3da4ef57e13c1515a4d08dec0dc10230" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/SCOUT3.ALF" size="154916" crc="05af2134" md5="4ca1a796ef079c79503ed0be83f7e0ac" sha1="c122e6e454dd247e4e75417749cd42810d5ca6d3" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/SCOUT4.ALF" size="154888" crc="52d79e64" md5="e4b6f457fa5928ffd84fe9ae13d86639" sha1="10fd2fdc98d0ea55ed4a32fa309704484850d0fe" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/IMP/STARBASE.ALF" size="191260" crc="8bdf3d25" md5="a05e109b8ec7f349fbbe9d49e22f799a" sha1="eee0244149a5efe13352fd94200934539e9a18c4" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/FRIGATE1.ALF" size="140056" crc="f51f644f" md5="da1e30368491da55238dfd770f425c67" sha1="558636e03bbe84f0432c80a8de7f254d7b244630" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/FRIGATE2.ALF" size="140984" crc="6d23460b" md5="e76cfc98c3e5c4297308b321bd43db78" sha1="232698de062a9a638c0aafef68de730fef31d05b" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/FRIGATE3.ALF" size="140652" crc="f9b86568" md5="80ccec07efeadbbd0d2652bc003680cf" sha1="085250d376dc035d17f99a47d41d809a57ce14a2" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/FRIGATE4.ALF" size="143096" crc="c724e7be" md5="4be1a3ff6396ccd7f5c999c483f227f0" sha1="3793f49ccbb649ec0c187c4b78532d49b83c4a72" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/FRIGATE5.ALF" size="143096" crc="fc5c3964" md5="7577f1908bdc9a1cb0b80dde6ad42817" sha1="d6c426f9f80bb483b6fc3172a1067b15e1c5e18d" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/FRIGATE6.ALF" size="143096" crc="e50d291b" md5="6b207b3f0463d88ab00533c33fe62adf" sha1="2c6e8e050cd1858e05bb4b79a246cd16fd39bf6e" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/GALLEON1.ALF" size="187424" crc="782db897" md5="10db6a91c440b09b680f86a0ac040703" sha1="df983dabcfe60832834942ad17d9ff68c629674e" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/GALLEON2.ALF" size="189736" crc="006db236" md5="ac4349346d9b33d15e548ec6f55c6758" sha1="4d9f3434661d154a52db92f878cba4dff5e0e807" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/GALLEON3.ALF" size="189736" crc="c1fd0552" md5="474e83ac14ce15a16733cd9c3e3b8b31" sha1="d4e7f9475036a8e7b2b729867568fa06809a3b85" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/GALLEON4.ALF" size="193644" crc="5e312ca2" md5="7a3e4e4a9a1f06cf607824c3c9fa9319" sha1="999e87aa28b7f1345f306c01b6e8a7164c41da7a" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/GALLEON5.ALF" size="193608" crc="084d5071" md5="9e750bab8f4d7c239518d0801dbee009" sha1="ccd3a6a425b1318911449a1e562cf985a255f036" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/GALLEON6.ALF" size="193576" crc="42ffb3c7" md5="cec49a7152eb90381109c7541d069e32" sha1="c5a62c9468bac0a232ac0c30e3a75799dfb47ff6" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/HIDEOUT.ALF" size="201024" crc="7ea4ded2" md5="95878918df235a1988eff3180b8c08f1" sha1="31cf21add61be91140b989373bc855cc86e62da3" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/MARAUDR1.ALF" size="165548" crc="908ae120" md5="a064c786f5e95ac2a130fd0be7162383" sha1="d265c79a603e73e633674eb143b3dc06a96cbd0b" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/MARAUDR2.ALF" size="164676" crc="8ec305fb" md5="94ae78f63f534313737cdcf74c4c753c" sha1="2ebb032cd15519b4b9a2bbe4848ab0e4a9a418c6" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/MARAUDR3.ALF" size="164676" crc="fb55e055" md5="44a83fa858e8f23c1b5aff86ddf89285" sha1="a6e9d4f3f6063244e2d1e54a252a7628b6e60b14" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/MARAUDR4.ALF" size="168608" crc="19c7bb56" md5="cd5ffcca6ae974d67825ba909f6d634f" sha1="9b85c772044a1857166274b3a0ac7acb20046fc9" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/MARAUDR5.ALF" size="168608" crc="dadad6bd" md5="f728f1b8a6b0d5083b3b3649f747d336" sha1="f958816e526c85035b9031f57a63153e5cce3301" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/PIR/MARAUDR6.ALF" size="168608" crc="9d996585" md5="fe4d09fa780beb3cbb23e24c9da44464" sha1="7b9dccb717337c74d47f375948d68eec3bd3159b" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/ANHILAT1.ALF" size="175180" crc="b4e03de1" md5="0e9f134c5c1a37728fbeed08a882ce3f" sha1="0268e7b053001b8f823c7a6e2e89507374482cb6" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/ANHILAT2.ALF" size="175536" crc="e99f2158" md5="6078287d5e76edbe1a677b4ac857dca9" sha1="1da6ae70857bd7f15cbf5d80792f638f3432a468" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/ANHILAT3.ALF" size="175536" crc="0eae734e" md5="af02fa55e5a01ccb8e4f61feb706d49f" sha1="afacec1585bf5c9d19bdfc43dc168180dda50778" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/ANHILAT4.ALF" size="174948" crc="4937c3f3" md5="1dc660a0fde24bd6b4e93678537dd393" sha1="a3f4cfd6dea037506237864a3461a589679cd6fa" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/ANHILAT5.ALF" size="174948" crc="3b10f9de" md5="e5b3276971c01c84c5092af4ace8b092" sha1="a1b2f6dab4a39fe126b5630d5384d81553bf3439" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/ANHILAT6.ALF" size="174948" crc="6e07ee7f" md5="9e09b35bd8d7febdaae36ffdcbd57597" sha1="c1a9a72a04aa12763616fa1c9d8f51b754b1f61c" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/DESTROY1.ALF" size="150500" crc="43eba5b1" md5="93eedf445ee48ee9298a57c049cf4acc" sha1="dc1708b4a041517523db65170052eaaeebfa5932" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/DESTROY2.ALF" size="150500" crc="601f8c53" md5="c5b0cc1d95678c216468436ad4c4aab9" sha1="8b8e3cd6933588b7130821d5a8c6046ba71130f7" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/DESTROY3.ALF" size="150500" crc="18ce35f9" md5="b4c7ae0ac83edb5ce6c2df289860eb53" sha1="fb51423ae95601ac48aa806832c8269e0eb77a43" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/DESTROY4.ALF" size="149144" crc="2fa50316" md5="aac7b0cd345634a655370fa04e19e0db" sha1="a7452abcf5345befd5d89d2817987aa8c2dcd48e" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/DESTROY5.ALF" size="149144" crc="4cf851a4" md5="f46b1b2e037223d7a39aa68d296349a8" sha1="6a2ca13e085250ccc6723e749e2e5e27ffc872ed" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/DESTROY6.ALF" size="149144" crc="f7af03c1" md5="eba917f4b092d776c427b1655cfc3b0f" sha1="576291e71500d1f3dfb2e50fe762609d3b64145d" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/STALKER.ALF" size="73044" crc="42199279" md5="402d5c107562f2feb20441d49c08f1c8" sha1="fd45cf4848bda46d36db72332708f0f0e73f17d4" date="1997-01-10 16:31:48"/>
+		<rom name="SPAM/VARG/TOWER.ALF" size="209008" crc="e94ba189" md5="efcdf68e2030ff5c54079eea5330259c" sha1="8b7dafc9382b500082f04d13782f4f9eb6485ba5" date="1997-01-10 16:31:48"/>
+		<rom name="STORM.EXE" size="613895" crc="48b34602" md5="ce0b06bc44aabf5f0eda1d384af0d2ed" sha1="fbc1d8139116df4c7623e7cf6113b7afc46ed7a0" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/BASETEX.TEX" size="1146880" crc="c3d68ba1" md5="7fa2acd7fce121b848ce6c1f56c67dcb" sha1="870335bf49693854b3fe025401644f6c3b13b8dd" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/DARKTEX.TEX" size="1146880" crc="90eb332c" md5="fff006fc2c0241772781aed6270f16be" sha1="af76ab20cf008ffb78feefa72acb8d7bf08b3572" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/IMPTEX.TEX" size="1146880" crc="673837fe" md5="18e84553c8d35541f7b5ccf061896df4" sha1="8cd609d074b87c73bb65f1b72a424ca362068460" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/PBASETEX.TEX" size="1146880" crc="94c7daa8" md5="7e952546f057143aaa84b1629e67f649" sha1="0f7c2b05684b31978f0c3161d241d86651b54e33" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/PIROTEX.TEX" size="1146880" crc="94a7d386" md5="e1e674d54dc45b20401633ffd948e06e" sha1="baf73ec147d6abdb8b8a75eb9fda45f210a9593c" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/PSCUTEX.TEX" size="1146880" crc="e091da87" md5="264a1f62c9af2048650682c255a415fb" sha1="dd238cafeaf16734c17ef6ee0aad14b5ac6558d3" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/SHAALTEX.TEX" size="1146880" crc="157bcf64" md5="0147ccfcb76237d4e5383a8481e7b178" sha1="dd02ba77e3c6b1691fd41c01ca43c50543d89ccc" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/TEMPTEX.TEX" size="1146880" crc="157bcf64" md5="0147ccfcb76237d4e5383a8481e7b178" sha1="dd02ba77e3c6b1691fd41c01ca43c50543d89ccc" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/VARGTEX.TEX" size="1146880" crc="05cfcabc" md5="c1942a5acfea76032d83ba83674da4e0" sha1="e3888bab8ededa0d95a4ed12bedd790e81c3ac6e" date="1997-01-10 16:31:48"/>
+		<rom name="TEXAS/VBASETEX.TEX" size="1146880" crc="01900760" md5="dfce6d1c434685546d0b6dc94a325121" sha1="9d1a6fc97dae5ce82d543ba169a058cd7f02bb22" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/768.GUS" size="265" crc="463eb120" md5="efb87b8f4bd117f8f9cfc6fe54b6e7dc" sha1="1d6f569c0e1030ea62ff9253253489ebb574c505" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/ADLIB.MDI" size="15003" crc="18786810" md5="29ca710cbca2bcb487e9faae781df3ab" sha1="00e2a42bfb495f380b22bac8cf7a22066d97e332" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/ADLIBG.MDI" size="16394" crc="0a882944" md5="df91d9313ff7ddd6a37e55b55db41cf5" sha1="7162624f99826641de7b6d71bcf546fba90168d6" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/ADRV688.DIG" size="11278" crc="96dfb75d" md5="feabc78729e3a458ae2f6ab40146f0d9" sha1="255ecb5d649895d65bca49bd6afcbdf875e34bf2" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/AILDRVR.LST" size="17948" crc="4019c6a1" md5="87033c10cb49f96b2109ad1fa17ce7db" sha1="f359475943f2876ae35c3eed4365ab76d7615bd7" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/ESFM.MDI" size="15896" crc="399a4039" md5="6d0ab12338dd4acf62cf07dc1ec78239" sha1="cb3f3af40fb3069917ea2a1b7a57860f5d14f295" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/IWAV.DIG" size="2585" crc="b9199db2" md5="20bb8743d82ddbb6b79cc3b02a65d59f" sha1="efd99ed5c598648567df82dd6a0236f8584cc38f" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/IWAV.MDI" size="2149" crc="2af43f55" md5="97a886f2cc1a06d857de2e2a3bbb3805" sha1="b72d4299dab151ef38491445b6c3ddef79071e78" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/JAMMER.DIG" size="3219" crc="230129e0" md5="4922c729c5e7b347089a2be44f296859" sha1="103e0bf92c6fd1c9fc925fd57bdc22e56170b395" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/MPU401.MDI" size="1932" crc="698cf449" md5="aed780f6ac7412658575fd0c76d44303" sha1="84f08ab808ae6b1785775459e375f130ac5bade9" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/MSSDRVR.LST" size="20434" crc="12d41851" md5="f1f21db6b02ff1791cb5d090a01b8ddf" sha1="dc575f753ead0d62b8c25d193e63f3762861dd9b" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/MT32MPU.MDI" size="6948" crc="a378eef7" md5="cc7dab1625ba97d8305787e9d0f062b6" sha1="ffce4117a9b5bf046f4f6fe39fa58c6ae9504f34" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/NULL.MDI" size="1626" crc="e2c689de" md5="ebc5b16eacf390cd6cc1b557a1519320" sha1="cf861b813bbcefd7379966caee260646d841ebcc" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/NVDIG.DIG" size="1715" crc="1809d7e1" md5="33d38363ec644ea1b2d1fff23df1b1f0" sha1="6dc54008088a3af7e66410ad1d31636fc7495662" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/NVMPU.MDI" size="1957" crc="06aec70d" md5="7029ee351d657bbdee7d640313f08f31" sha1="6b0c61deda1cecb842c4bdc03c6bf1a72da3611f" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/OPL3.MDI" size="16404" crc="30a6790f" md5="9e47860c53fd623e22a7b91e866d1da1" sha1="af48802f2a8a2f72c1ebcf307645d73ca5ebfa39" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/PAS.MDI" size="15442" crc="b4b08c11" md5="148c38610c540f59401629f956dba946" sha1="26e5f913861bf8869f1e9d0a4098055128f0ed46" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/PASPLUS.MDI" size="16475" crc="ee6c5d44" md5="de0170751e114d3f7ec5bbe8e59c78aa" sha1="dbd58a65280b21cd8f7deb8b44a00b3dcea78bea" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/PCSPKR.MDI" size="4722" crc="43fcbdbd" md5="f0dc098f0315b2e9a075d4a65bdcd97f" sha1="a058c690a4b6e2e825bbb24a347e4e8b640c04e3" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/PROAUDIO.DIG" size="2144" crc="7ae3e5c3" md5="f01a0a072e47b83b66c85d33ec9cbafb" sha1="af27df4d965979406bef74ad72e01a35adc5612e" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/RAP10.DIG" size="2866" crc="b3bb1e3d" md5="e8ff9505ced9a5999985fb44670e464c" sha1="55b3746fa51d0f6c21919540b2e9df9dcfedd40b" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SAMPLE.AD" size="3342" crc="2752813c" md5="49400611d814f1116a5e54f18d3806f9" sha1="05ea9c916d24c993abb17e690f93f29b2328d18b" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SAMPLE.BNK" size="10780" crc="620f67a6" md5="d33f28cddaaca8c3befe78ab58236d6f" sha1="8d3b243ae88f8d75b48e9722ef75d6310872b152" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SAMPLE.CAT" size="10811" crc="f448ef39" md5="1e129b4ca6eb28eae4f7beb3cc121dfa" sha1="078b47d48066ea62a758ae3769cb114fbfcb6329" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SAMPLE.OPL" size="3342" crc="2752813c" md5="49400611d814f1116a5e54f18d3806f9" sha1="05ea9c916d24c993abb17e690f93f29b2328d18b" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SB16.DIG" size="2853" crc="f115df73" md5="63bfd5315b2f7b049d0373529c556da9" sha1="f339abdfd43e233fe6b86906116a653d4885c6be" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SBAWE32.MDI" size="31326" crc="7466e344" md5="3e44584cea3b1343259d525ade383465" sha1="963ec3e7021bbfcd284672dda3c61593f7661d7f" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SBLASTER.DIG" size="3142" crc="a2f91d75" md5="6117ea24fbe8861bd089c396fcbbcebe" sha1="b7750f4fc756f6730a62280de4b91008fa01523c" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SBLASTER.MDI" size="15135" crc="32f59485" md5="5e06233f3ecee3435638a75c395e7884" sha1="ae7aad548a17c652429d5ae764f13168420a8770" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SBPRO.DIG" size="2801" crc="72532fd2" md5="1acc7ff58375b799392377afedb5eff4" sha1="2932f7e76a4bc0a02975f94b0ada77965237ece2" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SBPRO1.MDI" size="15488" crc="79f867fa" md5="d39130ab6a292a8d03da59b160898950" sha1="a4eb5bc42aa4643e51753e7e4092d68506278ab5" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SBPRO2.MDI" size="16558" crc="f55bfbb0" md5="9e63f09c0edbcd829f5280586223defa" sha1="54ba072923e2a0b9e95727b1c16068ddaf4285be" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SNDSCAPE.DIG" size="4171" crc="708a96a2" md5="9d7a052a680f45d244e0ee4735b7b55f" sha1="f9902b74d545813315194f5a1791c4ea0a9a1e0d" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SNDSCAPE.MDI" size="2971" crc="ad1df3c2" md5="31ec7e6e06a3eb9e0bebff3e52ef1b0f" sha1="01e3ffef3aa6e9d312f190a9403ff8d167743aed" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/SNDSYS.DIG" size="3349" crc="2aab1df3" md5="734a0673fdca0a48603fa97dba310e65" sha1="443b08be0b0feddf454a7f6e00a632f911c4c1ae" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/TANDY.MDI" size="5027" crc="f9be6275" md5="4c2e1cf51fea7674ee3c6250ea96e0d4" sha1="18052137ba2930beb3afd5da0b98643d13b54d76" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/ULTRA.DIG" size="9478" crc="430d67f5" md5="000e584a06712d2f2b58eb2e17b65248" sha1="4327d6bb924b4e40fa7ff035bdfb73a879c31836" date="1997-01-10 16:31:48"/>
+		<rom name="YARDS/ULTRA.MDI" size="49672" crc="04849dc3" md5="9a1b881ab9e8f6d827f6c27c5df40d85" sha1="8337ada0962de33ee3eb8ebbf9d5d0c898f41fd2" date="1997-01-10 16:31:48"/>
+	</game>
 	<game name="Alpha Waves (1990) (Infogrames).dosz">
 		<description>Alpha Waves</description>
 		<year>1990</year>
